@@ -2755,7 +2755,7 @@
       "category": "desk-mats",
       "name": "Orbitkey Magnetic Cable Holder",
       "description": "A magnetic cable holder for Orbitkey desk mats that keeps charging and USB-C cables in easy reach.",
-      "price": 12,
+      "price": 6.99,
       "currency": "USD",
       "images": [
         "/images/products/real/orbitkey-magnetic-cable-holder-1.webp",
@@ -2766,7 +2766,7 @@
         {
           "id": "an-web-orbitkey-magnetic-cable-holder-default",
           "optionValues": {},
-          "price": 12,
+          "price": 6.99,
           "available": true
         }
       ],

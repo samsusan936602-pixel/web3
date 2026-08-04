@@ -88,3 +88,12 @@ test("larger or richer package variants increase price", () => {
     assert.equal(Math.max(...prices) >= Math.min(...prices), true, `${product.slug} prices are invalid`);
   }
 });
+
+test("Orbitkey Magnetic Cable Holder is the $6.99 entry accessory", () => {
+  const product = catalog.products.find((item) => item.slug === "orbitkey-magnetic-cable-holder");
+  assert.ok(product, "Orbitkey Magnetic Cable Holder must exist");
+  assert.equal(product.price, 6.99);
+  assert.equal(product.variants.length, 1);
+  assert.equal(product.variants[0].price, 6.99);
+  assert.equal(product.variants[0].available, true);
+});
