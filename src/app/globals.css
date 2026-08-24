@@ -1384,6 +1384,20 @@ img {
   color: var(--graphite);
 }
 
+.footer-support-email {
+  width: fit-content;
+  color: var(--blue);
+  font-size: 0.88rem;
+  font-weight: 780;
+  text-decoration: none;
+}
+
+.footer-support-email:hover,
+.footer-support-email:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-payment-row {
   grid-column: 1 / -1;
   display: flex;
@@ -3576,6 +3590,91 @@ img {
   grid-column: 1 / -1;
 }
 
+.stripe-checkout-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 410px);
+}
+
+.stripe-checkout-main {
+  min-width: 0;
+  padding: clamp(18px, 3vw, 32px);
+}
+
+.stripe-checkout-heading,
+.summary-title-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.stripe-checkout-heading > span,
+.summary-title-row > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  padding: 8px 11px;
+  font-size: 0.8rem;
+  font-weight: 760;
+}
+
+.stripe-checkout-frame {
+  min-height: 620px;
+  margin-top: 20px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+}
+
+.checkout-error {
+  margin: 16px 0 0;
+  border: 1px solid #f4b4ae;
+  border-radius: 12px;
+  background: #fff4f2;
+  color: #9f1f17;
+  padding: 12px 14px;
+}
+
+.checkout-loading {
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.checkout-summary-lines div {
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.checkout-summary-lines img {
+  width: 58px;
+  height: 58px;
+  border-radius: 10px;
+  background: var(--surface-strong);
+  object-fit: contain;
+  padding: 5px;
+}
+
+.checkout-summary-lines div > span {
+  display: grid;
+  gap: 2px;
+  color: var(--ink);
+}
+
+.checkout-summary-lines div > span small {
+  grid-column: auto;
+}
+
+.checkout-summary-lines b {
+  color: var(--ink);
+}
+
 .success-panel {
   display: grid;
   gap: 18px;
@@ -3698,6 +3797,22 @@ img {
   margin: 0;
   color: var(--muted);
   line-height: 1.58;
+}
+
+.service-email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  color: var(--blue);
+  font-weight: 780;
+  text-decoration: none;
+}
+
+.service-email-link:hover,
+.service-email-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .service-form {

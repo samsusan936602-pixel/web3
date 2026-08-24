@@ -1,0 +1,22 @@
+.next
+out
+node_modules
+tmp
+.env
+.env.local
+.env.production
+.deploy-key.pem
+build-*.log
+.build-pid
+checkout-release-*.tgz
+.superpowers
+tsconfig.tsbuildinfo
+
+# Local build, browser-test, and deployment artifacts
+.next-stale-*/
+.playwright-cli/
+output/
+*.log
+*.pid
+*-pid
+.*-pid

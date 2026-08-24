@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AppleLogo } from "@phosphor-icons/react";
 import { categories } from "@/lib/catalog";
 import { policies } from "@/lib/policies";
-import { businessLocation, businessPhone, legalBusinessName, siteName } from "@/lib/site";
+import { businessLocation, businessPhone, legalBusinessName, siteName, supportEmail } from "@/lib/site";
 
 export default function SiteFooter() {
   const [isMobile, setIsMobile] = useState(false);
@@ -28,6 +28,7 @@ export default function SiteFooter() {
           </Link>
           <p className="footer-tagline">Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.</p>
           <p className="footer-merchant">{legalBusinessName} · {businessLocation} · {businessPhone}</p>
+          <a className="footer-support-email" href={`mailto:${supportEmail}`}>{supportEmail}</a>
           <p className="footer-disclaimer">Apple device names are used for compatibility reference only. {siteName} is not affiliated with Apple Inc.</p>
         </div>
 

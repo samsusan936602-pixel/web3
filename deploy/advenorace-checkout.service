@@ -1,0 +1,22 @@
+[Unit]
+Description=ADVANORACE Stripe checkout service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/advenorace-checkout/server
+EnvironmentFile=/etc/advenorace/stripe.env
+ExecStart=/usr/bin/node /opt/advenorace-checkout/server/stripe-checkout-server.mjs
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/advenorace
+
+[Install]
+WantedBy=multi-user.target

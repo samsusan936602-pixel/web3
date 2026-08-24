@@ -1,0 +1,1235 @@
+# Catalog Import Report
+
+Generated: 2026-07-06T18:07:47.957Z
+
+| Bucket | Count |
+| --- | ---: |
+| accepted | 150 |
+| needs-license | 0 |
+| rejected | 0 |
+| missing-images | 0 |
+
+## accepted
+
+- belkin-qi2-3-in-1-charging-stand
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-magnetic-wireless-charging-stand-with-qi2-15w/WIZ023ttBK.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-type-c-pro-hub-adapter
+  - Source: Satechi official product page (https://satechi.com/products/type-c-pro-hub-adapter)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-curve-flex-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-flex-for-macbook)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-desk-mat
+  - Source: Native Union official product page (https://www.nativeunion.com/products/desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- mophie-3-in-1-travel-charger
+  - Source: mophie official product page (https://www.mophie.com/products/3in1-portable-travel-charging-station-global-edition-2024)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-bookarc-vertical-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/bookarc-for-macbook)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-bookarc-flex-vertical-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/bookarc-flex)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-curve-se-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-se)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-fold-laptop-stand
+  - Source: Native Union official product page (https://www.nativeunion.com/products/fold-laptop-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-desk-laptop-stand
+  - Source: Native Union official product page (https://www.nativeunion.com/products/desk-laptop-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-ultracharge-pro-3-in-1-dock
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-magnetic-charging-dock-with-qi2-25w/WIZ040ttCH.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-convertible-3-in-1-charging-stand
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-convertible-magnetic-charging-stand-with-qi2-15w/BBB007-BK.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-foldable-qi2-3-in-1-charging-stand
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-magnetic-foldable-wireless-charger-with-qi2-15w/WIZ029ttBK.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- anker-maggo-foldable-3-in-1-charging-station
+  - Source: Anker official product page (https://www.anker.com/products/a2557-maggo-qi2-wireless-charging-station-magsafe-compatible)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-rise-3-in-1-magnetic-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-3-in-1-magnetic-wireless-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- anker-547-usb-c-hub
+  - Source: Anker official product page (https://www.anker.com/products/a8354)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- anker-565-usb-c-hub
+  - Source: Anker official product page (https://www.anker.com/products/a8388)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- plugable-ams-5-in-1-usb-c-hub
+  - Source: Plugable official product page (https://plugable.com/products/ams-5in1e)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- plugable-9-in-1-usb-c-hub
+  - Source: Plugable official product page (https://plugable.com/products/usbc-9in1e)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-pro-hub-mini
+  - Source: Satechi official product page (https://satechi.com/products/pro-hub-mini)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-4-in-1-usb-c-ethernet-hub
+  - Source: Satechi official product page (https://satechi.com/products/4-in-1-usb-c-hub-with-2-5-gigabit-ethernet)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-desk-mat-slim
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/desk-mat-slim)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-hybrid-laptop-sleeve
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/hybrid-laptop-sleeve)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-slim-x3-bluetooth-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-x3-bluetooth-backlit-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-slim-x2-bluetooth-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-x2-bluetooth-backlit-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-slim-ex3-wireless-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-ex3-wireless-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-sm1-slim-mechanical-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/sm1-slim-mechanical-backlit-bluetooth-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-sm3-slim-mechanical-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/sm3-slim-mechanical-backlit-bluetooth-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-slim-x1-bluetooth-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-x1-bluetooth-backlit-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-onthego-bluetooth-keyboard-stand
+  - Source: Satechi official product page (https://satechi.com/products/onthego-bluetooth-keyboard-w-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-reclassic-magnetic-power-bank
+  - Source: Native Union official product page (https://www.nativeunion.com/products/reclassic-power-bank)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-nest-v2-organizer
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/nest-v2)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- anker-maggo-foldable-3-in-1-pad
+  - Source: Anker official product page (https://www.anker.com/products/a25m8-maggo-qi2-wireless-charging-station-magsafe-compatible)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-ultracharge-foldable-3-in-1-charger
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-foldable-magnetic-charger-with-qi2-25w/WIZ037ttWH.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- ugreen-magflow-3-in-1-charger
+  - Source: UGREEN official product page (https://us.ugreen.com/products/ugreen-25w-3-in-1-iphone-charger-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-duo-wireless-power-stand
+  - Source: Satechi official product page (https://satechi.com/products/duo-wireless-charger-power-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-trio-wireless-charging-pad
+  - Source: Satechi official product page (https://satechi.com/products/trio-wireless-charging-pad)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-qi2-trio-wireless-charging-pad
+  - Source: Satechi official product page (https://satechi.com/products/qi2-trio-wireless-charging-pad)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-onthego-2-in-1-charger
+  - Source: Satechi official product page (https://satechi.com/products/onthego-2-in-1-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-onthego-3-in-1-charger
+  - Source: Satechi official product page (https://satechi.com/products/onthego-3-in-1-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-rise-2-in-1-magnetic-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-2-in-1-magnetic-wireless-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-voyage-2-in-1-magnetic-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/voyage-2-in-1-magnetic-wireless-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-rise-magnetic-wireless-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-magnetic-wireless-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-hirise-3-deluxe
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hirise-3-deluxe)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-hirise-2-deluxe
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hirise-2-deluxe)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-butterfly-2-in-1-charger
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/butterfly-2-in-1-magsafe-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-butterfly-se-2-in-1-charger
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/butterfly-se-2-in-1-qi2-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-plugbug-usb-c-charger
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/plugbug-multiport-usbc-charger-with-find-my)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- nomad-stand-one-max-qi2
+  - Source: Nomad official product page (https://nomadgoods.com/products/stand-one-max-4th-gen-silver)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- nomad-stand-one-qi2
+  - Source: Nomad official product page (https://nomadgoods.com/products/stand-one-4th-gen-silver)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-nova-3-in-1-charging-station
+  - Source: Journey official product page (https://journeyofficial.com/products/nova-3-in-1-wireless-charging-station)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-alti-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-wireless-charging-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-alti-ultra-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-ultra-fast-wireless-charging-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-alti-lift-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-lift-wireless-charging-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-alti-slim-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-slim-wireless-charging-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-alti-play-performance-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-play-performance-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-nexa-wireless-charging-laptop-sleeve
+  - Source: Journey official product page (https://journeyofficial.com/products/nexa-laptop-sleeve-with-wireless-charging)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-nexa-gen-2-wireless-charging-laptop-sleeve
+  - Source: Journey official product page (https://journeyofficial.com/products/nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-magnetic-cable-holder
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/magnetic-cable-holder-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-workspace-duo
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/workspace-duo)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-desk-pouch
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/desk-pouch)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-konmari-desk-pouch
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/konmari-orbitkey-desk-pouch)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-curve-mini-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-mini)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- native-union-rise-laptop-stand
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-laptop-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-thunderbolt-4-slim-hub
+  - Source: Satechi official product page (https://satechi.com/products/thunderbolt-4-slim-hub)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-onthego-foldable-stand-hub
+  - Source: Satechi official product page (https://satechi.com/products/onthego-foldable-stand-hub)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-aluminum-stand-and-hub
+  - Source: Satechi official product page (https://satechi.com/products/aluminum-stand-hub-for-ipad-pro)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- owc-11-port-thunderbolt-dock
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-dock)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- owc-usb-c-travel-dock
+  - Source: OWC official product page (https://www.owc.com/solutions/usb-c-travel-dock)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- owc-thunderbolt-5-hub
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-5-hub)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- owc-thunderbolt-5-dock
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-5-dock)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- caldigit-thunderbolt-4-element-hub
+  - Source: CalDigit official product page (https://www.caldigit.com/thunderbolt-4-element-hub/)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- caldigit-element-5-hub
+  - Source: CalDigit official product page (https://www.caldigit.com/thunderbolt-5-element-5-hub/)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- caldigit-ts4-thunderbolt-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/thunderbolt-station-4/)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- caldigit-usb-c-hdmi-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/usb-c-hdmi-dock/)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- caldigit-usb-c-soho-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/usb-c-soho-dock/)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- caldigit-usb-c-pro-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/usb-c-pro-dock/)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- plugable-tbt4-hub3c-thunderbolt-hub
+  - Source: Plugable official product page (https://plugable.com/products/tbt4-hub3c)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- plugable-ud-4vpd-usb4-dock
+  - Source: Plugable official product page (https://plugable.com/products/ud-4vpd)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-dual-vertical-laptop-stand
+  - Source: Satechi official product page (https://satechi.com/products/satechi-dual-vertical-laptop-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-r1-aluminum-foldable-stand
+  - Source: Satechi official product page (https://satechi.com/products/satechi-r1-aluminum-hinge-holder-pro-stand-for-macbook-2015-2016-nintendo-switch-iphone-7-samsung-s8-and-more)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- moft-non-adhesive-laptop-stand
+  - Source: MOFT official product page (https://www.moft.us/products/moft-stand-non-adhesive-version)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- moft-invisible-stand
+  - Source: MOFT official product page (https://www.moft.us/products/invisible-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- moft-laptop-carry-sleeve
+  - Source: MOFT official product page (https://www.moft.us/products/moft-carry-sleeve)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- moft-z-sit-stand-laptop-desk
+  - Source: MOFT official product page (https://www.moft.us/products/moft-z-5-in-1-sit-stand-desk)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- moft-airflow-stand
+  - Source: MOFT official product page (https://www.moft.us/products/airflow-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- logitech-mx-master-4-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/mx-master-4-business.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- logitech-mx-anywhere-3s-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/mx-anywhere-3s-business-wireless-mouse.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- logitech-signature-m650-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/m650-signature-for-business.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- logitech-signature-wired-m520-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/m520-business.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- keychron-k5-ultra-slim-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k5-ultra-slim-wireless-mechanical-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- keychron-k11-max-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k11-max-qmk-via-wireless-custom-mechanical-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- keychron-b1-pro-ultra-slim-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-qi2-25w-foldable-3-in-1-stand
+  - Source: Satechi official product page (https://satechi.com/products/3-in-1-foldable-wireless-charging-stand-with-qi2-25w)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-2-in-1-foldable-qi2-stand
+  - Source: Satechi official product page (https://satechi.com/products/2-in-1-foldable-qi2-wireless-charging-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-3-in-1-foldable-qi2-stand
+  - Source: Satechi official product page (https://satechi.com/products/3-in-1-foldable-qi2-wireless-charging-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-aluminum-2-in-1-magnetic-stand
+  - Source: Satechi official product page (https://satechi.com/products/aluminum-2-in-1-magnetic-wireless-charging-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-qi2-2-in-1-charging-dock
+  - Source: Belkin official product page (https://www.belkin.com/p/2-in-1-wireless-charging-dock-with-qi2-15w/WIZ027ttH36.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-qi2-2-in-1-magnetic-charging-pad
+  - Source: Belkin official product page (https://www.belkin.com/p/2-in-1-magnetic-wireless-charging-pad-with-qi2-15w/WIZ021ttBK.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- belkin-ultracharge-qi2-foldable-2-in-1
+  - Source: Belkin official product page (https://www.belkin.com/p/2-in-1-foldable-magnetic-charger-with-qi2-25w/BBB010-BK.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-aria-3-in-1-charging-station
+  - Source: Journey official product page (https://journeyofficial.com/products/aria-3-in-1-wireless-charging-station)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-summit-ultra-3-in-1-station
+  - Source: Journey official product page (https://journeyofficial.com/products/summit-ultra-3-in-1-wireless-charging-station)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-vegan-leather-desk-mat
+  - Source: Satechi official product page (https://satechi.com/products/vegan-leather-premium-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-vegan-leather-mouse-pad
+  - Source: Satechi official product page (https://satechi.com/products/vegan-leather-premium-mouse-pad)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- razer-atlas-glass-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-atlas)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- razer-gigantus-v2-desk-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- razer-atlas-pro-glass-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-atlas-pro)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- razer-strider-chroma-hybrid-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-strider-chroma)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- razer-sphex-v3-hard-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-sphex-v3)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- razer-firefly-v2-pro-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-firefly-v2-pro)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- nomad-leather-mousepad
+  - Source: Nomad official product page (https://nomadgoods.com/products/mousepad-rustic-brown)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- harber-london-leather-desk-mat
+  - Source: Harber London official product page (https://harberlondon.com/products/leather-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-hoverbar-duo
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hoverbar-duo)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-usb-c-monitor-stand-hub-xl
+  - Source: Satechi official product page (https://satechi.com/products/usb-c-monitor-stand-hub-xl)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-type-c-aluminum-monitor-stand-hub
+  - Source: Satechi official product page (https://satechi.com/products/aluminum-imac-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-mac-mini-m4-stand-and-hub
+  - Source: Satechi official product page (https://satechi.com/products/mac-mini-m4-stand-hub-with-ssd-enclosure)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-hirise-pro-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hirise-pro-for-macbook)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- twelve-south-curve-riser
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-riser)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- rain-design-mstand
+  - Source: Rain Design official product page (https://www.raindesigninc.com/mstand.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-axie-portable-fast-charger
+  - Source: Journey official product page (https://journeyofficial.com/products/axie-3-in-1-global-wall-charger-10k-mah-power-bank)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- nomad-65w-slim-usb-c-adapter
+  - Source: Nomad official product page (https://nomadgoods.com/products/ac-adapter-65w-usb-c-slim)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- nomad-leather-laptop-sleeve
+  - Source: Nomad official product page (https://nomadgoods.com/products/laptop-sleeve-ecco-leather-english-tan-macbookpro-16-inch)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-ezmo-magnetic-wallet-stand
+  - Source: Journey official product page (https://journeyofficial.com/products/ezmo-magsafe-wallet-phone-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-loc8-versa-wallet-stand
+  - Source: Journey official product page (https://journeyofficial.com/products/loc8-versa-universal-magsafe-money-clip-wallet-stand)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-145w-usb-c-gan-travel-charger
+  - Source: Satechi official product page (https://satechi.com/products/145w-usb-c-4-port-gan-travel-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-bluetooth-extended-keypad
+  - Source: Satechi official product page (https://satechi.com/products/bluetooth-extended-keypad)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-m1-bluetooth-mouse
+  - Source: Satechi official product page (https://satechi.com/products/m1-wireless-mouse)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-slim-ex-wireless-mouse
+  - Source: Satechi official product page (https://satechi.com/products/slim-ex-wireless-mouse)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- keychron-m3-wireless-mouse
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-m3-wireless-mouse)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- keychron-k3-ultra-slim-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k3-wireless-mechanical-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- corsair-mm700-extended-desk-mat
+  - Source: Corsair official product page (https://www.corsair.com/us/en/p/gaming-mouse-pads/ch-9417070-ww/mm700-rgb-extended-3xl-cloth-gaming-mouse-pad-ch-9417070-ww)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- owc-thunderbolt-hub
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-hub)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- matias-sculpted-ergonomic-wired-keyboard
+  - Source: Matias official product page (https://matias.store/products/fk313)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- matias-usb-c-keyboard-space-gray
+  - Source: Matias official product page (https://matias.store/products/fk316cb)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- plugable-tbt3-udz-dual-monitor-dock
+  - Source: Plugable official product page (https://plugable.com/products/tbt3-udz)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- rain-design-mstand360
+  - Source: Rain Design official product page (https://www.raindesigninc.com/mstand360.html)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- harber-professional-leather-desk-mat
+  - Source: Harber London official product page (https://www.harberlondon.com/products/professional-leather-desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-dual-dock-stand
+  - Source: Satechi official product page (https://satechi.com/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- harber-tech-dopp-kit
+  - Source: Harber London official product page (https://www.harberlondon.com/products/tech-dopp-kit)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-onthego-67w-slim-charger
+  - Source: Satechi official product page (https://satechi.com/products/onthego-67w-slim-wall-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-100w-usb-c-wall-charger
+  - Source: Satechi official product page (https://satechi.com/products/100w-usb-c-pd-wall-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- matias-wireless-usb-c-keyboard
+  - Source: Matias official product page (https://matias.store/products/fk416dcs)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- matias-usb-c-aluminum-keyboard
+  - Source: Matias official product page (https://matias.store/products/fk318cs)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- matias-tactile-pro-keyboard
+  - Source: Matias official product page (https://matias.store/products/tactile-pro-keyboard-for-mac)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- esr-qi2-3-in-1-cryoboost-station
+  - Source: ESR official product page (https://www.esrtech.com/products/qi2-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-thunderbolt-4-multimedia-pro-dock
+  - Source: Satechi official product page (https://satechi.com/products/thunderbolt-4-multimedia-pro-dock)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- journey-nexa-lift-laptop-sleeve
+  - Source: Journey official product page (https://journeyofficial.com/products/nexa-lift-laptop-sleeve)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- orbitkey-desk-mat
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/desk-mat)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- keychron-k2-wireless-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k2-wireless-mechanical-keyboard)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+- satechi-165w-usb-c-gan-charger
+  - Source: Satechi official product page (https://satechi.com/products/165w-usb-c-4-port-pd-gan-charger)
+  - License: owned; usage: approved
+  - Review notes: Crawler accessed a public official product page. Third-party images are retained only as internal sourceImages; public catalog uses local owned/generated preview imagery.
+
+## needs-license
+
+No records.
+
+## rejected
+
+No records.
+
+## missing-images
+
+No records.
+
+## Internet Crawl Notes
+
+- Public product facts were crawled only from publicly accessible official product pages.
+- Source URLs and source image URLs are internal report/staging data only.
+- Public catalog images for accepted products are local Orbit Desk owned/generated previews.
+- Accepted products may be promoted by replacing same-category preview SKUs while preserving 150 products and 25 products per category.
+
+## Crawled Sources
+
+- belkin-qi2-3-in-1-charging-stand
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-magnetic-wireless-charging-stand-with-qi2-15w/WIZ023ttBK.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 0
+- satechi-type-c-pro-hub-adapter
+  - Source: Satechi official product page (https://satechi.com/products/type-c-pro-hub-adapter)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 24
+- twelve-south-curve-flex-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-flex-for-macbook)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 2
+- native-union-desk-mat
+  - Source: Native Union official product page (https://www.nativeunion.com/products/desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 1
+- mophie-3-in-1-travel-charger
+  - Source: mophie official product page (https://www.mophie.com/products/3in1-portable-travel-charging-station-global-edition-2024)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/monitor-light.png
+  - Internal source image count: 1
+- twelve-south-bookarc-vertical-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/bookarc-for-macbook)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 1
+- twelve-south-bookarc-flex-vertical-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/bookarc-flex)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 1
+- twelve-south-curve-se-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-se)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 2
+- native-union-fold-laptop-stand
+  - Source: Native Union official product page (https://www.nativeunion.com/products/fold-laptop-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 1
+- native-union-desk-laptop-stand
+  - Source: Native Union official product page (https://www.nativeunion.com/products/desk-laptop-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 1
+- belkin-ultracharge-pro-3-in-1-dock
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-magnetic-charging-dock-with-qi2-25w/WIZ040ttCH.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/pdp-charge-dock-detail.png
+  - Internal source image count: 0
+- belkin-convertible-3-in-1-charging-stand
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-convertible-magnetic-charging-stand-with-qi2-15w/BBB007-BK.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 0
+- belkin-foldable-qi2-3-in-1-charging-stand
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-magnetic-foldable-wireless-charger-with-qi2-15w/WIZ029ttBK.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 0
+- anker-maggo-foldable-3-in-1-charging-station
+  - Source: Anker official product page (https://www.anker.com/products/a2557-maggo-qi2-wireless-charging-station-magsafe-compatible)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 20
+- native-union-rise-3-in-1-magnetic-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-3-in-1-magnetic-wireless-charger)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 1
+- anker-547-usb-c-hub
+  - Source: Anker official product page (https://www.anker.com/products/a8354)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 7
+- anker-565-usb-c-hub
+  - Source: Anker official product page (https://www.anker.com/products/a8388)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/scene-creator-setup.png
+  - Internal source image count: 7
+- plugable-ams-5-in-1-usb-c-hub
+  - Source: Plugable official product page (https://plugable.com/products/ams-5in1e)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 1
+- plugable-9-in-1-usb-c-hub
+  - Source: Plugable official product page (https://plugable.com/products/usbc-9in1e)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 1
+- satechi-pro-hub-mini
+  - Source: Satechi official product page (https://satechi.com/products/pro-hub-mini)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 11
+- satechi-4-in-1-usb-c-ethernet-hub
+  - Source: Satechi official product page (https://satechi.com/products/4-in-1-usb-c-hub-with-2-5-gigabit-ethernet)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 7
+- orbitkey-desk-mat-slim
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/desk-mat-slim)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 3
+- orbitkey-hybrid-laptop-sleeve
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/hybrid-laptop-sleeve)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 3
+- satechi-slim-x3-bluetooth-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-x3-bluetooth-backlit-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 13
+- satechi-slim-x2-bluetooth-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-x2-bluetooth-backlit-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 5
+- satechi-slim-ex3-wireless-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-ex3-wireless-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/scene-creator-setup.png
+  - Internal source image count: 13
+- satechi-sm1-slim-mechanical-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/sm1-slim-mechanical-backlit-bluetooth-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 13
+- satechi-sm3-slim-mechanical-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/sm3-slim-mechanical-backlit-bluetooth-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 13
+- satechi-slim-x1-bluetooth-keyboard
+  - Source: Satechi official product page (https://satechi.com/products/slim-x1-bluetooth-backlit-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 11
+- satechi-onthego-bluetooth-keyboard-stand
+  - Source: Satechi official product page (https://satechi.com/products/onthego-bluetooth-keyboard-w-stand)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 13
+- native-union-reclassic-magnetic-power-bank
+  - Source: Native Union official product page (https://www.nativeunion.com/products/reclassic-power-bank)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- orbitkey-nest-v2-organizer
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/nest-v2)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 3
+- anker-maggo-foldable-3-in-1-pad
+  - Source: Anker official product page (https://www.anker.com/products/a25m8-maggo-qi2-wireless-charging-station-magsafe-compatible)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/apple-liquid-charging-trio.png
+  - Internal source image count: 33
+- belkin-ultracharge-foldable-3-in-1-charger
+  - Source: Belkin official product page (https://www.belkin.com/p/3-in-1-foldable-magnetic-charger-with-qi2-25w/WIZ037ttWH.html)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/apple-liquid-charging-trio.png
+  - Internal source image count: 0
+- ugreen-magflow-3-in-1-charger
+  - Source: UGREEN official product page (https://us.ugreen.com/products/ugreen-25w-3-in-1-iphone-charger-stand)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/apple-liquid-charging-trio.png
+  - Internal source image count: 1
+- satechi-duo-wireless-power-stand
+  - Source: Satechi official product page (https://satechi.com/products/duo-wireless-charger-power-stand)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 7
+- satechi-trio-wireless-charging-pad
+  - Source: Satechi official product page (https://satechi.com/products/trio-wireless-charging-pad)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 7
+- satechi-qi2-trio-wireless-charging-pad
+  - Source: Satechi official product page (https://satechi.com/products/qi2-trio-wireless-charging-pad)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/apple-liquid-charging-trio.png
+  - Internal source image count: 7
+- satechi-onthego-2-in-1-charger
+  - Source: Satechi official product page (https://satechi.com/products/onthego-2-in-1-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 18
+- satechi-onthego-3-in-1-charger
+  - Source: Satechi official product page (https://satechi.com/products/onthego-3-in-1-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/apple-liquid-charging-trio.png
+  - Internal source image count: 19
+- native-union-rise-2-in-1-magnetic-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-2-in-1-magnetic-wireless-charger)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 1
+- native-union-voyage-2-in-1-magnetic-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/voyage-2-in-1-magnetic-wireless-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- native-union-rise-magnetic-wireless-charger
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-magnetic-wireless-charger)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 1
+- twelve-south-hirise-3-deluxe
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hirise-3-deluxe)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 2
+- twelve-south-hirise-2-deluxe
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hirise-2-deluxe)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/pdp-charge-dock-detail.png
+  - Internal source image count: 1
+- twelve-south-butterfly-2-in-1-charger
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/butterfly-2-in-1-magsafe-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/apple-liquid-charging-trio.png
+  - Internal source image count: 2
+- twelve-south-butterfly-se-2-in-1-charger
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/butterfly-se-2-in-1-qi2-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- twelve-south-plugbug-usb-c-charger
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/plugbug-multiport-usbc-charger-with-find-my)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/monitor-light.png
+  - Internal source image count: 1
+- nomad-stand-one-max-qi2
+  - Source: Nomad official product page (https://nomadgoods.com/products/stand-one-max-4th-gen-silver)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 6
+- nomad-stand-one-qi2
+  - Source: Nomad official product page (https://nomadgoods.com/products/stand-one-4th-gen-silver)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 8
+- journey-nova-3-in-1-charging-station
+  - Source: Journey official product page (https://journeyofficial.com/products/nova-3-in-1-wireless-charging-station)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 1
+- journey-alti-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-wireless-charging-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 1
+- journey-alti-ultra-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-ultra-fast-wireless-charging-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 2
+- journey-alti-lift-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-lift-wireless-charging-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 1
+- journey-alti-slim-wireless-charging-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-slim-wireless-charging-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 1
+- journey-alti-play-performance-desk-mat
+  - Source: Journey official product page (https://journeyofficial.com/products/alti-play-performance-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/scene-creator-setup.png
+  - Internal source image count: 2
+- journey-nexa-wireless-charging-laptop-sleeve
+  - Source: Journey official product page (https://journeyofficial.com/products/nexa-laptop-sleeve-with-wireless-charging)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 1
+- journey-nexa-gen-2-wireless-charging-laptop-sleeve
+  - Source: Journey official product page (https://journeyofficial.com/products/nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- orbitkey-magnetic-cable-holder
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/magnetic-cable-holder-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 3
+- orbitkey-workspace-duo
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/workspace-duo)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/homepage-hero-setup.png
+  - Internal source image count: 3
+- orbitkey-desk-pouch
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/desk-pouch)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 3
+- orbitkey-konmari-desk-pouch
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/konmari-orbitkey-desk-pouch)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-minimal-desk.png
+  - Internal source image count: 3
+- twelve-south-curve-mini-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-mini)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/apple-liquid-travel-kit.png
+  - Internal source image count: 1
+- native-union-rise-laptop-stand
+  - Source: Native Union official product page (https://www.nativeunion.com/products/rise-laptop-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- satechi-thunderbolt-4-slim-hub
+  - Source: Satechi official product page (https://satechi.com/products/thunderbolt-4-slim-hub)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 9
+- satechi-onthego-foldable-stand-hub
+  - Source: Satechi official product page (https://satechi.com/products/onthego-foldable-stand-hub)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 7
+- satechi-aluminum-stand-and-hub
+  - Source: Satechi official product page (https://satechi.com/products/aluminum-stand-hub-for-ipad-pro)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 1
+- owc-11-port-thunderbolt-dock
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-dock)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- owc-usb-c-travel-dock
+  - Source: OWC official product page (https://www.owc.com/solutions/usb-c-travel-dock)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- owc-thunderbolt-5-hub
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-5-hub)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- owc-thunderbolt-5-dock
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-5-dock)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- caldigit-thunderbolt-4-element-hub
+  - Source: CalDigit official product page (https://www.caldigit.com/thunderbolt-4-element-hub/)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- caldigit-element-5-hub
+  - Source: CalDigit official product page (https://www.caldigit.com/thunderbolt-5-element-5-hub/)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- caldigit-ts4-thunderbolt-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/thunderbolt-station-4/)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- caldigit-usb-c-hdmi-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/usb-c-hdmi-dock/)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- caldigit-usb-c-soho-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/usb-c-soho-dock/)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- caldigit-usb-c-pro-dock
+  - Source: CalDigit official product page (https://www.caldigit.com/usb-c-pro-dock/)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- plugable-tbt4-hub3c-thunderbolt-hub
+  - Source: Plugable official product page (https://plugable.com/products/tbt4-hub3c)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 1
+- plugable-ud-4vpd-usb4-dock
+  - Source: Plugable official product page (https://plugable.com/products/ud-4vpd)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 1
+- satechi-dual-vertical-laptop-stand
+  - Source: Satechi official product page (https://satechi.com/products/satechi-dual-vertical-laptop-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 8
+- satechi-r1-aluminum-foldable-stand
+  - Source: Satechi official product page (https://satechi.com/products/satechi-r1-aluminum-hinge-holder-pro-stand-for-macbook-2015-2016-nintendo-switch-iphone-7-samsung-s8-and-more)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 20
+- moft-non-adhesive-laptop-stand
+  - Source: MOFT official product page (https://www.moft.us/products/moft-stand-non-adhesive-version)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 4
+- moft-invisible-stand
+  - Source: MOFT official product page (https://www.moft.us/products/invisible-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 4
+- moft-laptop-carry-sleeve
+  - Source: MOFT official product page (https://www.moft.us/products/moft-carry-sleeve)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 4
+- moft-z-sit-stand-laptop-desk
+  - Source: MOFT official product page (https://www.moft.us/products/moft-z-5-in-1-sit-stand-desk)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 4
+- moft-airflow-stand
+  - Source: MOFT official product page (https://www.moft.us/products/airflow-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 4
+- logitech-mx-master-4-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/mx-master-4-business.html)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 4
+- logitech-mx-anywhere-3s-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/mx-anywhere-3s-business-wireless-mouse.html)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 4
+- logitech-signature-m650-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/m650-signature-for-business.html)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 4
+- logitech-signature-wired-m520-for-business
+  - Source: Logitech official product page (https://www.logitech.com/en-us/products/mice/m520-business.html)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 4
+- keychron-k5-ultra-slim-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k5-ultra-slim-wireless-mechanical-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 1
+- keychron-k11-max-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k11-max-qmk-via-wireless-custom-mechanical-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 1
+- keychron-b1-pro-ultra-slim-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 1
+- satechi-qi2-25w-foldable-3-in-1-stand
+  - Source: Satechi official product page (https://satechi.com/products/3-in-1-foldable-wireless-charging-stand-with-qi2-25w)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 11
+- satechi-2-in-1-foldable-qi2-stand
+  - Source: Satechi official product page (https://satechi.com/products/2-in-1-foldable-qi2-wireless-charging-stand)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 7
+- satechi-3-in-1-foldable-qi2-stand
+  - Source: Satechi official product page (https://satechi.com/products/3-in-1-foldable-qi2-wireless-charging-stand)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 7
+- satechi-aluminum-2-in-1-magnetic-stand
+  - Source: Satechi official product page (https://satechi.com/products/aluminum-2-in-1-magnetic-wireless-charging-stand)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 6
+- belkin-qi2-2-in-1-charging-dock
+  - Source: Belkin official product page (https://www.belkin.com/p/2-in-1-wireless-charging-dock-with-qi2-15w/WIZ027ttH36.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 0
+- belkin-qi2-2-in-1-magnetic-charging-pad
+  - Source: Belkin official product page (https://www.belkin.com/p/2-in-1-magnetic-wireless-charging-pad-with-qi2-15w/WIZ021ttBK.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 15
+- belkin-ultracharge-qi2-foldable-2-in-1
+  - Source: Belkin official product page (https://www.belkin.com/p/2-in-1-foldable-magnetic-charger-with-qi2-25w/BBB010-BK.html)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 0
+- journey-aria-3-in-1-charging-station
+  - Source: Journey official product page (https://journeyofficial.com/products/aria-3-in-1-wireless-charging-station)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 2
+- journey-summit-ultra-3-in-1-station
+  - Source: Journey official product page (https://journeyofficial.com/products/summit-ultra-3-in-1-wireless-charging-station)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 1
+- satechi-vegan-leather-desk-mat
+  - Source: Satechi official product page (https://satechi.com/products/vegan-leather-premium-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 24
+- satechi-vegan-leather-mouse-pad
+  - Source: Satechi official product page (https://satechi.com/products/vegan-leather-premium-mouse-pad)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 22
+- razer-atlas-glass-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-atlas)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 1
+- razer-gigantus-v2-desk-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 2
+- razer-atlas-pro-glass-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-atlas-pro)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 2
+- razer-strider-chroma-hybrid-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-strider-chroma)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 1
+- razer-sphex-v3-hard-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-sphex-v3)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 1
+- razer-firefly-v2-pro-mouse-mat
+  - Source: Razer official product page (https://www.razer.com/gaming-mouse-mats/razer-firefly-v2-pro)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 2
+- nomad-leather-mousepad
+  - Source: Nomad official product page (https://nomadgoods.com/products/mousepad-rustic-brown)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 1
+- harber-london-leather-desk-mat
+  - Source: Harber London official product page (https://harberlondon.com/products/leather-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 27
+- twelve-south-hoverbar-duo
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hoverbar-duo)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 1
+- satechi-usb-c-monitor-stand-hub-xl
+  - Source: Satechi official product page (https://satechi.com/products/usb-c-monitor-stand-hub-xl)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 8
+- satechi-type-c-aluminum-monitor-stand-hub
+  - Source: Satechi official product page (https://satechi.com/products/aluminum-imac-stand)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 17
+- satechi-mac-mini-m4-stand-and-hub
+  - Source: Satechi official product page (https://satechi.com/products/mac-mini-m4-stand-hub-with-ssd-enclosure)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 7
+- twelve-south-hirise-pro-stand
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/hirise-pro-for-macbook)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 1
+- twelve-south-curve-riser
+  - Source: Twelve South official product page (https://www.twelvesouth.com/products/curve-riser)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 1
+- rain-design-mstand
+  - Source: Rain Design official product page (https://www.raindesigninc.com/mstand.html)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 2
+- journey-axie-portable-fast-charger
+  - Source: Journey official product page (https://journeyofficial.com/products/axie-3-in-1-global-wall-charger-10k-mah-power-bank)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 2
+- nomad-65w-slim-usb-c-adapter
+  - Source: Nomad official product page (https://nomadgoods.com/products/ac-adapter-65w-usb-c-slim)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 8
+- nomad-leather-laptop-sleeve
+  - Source: Nomad official product page (https://nomadgoods.com/products/laptop-sleeve-ecco-leather-english-tan-macbookpro-16-inch)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 2
+- journey-ezmo-magnetic-wallet-stand
+  - Source: Journey official product page (https://journeyofficial.com/products/ezmo-magsafe-wallet-phone-stand)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- journey-loc8-versa-wallet-stand
+  - Source: Journey official product page (https://journeyofficial.com/products/loc8-versa-universal-magsafe-money-clip-wallet-stand)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 1
+- satechi-145w-usb-c-gan-travel-charger
+  - Source: Satechi official product page (https://satechi.com/products/145w-usb-c-4-port-gan-travel-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 7
+- satechi-bluetooth-extended-keypad
+  - Source: Satechi official product page (https://satechi.com/products/bluetooth-extended-keypad)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 13
+- satechi-m1-bluetooth-mouse
+  - Source: Satechi official product page (https://satechi.com/products/m1-wireless-mouse)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 31
+- satechi-slim-ex-wireless-mouse
+  - Source: Satechi official product page (https://satechi.com/products/slim-ex-wireless-mouse)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 13
+- keychron-m3-wireless-mouse
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-m3-wireless-mouse)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 1
+- keychron-k3-ultra-slim-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k3-wireless-mechanical-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 1
+- corsair-mm700-extended-desk-mat
+  - Source: Corsair official product page (https://www.corsair.com/us/en/p/gaming-mouse-pads/ch-9417070-ww/mm700-rgb-extended-3xl-cloth-gaming-mouse-pad-ch-9417070-ww)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 28
+- owc-thunderbolt-hub
+  - Source: OWC official product page (https://www.owc.com/solutions/thunderbolt-hub)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 0
+- matias-sculpted-ergonomic-wired-keyboard
+  - Source: Matias official product page (https://matias.store/products/fk313)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 2
+- matias-usb-c-keyboard-space-gray
+  - Source: Matias official product page (https://matias.store/products/fk316cb)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 2
+- plugable-tbt3-udz-dual-monitor-dock
+  - Source: Plugable official product page (https://plugable.com/products/tbt3-udz)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 1
+- rain-design-mstand360
+  - Source: Rain Design official product page (https://www.raindesigninc.com/mstand360.html)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 2
+- harber-professional-leather-desk-mat
+  - Source: Harber London official product page (https://www.harberlondon.com/products/professional-leather-desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 15
+- satechi-dual-dock-stand
+  - Source: Satechi official product page (https://satechi.com/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 7
+- harber-tech-dopp-kit
+  - Source: Harber London official product page (https://www.harberlondon.com/products/tech-dopp-kit)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 38
+- satechi-onthego-67w-slim-charger
+  - Source: Satechi official product page (https://satechi.com/products/onthego-67w-slim-wall-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 22
+- satechi-100w-usb-c-wall-charger
+  - Source: Satechi official product page (https://satechi.com/products/100w-usb-c-pd-wall-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 15
+- matias-wireless-usb-c-keyboard
+  - Source: Matias official product page (https://matias.store/products/fk416dcs)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 2
+- matias-usb-c-aluminum-keyboard
+  - Source: Matias official product page (https://matias.store/products/fk318cs)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 2
+- matias-tactile-pro-keyboard
+  - Source: Matias official product page (https://matias.store/products/tactile-pro-keyboard-for-mac)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 2
+- esr-qi2-3-in-1-cryoboost-station
+  - Source: ESR official product page (https://www.esrtech.com/products/qi2-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug)
+  - Public images: /images/orbit-owned/apple-liquid-charging-trio.png, /images/charge-dock.png
+  - Internal source image count: 2
+- satechi-thunderbolt-4-multimedia-pro-dock
+  - Source: Satechi official product page (https://satechi.com/products/thunderbolt-4-multimedia-pro-dock)
+  - Public images: /images/cable-dock.png, /images/orbit-owned/apple-liquid-mac-workspace.png
+  - Internal source image count: 29
+- journey-nexa-lift-laptop-sleeve
+  - Source: Journey official product page (https://journeyofficial.com/products/nexa-lift-laptop-sleeve)
+  - Public images: /images/laptop-stand.png, /images/orbit-owned/scene-work-from-home.png
+  - Internal source image count: 1
+- orbitkey-desk-mat
+  - Source: Orbitkey official product page (https://www.orbitkey.com/products/desk-mat)
+  - Public images: /images/desk-mat.png, /images/orbit-owned/pdp-desk-mat-detail.png
+  - Internal source image count: 3
+- keychron-k2-wireless-keyboard
+  - Source: Keychron official product page (https://www.keychron.com/products/keychron-k2-wireless-mechanical-keyboard)
+  - Public images: /images/keyboard-kit.png, /images/orbit-owned/apple-liquid-creator-setup.png
+  - Internal source image count: 1
+- satechi-165w-usb-c-gan-charger
+  - Source: Satechi official product page (https://satechi.com/products/165w-usb-c-4-port-pd-gan-charger)
+  - Public images: /images/orbit-owned/apple-liquid-travel-kit.png, /images/orbit-owned/scene-travel-desk.png
+  - Internal source image count: 29

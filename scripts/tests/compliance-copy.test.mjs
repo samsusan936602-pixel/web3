@@ -98,6 +98,18 @@ test("footer combines policy and compliance links into one spacious legal group"
   assert.doesNotMatch(footer, /<FooterGroup title="Compliance"/);
 });
 
+test("support email is visibly available from the support page and global footer", async () => {
+  const footer = await readFile(path.join(repoRoot, "src/components/SiteFooter.tsx"), "utf8");
+  const service = await readFile(path.join(repoRoot, "src/components/ServicePreviewClient.tsx"), "utf8");
+  const policies = await readFile(path.join(repoRoot, "src/lib/policies.ts"), "utf8");
+  const site = await readFile(path.join(repoRoot, "src/lib/site.ts"), "utf8");
+
+  assert.match(site, /supportEmail = "support@advenorace\.com"/);
+  assert.match(footer, /href={`mailto:\$\{supportEmail\}`}/);
+  assert.match(service, /href={`mailto:\$\{supportEmail\}`}/);
+  assert.doesNotMatch(policies, /@[a-z0-9.-]*advaninch\.com/i);
+});
+
 async function readSourceText(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
   const chunks = [];
