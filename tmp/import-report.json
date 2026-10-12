@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-07-06T08:19:09.318Z",
+  "accepted": [
+    {
+      "sourceName": "Authorized Demo Media Kit",
+      "sourceUrl": "https://example.com/authorized/line-cable-kit",
+      "licenseStatus": "authorized",
+      "usageStatus": "approved",
+      "reviewNotes": "Demo record uses local Orbit Desk-owned imagery for pipeline validation.",
+      "issues": [],
+      "publicProduct": {
+        "id": "od-import-cable-kit-01",
+        "slug": "line-cable-management-kit",
+        "category": "organization",
+        "name": "Line Cable Management Kit",
+        "description": "A compact routing kit with magnetic clips, a low-profile channel, and a tidy under-desk anchor.",
+        "price": 46,
+        "currency": "USD",
+        "images": [
+          "/images/cable-dock.png",
+          "/images/hero-desk-studio.png"
+        ],
+        "options": [
+          {
+            "name": "Pack",
+            "values": [
+              "Core",
+              "Extended"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "od-import-cable-kit-01-core",
+            "optionValues": {
+              "Pack": "Core"
+            },
+            "price": 46,
+            "available": true
+          },
+          {
+            "id": "od-import-cable-kit-01-extended",
+            "optionValues": {
+              "Pack": "Extended"
+            },
+            "price": 64,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Mount",
+            "value": "Reusable adhesive and magnetic clips"
+          },
+          {
+            "name": "Included",
+            "value": "Cable channel, six clips, two anchors"
+          }
+        ],
+        "compatibility": [
+          "USB-C cables",
+          "Lightning cables",
+          "Desktop power leads"
+        ],
+        "availability": "In stock",
+        "legalDisclosures": [
+          "Adhesion depends on desk surface texture.",
+          "Cables shown for context only."
+        ]
+      }
+    }
+  ],
+  "needs-license": [
+    {
+      "sourceName": "AliExpress public page reference",
+      "sourceUrl": "https://example.com/aliexpress/reference-shelf",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Public product reference retained for sourcing review only; images are not published without authorization.",
+      "issues": [
+        {
+          "code": "image-license-not-approved",
+          "message": "Images are not approved for storefront publication"
+        },
+        {
+          "code": "too-few-images",
+          "message": "reference-desk-shelf-review needs at least 2 local images",
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "missing-images": []
+}

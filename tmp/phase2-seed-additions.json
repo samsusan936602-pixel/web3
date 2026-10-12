@@ -1,0 +1,531 @@
+{
+  "products": [
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/duo-wireless-charger-power-stand",
+      "category": "charging-docks",
+      "id": "od-web-satechi-duo-wireless-power-stand",
+      "slug": "satechi-duo-wireless-power-stand",
+      "name": "Satechi Duo Wireless Power Stand",
+      "description": "A portable wireless charging power stand with a phone stand, earbuds charging base, and USB-C output for flexible desk or travel charging.",
+      "price": 69.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/apple-liquid-travel-kit.png"],
+      "specifications": [
+        { "name": "Battery", "value": "10000mAh portable charging capacity" },
+        { "name": "Charging zones", "value": "Wireless phone stand, earbuds pad, and USB-C output" },
+        { "name": "Desk role", "value": "Battery-backed charging stand for shared desks" }
+      ],
+      "compatibility": ["iPhone", "AirPods", "Qi wireless charging", "USB-C devices"]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/trio-wireless-charging-pad",
+      "category": "charging-docks",
+      "id": "od-web-satechi-trio-wireless-pad",
+      "slug": "satechi-trio-wireless-charging-pad",
+      "name": "Satechi Trio Wireless Charging Pad",
+      "description": "A flat 3-in-1 wireless charging pad for phone, watch, and earbuds with a low-profile footprint for nightstands and desks.",
+      "price": 83.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/charge-dock.png"],
+      "specifications": [
+        { "name": "Charging zones", "value": "Phone pad, watch area, and earbuds pad" },
+        { "name": "Form", "value": "Flat desktop charging pad" },
+        { "name": "Desk role", "value": "Keeps three daily devices in one charging zone" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "Qi wireless charging"]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/qi2-trio-wireless-charging-pad",
+      "category": "travel-kits",
+      "id": "od-web-satechi-qi2-trio-wireless-pad",
+      "slug": "satechi-qi2-trio-wireless-charging-pad",
+      "name": "Satechi Qi2 Trio Wireless Charging Pad",
+      "description": "A foldable Qi2 3-in-1 charging pad for phone, watch, and earbuds with travel adapters and a compact packable build.",
+      "price": 129.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/apple-liquid-charging-trio.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 magnetic charging up to 15W" },
+        { "name": "Included", "value": "Travel adapters and USB-C charging cable" },
+        { "name": "Travel role", "value": "Packable three-device charging pad" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/onthego-2-in-1-charger",
+      "category": "travel-kits",
+      "id": "od-web-satechi-onthego-2-in-1-charger",
+      "slug": "satechi-onthego-2-in-1-charger",
+      "name": "Satechi OntheGo 2-in-1 Charger",
+      "description": "A compact foldable Qi2 charger for phone and watch with scratch-resistant materials for travel, home, and office use.",
+      "price": 79.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 phone charging up to 15W with a watch charging area" },
+        { "name": "Form", "value": "Foldable 2-in-1 travel charger" },
+        { "name": "Travel role", "value": "Minimal two-device kit for bags and nightstands" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/onthego-3-in-1-charger",
+      "category": "travel-kits",
+      "id": "od-web-satechi-onthego-3-in-1-charger",
+      "slug": "satechi-onthego-3-in-1-charger",
+      "name": "Satechi OntheGo 3-in-1 Charger",
+      "description": "A foldable 3-in-1 travel charger with phone, watch, and earbuds charging zones plus a travel pouch.",
+      "price": 99.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/apple-liquid-charging-trio.png"],
+      "specifications": [
+        { "name": "Charging zones", "value": "Phone, watch, and earbuds" },
+        { "name": "Included", "value": "USB-C cable, travel pouch, and product manual" },
+        { "name": "Power", "value": "Requires a minimum 36W USB-C power adapter" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "USB-C power"]
+    },
+    {
+      "sourceName": "Native Union official product page",
+      "sourceUrl": "https://www.nativeunion.com/products/rise-2-in-1-magnetic-wireless-charger",
+      "category": "charging-docks",
+      "id": "od-web-native-union-rise-2-in-1",
+      "slug": "native-union-rise-2-in-1-magnetic-charger",
+      "name": "Native Union Rise 2-in-1 Magnetic Charger",
+      "description": "A space-saving Qi2 magnetic stand for phone and earbuds with a weighted base and minimalist desk profile.",
+      "price": 79.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/scene-minimal-desk.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 magnetic wireless charging up to 15W" },
+        { "name": "Device zones", "value": "Phone stand and earbuds charging pad" },
+        { "name": "Desk role", "value": "Compact two-device charging station" }
+      ],
+      "compatibility": ["iPhone", "AirPods", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Native Union official product page",
+      "sourceUrl": "https://www.nativeunion.com/products/voyage-2-in-1-magnetic-wireless-charger",
+      "category": "travel-kits",
+      "id": "od-web-native-union-voyage-2-in-1",
+      "slug": "native-union-voyage-2-in-1-magnetic-charger",
+      "name": "Native Union Voyage 2-in-1 Magnetic Charger",
+      "description": "A foldable two-device magnetic wireless charger that works as a pad or phone stand for travel and bedside setups.",
+      "price": 99.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Form", "value": "Folds between charging pad and stand modes" },
+        { "name": "Device zones", "value": "Phone charging area and watch charging puck" },
+        { "name": "Travel role", "value": "Compact phone and watch charger" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "USB-C power", "magnetic charging"]
+    },
+    {
+      "sourceName": "Native Union official product page",
+      "sourceUrl": "https://www.nativeunion.com/products/rise-magnetic-wireless-charger",
+      "category": "charging-docks",
+      "id": "od-web-native-union-rise-magnetic-charger",
+      "slug": "native-union-rise-magnetic-wireless-charger",
+      "name": "Native Union Rise Magnetic Wireless Charger",
+      "description": "A foldable Qi2 magnetic wireless charger that can charge flat or standing for a tailored desk or nightstand setup.",
+      "price": 59.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/scene-work-from-home.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 magnetic wireless charging" },
+        { "name": "Form", "value": "Flat or angled stand charging positions" },
+        { "name": "Desk role", "value": "Single-device viewing and charging anchor" }
+      ],
+      "compatibility": ["iPhone", "Qi2", "USB-C power", "magnetic charging"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/hirise-3-deluxe",
+      "category": "charging-docks",
+      "id": "od-web-twelve-south-hirise-3-deluxe",
+      "slug": "twelve-south-hirise-3-deluxe",
+      "name": "Twelve South HiRise 3 Deluxe",
+      "description": "A premium 3-in-1 charging stand for phone, watch, and earbuds with a raised phone position and small desktop footprint.",
+      "price": 99.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/homepage-hero-setup.png"],
+      "specifications": [
+        { "name": "Charging zones", "value": "Phone stand, pop-up watch charger, and base pad" },
+        { "name": "Materials", "value": "Aluminum stand with soft-touch charging surfaces" },
+        { "name": "Desk role", "value": "Vertical multi-device charging for visible desks" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "USB-C power"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/hirise-2-deluxe",
+      "category": "charging-docks",
+      "id": "od-web-twelve-south-hirise-2-deluxe",
+      "slug": "twelve-south-hirise-2-deluxe",
+      "name": "Twelve South HiRise 2 Deluxe",
+      "description": "A 2-in-1 magnetic charging stand for phone and earbuds with an adjustable phone angle and compact base.",
+      "price": 79.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/pdp-charge-dock-detail.png"],
+      "specifications": [
+        { "name": "Charging zones", "value": "Phone stand and base charging pad" },
+        { "name": "Angle", "value": "Adjustable raised phone viewing position" },
+        { "name": "Desk role", "value": "Two-device charging stand for desks and bedsides" }
+      ],
+      "compatibility": ["iPhone", "AirPods", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/butterfly-2-in-1-magsafe-charger",
+      "category": "travel-kits",
+      "id": "od-web-twelve-south-butterfly-2-in-1",
+      "slug": "twelve-south-butterfly-2-in-1-charger",
+      "name": "Twelve South ButterFly 2-in-1 Charger",
+      "description": "An ultra-compact folding dual charger for phone and watch that packs close to earbuds-case size for travel.",
+      "price": 79.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/apple-liquid-charging-trio.png"],
+      "specifications": [
+        { "name": "Form", "value": "Pocket-size foldable 2-in-1 charger" },
+        { "name": "Included", "value": "USB-C power adapter and international plug adapters" },
+        { "name": "Travel role", "value": "Phone and watch charging in a compact travel case" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "USB-C power"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/butterfly-se-2-in-1-qi2-charger",
+      "category": "travel-kits",
+      "id": "od-web-twelve-south-butterfly-se",
+      "slug": "twelve-south-butterfly-se-2-in-1-charger",
+      "name": "Twelve South ButterFly SE 2-in-1 Charger",
+      "description": "A palm-size foldable Qi2 dual charger for phone and watch with a soft-touch finish and compact travel profile.",
+      "price": 79.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 phone charging up to 15W" },
+        { "name": "Form", "value": "Foldable 2-in-1 charger and display stand" },
+        { "name": "Travel role", "value": "Small charger for hotel desks and bags" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/plugbug-multiport-usbc-charger-with-find-my",
+      "category": "travel-kits",
+      "id": "od-web-twelve-south-plugbug-usb-c",
+      "slug": "twelve-south-plugbug-usb-c-charger",
+      "name": "Twelve South PlugBug USB-C Charger",
+      "description": "A slim multiport USB-C wall charger with high-output charging options and built-in location support for travel bags.",
+      "price": 79.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/monitor-light.png"],
+      "specifications": [
+        { "name": "Power", "value": "50W and 120W USB-C charging options" },
+        { "name": "Ports", "value": "Multiport USB-C charging layout" },
+        { "name": "Travel role", "value": "Slim charger for bags, airports, and hotel outlets" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "iPad", "USB-C devices"]
+    },
+    {
+      "sourceName": "Nomad official product page",
+      "sourceUrl": "https://nomadgoods.com/products/stand-one-max-4th-gen-silver",
+      "category": "charging-docks",
+      "id": "od-web-nomad-stand-one-max",
+      "slug": "nomad-stand-one-max-qi2",
+      "name": "Nomad Stand One Max",
+      "description": "A metal-and-glass 3-in-1 Qi2 charging stand with dedicated phone, watch, and earbuds charging positions.",
+      "price": 165,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/scene-minimal-desk.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 magnetic phone charging up to 25W where supported" },
+        { "name": "Materials", "value": "Weighted metal and glass construction" },
+        { "name": "Desk role", "value": "Premium visible charging dock" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Nomad official product page",
+      "sourceUrl": "https://nomadgoods.com/products/stand-one-4th-gen-silver",
+      "category": "charging-docks",
+      "id": "od-web-nomad-stand-one",
+      "slug": "nomad-stand-one-qi2",
+      "name": "Nomad Stand One",
+      "description": "A weighted Qi2 magnetic charging stand for phone and earbuds with a premium metal and glass build.",
+      "price": 125,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/scene-work-from-home.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 magnetic phone charging up to 25W where supported" },
+        { "name": "Secondary zone", "value": "Qi pad for earbuds or a second small device" },
+        { "name": "Desk role", "value": "Weighted charging stand for one-hand phone removal" }
+      ],
+      "compatibility": ["iPhone", "AirPods", "Qi2", "USB-C power"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/nova-3-in-1-wireless-charging-station",
+      "category": "charging-docks",
+      "id": "od-web-journey-nova-3-in-1-station",
+      "slug": "journey-nova-3-in-1-charging-station",
+      "name": "Journey NOVA 3-in-1 Charging Station",
+      "description": "A sculptural 3-in-1 wireless charging station for phone, watch, and earbuds with a compact desk presence.",
+      "price": 139.99,
+      "images": ["/images/orbit-owned/apple-liquid-charging-trio.png", "/images/orbit-owned/homepage-hero-setup.png"],
+      "specifications": [
+        { "name": "Charging zones", "value": "Phone, watch, and earbuds" },
+        { "name": "Phone output", "value": "Wireless phone charging up to 15W" },
+        { "name": "Desk role", "value": "Decor-forward charging station for desks and nightstands" }
+      ],
+      "compatibility": ["iPhone", "Apple Watch", "AirPods", "USB-C power"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/alti-wireless-charging-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-journey-alti-desk-mat",
+      "slug": "journey-alti-wireless-charging-desk-mat",
+      "name": "Journey ALTI Wireless Charging Desk Mat",
+      "description": "A reversible desk mat with a detachable wireless charging panel and hidden document storage for cleaner desk organization.",
+      "price": 129.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/pdp-desk-mat-detail.png"],
+      "specifications": [
+        { "name": "Surface", "value": "Reversible vegan leather and felt desk surface" },
+        { "name": "Charging", "value": "Wireless phone and earbuds charging panel" },
+        { "name": "Organization", "value": "Concealed document hideaway" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "keyboards", "mice"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/alti-ultra-fast-wireless-charging-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-journey-alti-ultra-desk-mat",
+      "slug": "journey-alti-ultra-wireless-charging-desk-mat",
+      "name": "Journey ALTI Ultra Desk Mat",
+      "description": "A large reversible desk mat with fast wireless charging, felt and vegan leather surfaces, and hidden document storage.",
+      "price": 169.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/scene-work-from-home.png"],
+      "specifications": [
+        { "name": "Size", "value": "Large desk surface for keyboard, mouse, and notebook zones" },
+        { "name": "Charging", "value": "Fast wireless phone and earbuds charging panel" },
+        { "name": "Organization", "value": "Document hideaway between surfaces" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "keyboards", "mice"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/alti-lift-wireless-charging-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-journey-alti-lift-desk-mat",
+      "slug": "journey-alti-lift-wireless-charging-desk-mat",
+      "name": "Journey ALTI Lift Desk Mat",
+      "description": "A Qi2 fast wireless charging desk mat with a detachable angled phone stand and reversible workspace surface.",
+      "price": 149.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/homepage-hero-setup.png"],
+      "specifications": [
+        { "name": "Charging", "value": "Qi2 15W phone charging with detachable charging stand" },
+        { "name": "Size", "value": "37 cm by 82.5 cm desk surface" },
+        { "name": "Desk role", "value": "Combines workspace mat, charging, and phone visibility" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "keyboards", "mice", "Qi2"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/alti-slim-wireless-charging-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-journey-alti-slim-desk-mat",
+      "slug": "journey-alti-slim-wireless-charging-desk-mat",
+      "name": "Journey ALTI Slim Desk Mat",
+      "description": "A slimmer wireless charging desk mat for compact modern desks with vegan leather, felt, and hidden document storage.",
+      "price": 129.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/scene-minimal-desk.png"],
+      "specifications": [
+        { "name": "Size", "value": "30 cm by 83 cm compact desk surface" },
+        { "name": "Charging", "value": "Detachable wireless charging panel" },
+        { "name": "Desk role", "value": "Compact charging mat for smaller monitor setups" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "keyboards", "mice"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/alti-play-performance-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-journey-alti-play-desk-mat",
+      "slug": "journey-alti-play-performance-desk-mat",
+      "name": "Journey ALTI Play Performance Desk Mat",
+      "description": "A performance desk mat with a fine-weave surface, wireless charging panel, and stable rubber underside for larger setups.",
+      "price": 119.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/scene-creator-setup.png"],
+      "specifications": [
+        { "name": "Surface", "value": "Fine-weave performance cloth surface" },
+        { "name": "Size", "value": "40 cm by 100 cm desk surface" },
+        { "name": "Charging", "value": "Wireless charging panel for phone and earbuds" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "keyboards", "mice"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/nexa-laptop-sleeve-with-wireless-charging",
+      "category": "desk-mats",
+      "id": "od-web-journey-nexa-laptop-sleeve",
+      "slug": "journey-nexa-wireless-charging-laptop-sleeve",
+      "name": "Journey NEXA Wireless Charging Laptop Sleeve",
+      "description": "A 4-in-1 laptop sleeve that opens into a portable desk surface and includes two wireless charging pads.",
+      "price": 129.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/apple-liquid-travel-kit.png"],
+      "specifications": [
+        { "name": "Capacity", "value": "Fits 13-inch to 16-inch laptop classes" },
+        { "name": "Charging", "value": "Two wireless charging pads for phone and earbuds" },
+        { "name": "Travel role", "value": "Sleeve, desk mat, mousepad, and charger in one" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "travel desks"]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2",
+      "category": "desk-mats",
+      "id": "od-web-journey-nexa-gen-2-laptop-sleeve",
+      "slug": "journey-nexa-gen-2-wireless-charging-laptop-sleeve",
+      "name": "Journey NEXA Gen 2 Wireless Charging Sleeve",
+      "description": "A second-generation laptop sleeve with built-in wireless charging that opens flat into a portable work surface.",
+      "price": 139.99,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Capacity", "value": "Fits 13-inch to 16-inch laptop classes" },
+        { "name": "Charging", "value": "Integrated phone or earbuds wireless charging" },
+        { "name": "Travel role", "value": "Protective sleeve and portable desk surface" }
+      ],
+      "compatibility": ["MacBook", "iPhone", "AirPods", "travel desks"]
+    },
+    {
+      "sourceName": "Orbitkey official product page",
+      "sourceUrl": "https://www.orbitkey.com/products/magnetic-cable-holder-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-orbitkey-magnetic-cable-holder",
+      "slug": "orbitkey-magnetic-cable-holder",
+      "name": "Orbitkey Magnetic Cable Holder",
+      "description": "A magnetic cable holder for Orbitkey desk mats that keeps charging and USB-C cables in easy reach.",
+      "price": 12,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/pdp-desk-mat-detail.png"],
+      "specifications": [
+        { "name": "Compatibility", "value": "Works with Orbitkey Desk Mat toolbar" },
+        { "name": "Material", "value": "Durable zinc alloy with plated finish" },
+        { "name": "Desk role", "value": "Prevents cables from slipping off the desk" }
+      ],
+      "compatibility": ["USB-C cables", "charging cables", "desk mats", "MacBook desks"]
+    },
+    {
+      "sourceName": "Orbitkey official product page",
+      "sourceUrl": "https://www.orbitkey.com/products/workspace-duo",
+      "category": "desk-mats",
+      "id": "od-web-orbitkey-workspace-duo",
+      "slug": "orbitkey-workspace-duo",
+      "name": "Orbitkey Workspace Duo",
+      "description": "A bundled workspace organization set pairing a desk mat with a Nest organizer for cables, adapters, and daily desk tools.",
+      "price": 179.84,
+      "images": ["/images/desk-mat.png", "/images/orbit-owned/homepage-hero-setup.png"],
+      "specifications": [
+        { "name": "Bundle", "value": "Desk Mat and Nest organizer" },
+        { "name": "Organization", "value": "Document hideaway, cable control, and adjustable storage" },
+        { "name": "Desk role", "value": "Full desk organization starter set" }
+      ],
+      "compatibility": ["MacBook", "USB-C cables", "desk accessories", "keyboards", "mice"]
+    },
+    {
+      "sourceName": "Orbitkey official product page",
+      "sourceUrl": "https://www.orbitkey.com/products/desk-pouch",
+      "category": "travel-kits",
+      "id": "od-web-orbitkey-desk-pouch",
+      "slug": "orbitkey-desk-pouch",
+      "name": "Orbitkey Desk Pouch",
+      "description": "A self-standing expandable pouch for organizing small tech, pens, cables, and desk accessories at home or on the go.",
+      "price": 34.90,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Form", "value": "Self-standing pouch with expandable storage" },
+        { "name": "Access", "value": "Fold-down panel for visibility" },
+        { "name": "Travel role", "value": "Keeps small tech and desk tools organized" }
+      ],
+      "compatibility": ["USB-C cables", "chargers", "AirPods", "desk accessories"]
+    },
+    {
+      "sourceName": "Orbitkey official product page",
+      "sourceUrl": "https://www.orbitkey.com/products/konmari-orbitkey-desk-pouch",
+      "category": "travel-kits",
+      "id": "od-web-orbitkey-konmari-desk-pouch",
+      "slug": "orbitkey-konmari-desk-pouch",
+      "name": "Orbitkey KonMari Desk Pouch",
+      "description": "A limited-edition desk pouch with expandable storage and a fold-down panel for organized access to small essentials.",
+      "price": 39.90,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/scene-minimal-desk.png"],
+      "specifications": [
+        { "name": "Form", "value": "Expandable self-standing desk pouch" },
+        { "name": "Access", "value": "Fold-down visibility panel" },
+        { "name": "Travel role", "value": "Organizes cables, adapters, and small personal items" }
+      ],
+      "compatibility": ["USB-C cables", "chargers", "AirPods", "desk accessories"]
+    },
+    {
+      "sourceName": "Native Union official product page",
+      "sourceUrl": "https://www.nativeunion.com/products/stow-accessory-organizer",
+      "category": "travel-kits",
+      "id": "od-web-native-union-stow-organizer",
+      "slug": "native-union-stow-accessory-organizer",
+      "name": "Native Union Stow Accessory Organizer",
+      "description": "A water-repellent tech organizer with elastic loops, flexible pockets, and quick-access storage for daily carry accessories.",
+      "price": 49.99,
+      "images": ["/images/orbit-owned/apple-liquid-travel-kit.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Organization", "value": "Elastic loops, flexible pockets, and exterior pocket" },
+        { "name": "Material", "value": "Water-repellent construction with plant-based leather alternative accents" },
+        { "name": "Travel role", "value": "Stores cables, chargers, adapters, and small devices" }
+      ],
+      "compatibility": ["USB-C cables", "chargers", "AirPods", "travel adapters"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-for-macbook",
+      "category": "mac-stands",
+      "id": "od-web-twelve-south-curve",
+      "slug": "twelve-south-curve-stand",
+      "name": "Twelve South Curve Stand",
+      "description": "A fixed-height desktop laptop stand that raises a MacBook screen and camera while improving airflow.",
+      "price": 59.99,
+      "images": ["/images/laptop-stand.png", "/images/orbit-owned/homepage-hero-setup.png"],
+      "specifications": [
+        { "name": "Lift", "value": "Raises laptop screen about 6.5 inches" },
+        { "name": "Design", "value": "One-piece desktop stand with open airflow" },
+        { "name": "Desk role", "value": "Improves camera height with external keyboard and mouse" }
+      ],
+      "compatibility": ["MacBook", "laptops", "external keyboards", "external mice"]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-mini",
+      "category": "mac-stands",
+      "id": "od-web-twelve-south-curve-mini",
+      "slug": "twelve-south-curve-mini-stand",
+      "name": "Twelve South Curve Mini Stand",
+      "description": "A fold-flat aluminum tablet stand that raises an iPad or compact screen up to 6 inches for calls, sketching, and hands-free work.",
+      "price": 49.99,
+      "images": ["/images/laptop-stand.png", "/images/orbit-owned/apple-liquid-travel-kit.png"],
+      "specifications": [
+        { "name": "Lift", "value": "Raises tablet screens up to 6 inches" },
+        { "name": "Form", "value": "Fold-flat aluminum stand" },
+        { "name": "Travel role", "value": "Portable stand for tablets and compact screens" }
+      ],
+      "compatibility": ["iPad", "tablets", "Bluetooth keyboards", "travel desks"]
+    },
+    {
+      "sourceName": "Native Union official product page",
+      "sourceUrl": "https://www.nativeunion.com/products/rise-laptop-stand",
+      "category": "mac-stands",
+      "id": "od-web-native-union-rise-laptop-stand",
+      "slug": "native-union-rise-laptop-stand",
+      "name": "Native Union Rise Laptop Stand",
+      "description": "An origami-inspired foldable laptop stand that elevates a notebook to a more comfortable viewing angle.",
+      "price": 19.99,
+      "images": ["/images/laptop-stand.png", "/images/orbit-owned/scene-travel-desk.png"],
+      "specifications": [
+        { "name": "Form", "value": "Foldable portable laptop stand" },
+        { "name": "Angle", "value": "Raises a laptop up to a 20-degree viewing angle" },
+        { "name": "Travel role", "value": "Lightweight stand for mobile workstations" }
+      ],
+      "compatibility": ["MacBook", "iPad", "laptops", "tablets"]
+    }
+  ]
+}

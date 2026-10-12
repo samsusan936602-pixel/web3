@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "externalId": "curve-flex",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-flex-for-macbook",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.twelvesouth.com/cdn/shop/files/TS_CurveFlex_Hero_Black_HiRes_450x450.jpg?v=1769626954",
+        "http://www.twelvesouth.com/cdn/shop/files/TS_CurveFlex_Hero_Black_HiRes.jpg?v=1769626954"
+      ],
+      "product": {
+        "id": "od-import-curve-flex",
+        "slug": "curve-flex",
+        "category": "mac-stands",
+        "name": "Curve Flex",
+        "description": "Meet Curve Flex, the MacBook stand as flexible and mobile as MacBook. Position Curve Flex as a desktop wedge or elevate it for the perfect desktop setup. Flex the stand up to 22 inches for eye-level video calls or to align your MacBook screen with your external display. When it’s time to switch locations, fold Flex and slip it into the included neoprene travel sleeve. \nWhat you’ll love about Curve Flex: \n\n\nElevates your MacBook screen + camera up to 22 inches\n\n\nAdjusts your keyboard angle from 0 to 45 degrees  \n\n\nFolds flat to go wherever your MacBook goes\n\nAvailable in Matte Black or Matte White",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "curve-flex",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

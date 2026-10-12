@@ -1,0 +1,252 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "ADVANINCH home" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e4]: AN
+      - generic [ref=e5]: ADVANINCH
+    - navigation "Primary navigation" [ref=e6]:
+      - link "Mac Stands" [ref=e7] [cursor=pointer]:
+        - /url: /categories/mac-stands/
+      - link "Charging Docks" [ref=e8] [cursor=pointer]:
+        - /url: /categories/charging-docks/
+      - link "USB-C Hubs" [ref=e9] [cursor=pointer]:
+        - /url: /categories/usb-c-hubs/
+      - link "Desk Mats" [ref=e10] [cursor=pointer]:
+        - /url: /categories/desk-mats/
+      - link "Keyboard & Input" [ref=e11] [cursor=pointer]:
+        - /url: /categories/keyboard-input/
+      - link "Travel Kits" [ref=e12] [cursor=pointer]:
+        - /url: /categories/travel-kits/
+      - link "Policies" [ref=e13] [cursor=pointer]:
+        - /url: /#policies
+    - generic [ref=e14]:
+      - button "Search products" [ref=e15] [cursor=pointer]
+      - link "Account" [ref=e18] [cursor=pointer]:
+        - /url: /account/
+      - button "Open cart with 0 items" [ref=e21] [cursor=pointer]:
+        - generic [ref=e24]: "0"
+  - main [ref=e25]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - button "Zoom ESR Qi2 3-in-1 CryoBoost Station image" [ref=e28]:
+          - img "ESR Qi2 3-in-1 CryoBoost Station" [ref=e29]
+          - generic [ref=e30]: Hero
+        - generic [ref=e31]:
+          - button "View hero image for ESR Qi2 3-in-1 CryoBoost Station" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: Hero
+          - button "View in setup image for ESR Qi2 3-in-1 CryoBoost Station" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: In setup
+          - button "View detail image for ESR Qi2 3-in-1 CryoBoost Station" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]: Detail
+          - button "View in setup image for ESR Qi2 3-in-1 CryoBoost Station" [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: In setup
+      - generic [ref=e40]:
+        - link "Back to category" [ref=e41] [cursor=pointer]:
+          - /url: /categories/charging-docks/
+        - paragraph [ref=e42]: Apple-compatible charging anchor
+        - heading "ESR Qi2 3-in-1 CryoBoost Station" [level=1] [ref=e43]
+        - paragraph [ref=e44]: A Qi2 wireless charging station with phone, watch, and earbuds zones plus active cooling for busy desktop charging.
+        - strong [ref=e45]: $90
+        - generic [ref=e46]:
+          - generic [ref=e47]: In stock and ready to ship
+          - generic [ref=e48]: Ready to add
+        - generic "ESR Qi2 3-in-1 CryoBoost Station compatibility" [ref=e50]:
+          - strong [ref=e51]: "Works with:"
+          - generic [ref=e52]: iPhone, Apple Watch, AirPods, USB-C power
+        - button "Add to setup" [ref=e53] [cursor=pointer]
+        - paragraph [ref=e56]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - region "ESR Qi2 3-in-1 CryoBoost Station service details" [ref=e57]:
+        - article [ref=e58]:
+          - heading "Shipping" [level=2] [ref=e59]
+          - paragraph [ref=e60]: Ships in 1-3 business days. Delivery estimates are shown again during checkout.
+        - article [ref=e61]:
+          - heading "Returns" [level=2] [ref=e62]
+          - paragraph [ref=e63]: Return unused items within 7 days in original condition. Review the returns policy before purchase.
+        - article [ref=e64]:
+          - heading "Warranty" [level=2] [ref=e65]
+          - paragraph [ref=e66]: Includes a one-year limited warranty against defects in materials and workmanship under normal personal use.
+        - article [ref=e67]:
+          - heading "Safety" [level=2] [ref=e68]
+          - paragraph [ref=e69]: Use certified adapters, keep powered accessories dry, and review compatibility before purchase.
+    - region "ESR Qi2 3-in-1 CryoBoost Station buying details" [ref=e70]:
+      - article [ref=e71]:
+        - paragraph [ref=e72]: Why buy
+        - heading "Why it works" [level=2] [ref=e73]
+        - list [ref=e74]:
+          - listitem [ref=e75]: Creates one visible home for iPhone, Apple Watch, and AirPods without spreading chargers across the desk.
+          - listitem [ref=e78]: Keeps a single rear cable path so the charging zone reads as part of the workspace.
+          - listitem [ref=e81]: Pairs naturally with MacBook stands, USB-C hubs, and desk mats.
+      - article [ref=e84]:
+        - paragraph [ref=e85]: Fit
+        - heading "Compatibility" [level=2] [ref=e86]
+        - list [ref=e87]:
+          - listitem [ref=e88]: iPhone
+          - listitem [ref=e91]: Apple Watch
+          - listitem [ref=e94]: AirPods
+          - listitem [ref=e97]: Qi2
+          - listitem [ref=e100]: USB-C power
+          - listitem [ref=e103]: Start with a clear surface, then place this where your hand reaches naturally.
+          - listitem [ref=e106]: Leave enough open desk area for writing, mouse movement, or a notebook.
+      - article [ref=e109]:
+        - paragraph [ref=e110]: Specs
+        - heading "Specs and notices" [level=2] [ref=e111]
+        - generic [ref=e112]:
+          - article [ref=e113]:
+            - generic [ref=e114]: Charging
+            - strong [ref=e115]: Qi2 wireless charging with three device zones
+          - article [ref=e116]:
+            - generic [ref=e117]: Feature
+            - strong [ref=e118]: Active cooling helps manage charging temperature
+          - article [ref=e119]:
+            - generic [ref=e120]: Desk role
+            - strong [ref=e121]: Multi-device charging station for desks and nightstands
+        - group [ref=e122]:
+          - generic "Review compatibility, safety, and policy notes" [ref=e123] [cursor=pointer]
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - heading "Complete the setup" [level=2] [ref=e126]
+        - paragraph [ref=e127]: Pieces from other categories that pair naturally with this product.
+      - generic [ref=e128]:
+        - article [ref=e129]:
+          - link "View Orbitkey Desk Mat" [ref=e131] [cursor=pointer]:
+            - /url: /products/orbitkey-desk-mat/
+            - img "Orbitkey Desk Mat" [ref=e132]
+          - generic [ref=e133]:
+            - link "Orbitkey Desk Mat" [ref=e134] [cursor=pointer]:
+              - /url: /products/orbitkey-desk-mat/
+            - generic [ref=e135]: $80
+          - generic "Orbitkey Desk Mat buying signals" [ref=e136]:
+            - generic [ref=e137]: In stock
+            - generic [ref=e138]: MacBook desks
+          - button "Quick add" [ref=e139] [cursor=pointer]
+        - article [ref=e140]:
+          - link "View Harber Professional Leather Desk Mat" [ref=e142] [cursor=pointer]:
+            - /url: /products/harber-professional-leather-desk-mat/
+            - img "Harber Professional Leather Desk Mat" [ref=e143]
+          - generic [ref=e144]:
+            - link "Harber Professional Leather Desk Mat" [ref=e145] [cursor=pointer]:
+              - /url: /products/harber-professional-leather-desk-mat/
+            - generic [ref=e146]: $129
+          - generic "Harber Professional Leather Desk Mat buying signals" [ref=e147]:
+            - generic [ref=e148]: In stock
+            - generic [ref=e149]: MacBook desks
+          - button "Quick add" [ref=e150] [cursor=pointer]
+        - article [ref=e151]:
+          - link "View Corsair MM700 Extended Desk Mat" [ref=e153] [cursor=pointer]:
+            - /url: /products/corsair-mm700-extended-desk-mat/
+            - img "Corsair MM700 Extended Desk Mat" [ref=e154]
+          - generic [ref=e155]:
+            - link "Corsair MM700 Extended Desk Mat" [ref=e156] [cursor=pointer]:
+              - /url: /products/corsair-mm700-extended-desk-mat/
+            - generic [ref=e157]: $60
+          - generic "Corsair MM700 Extended Desk Mat buying signals" [ref=e158]:
+            - generic [ref=e159]: In stock
+            - generic [ref=e160]: keyboards
+          - button "Quick add" [ref=e161] [cursor=pointer]
+        - article [ref=e162]:
+          - link "View Harber London Leather Desk Mat" [ref=e164] [cursor=pointer]:
+            - /url: /products/harber-london-leather-desk-mat/
+            - img "Harber London Leather Desk Mat" [ref=e165]
+          - generic [ref=e166]:
+            - link "Harber London Leather Desk Mat" [ref=e167] [cursor=pointer]:
+              - /url: /products/harber-london-leather-desk-mat/
+            - generic [ref=e168]: $91
+          - generic "Harber London Leather Desk Mat buying signals" [ref=e169]:
+            - generic [ref=e170]: In stock
+            - generic [ref=e171]: MacBook desks
+          - button "Quick add" [ref=e172] [cursor=pointer]
+  - contentinfo [ref=e173]:
+    - generic [ref=e174]:
+      - generic [ref=e175]:
+        - link "AN ADVANINCH" [ref=e176] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e177]: AN
+          - generic [ref=e178]: ADVANINCH
+        - paragraph [ref=e179]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+        - paragraph [ref=e180]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+        - link "support@advenorace.com" [ref=e181] [cursor=pointer]:
+          - /url: mailto:support@advenorace.com
+        - paragraph [ref=e182]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - generic [ref=e183]:
+        - group [ref=e184]:
+          - generic "Shop" [ref=e185] [cursor=pointer]
+          - link "Mac Stands" [ref=e186] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+          - link "Charging Docks" [ref=e187] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+          - link "USB-C Hubs" [ref=e188] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+          - link "Desk Mats" [ref=e189] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+          - link "Keyboard & Input" [ref=e190] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+          - link "Travel Kits" [ref=e191] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+        - group [ref=e192]:
+          - generic "Help" [ref=e193] [cursor=pointer]
+          - link "Support Center" [ref=e194] [cursor=pointer]:
+            - /url: /support/
+          - link "Returns Portal" [ref=e195] [cursor=pointer]:
+            - /url: /returns/
+          - link "Warranty Claim" [ref=e196] [cursor=pointer]:
+            - /url: /warranty/
+          - link "Account" [ref=e197] [cursor=pointer]:
+            - /url: /account/
+          - link "Privacy Settings" [ref=e198] [cursor=pointer]:
+            - /url: /policies/do-not-sell-share/
+        - group [ref=e199]:
+          - generic "Policies & Compliance" [ref=e200] [cursor=pointer]
+          - generic [ref=e201]:
+            - generic [ref=e202]:
+              - link "Shipping Policy" [ref=e203] [cursor=pointer]:
+                - /url: /policies/shipping/
+              - link "Returns and Refunds" [ref=e204] [cursor=pointer]:
+                - /url: /policies/returns/
+              - link "Privacy Policy" [ref=e205] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - link "Cookie Notice" [ref=e206] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - link "Payment and Billing" [ref=e207] [cursor=pointer]:
+                - /url: /policies/payment-billing/
+              - link "Terms of Service" [ref=e208] [cursor=pointer]:
+                - /url: /policies/terms/
+            - generic [ref=e209]:
+              - link "Accessibility Statement" [ref=e210] [cursor=pointer]:
+                - /url: /policies/accessibility/
+              - link "Warranty" [ref=e211] [cursor=pointer]:
+                - /url: /policies/warranty/
+              - link "Do Not Sell or Share" [ref=e212] [cursor=pointer]:
+                - /url: /policies/do-not-sell-share/
+              - link "California Proposition 65" [ref=e213] [cursor=pointer]:
+                - /url: /policies/prop-65/
+              - link "Product Safety" [ref=e214] [cursor=pointer]:
+                - /url: /policies/product-safety/
+              - link "Legal Notice" [ref=e215] [cursor=pointer]:
+                - /url: /policies/legal-notice/
+    - generic "Payment methods and copyright" [ref=e216]:
+      - generic [ref=e217]:
+        - generic [ref=e218]: Payment methods
+        - generic "Payment methods" [ref=e219]:
+          - img "Visa" [ref=e220]: VISA
+          - img "Mastercard" [ref=e221]
+          - img "American Express" [ref=e224]: AMERICANEXPRESS
+          - img "PayPal" [ref=e225]
+          - img "Apple Pay" [ref=e226]: Pay
+      - paragraph [ref=e229]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - strong: Your cart is empty
+        - paragraph: Add a few anchor pieces to build the setup.
+      - generic:
+        - generic: Subtotal
+        - strong: $0
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - alert [ref=e241]

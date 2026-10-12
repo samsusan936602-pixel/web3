@@ -1,0 +1,1189 @@
+{
+  "products": [
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/thunderbolt-4-multimedia-pro-dock",
+      "category": "usb-c-hubs",
+      "id": "od-web-satechi-thunderbolt-4-multimedia-pro-dock",
+      "slug": "satechi-thunderbolt-4-multimedia-pro-dock",
+      "name": "Satechi Thunderbolt 4 Multimedia Pro Dock",
+      "description": "A Thunderbolt 4 desktop dock with wide port expansion, dual-display support, built-in NVMe SSD enclosure, and high-wattage laptop charging.",
+      "price": 349.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Ports",
+          "value": "16-in-1 desktop connectivity with Thunderbolt, USB, Ethernet, audio, and card access"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 96W host charging"
+        },
+        {
+          "name": "Desk role",
+          "value": "Primary workstation dock for displays, storage, and peripherals"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "USB-C displays",
+        "Ethernet",
+        "SD cards"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/thunderbolt-4-slim-hub",
+      "category": "usb-c-hubs",
+      "id": "od-web-satechi-thunderbolt-4-slim-hub",
+      "slug": "satechi-thunderbolt-4-slim-hub",
+      "name": "Satechi Thunderbolt 4 Slim Hub",
+      "description": "A compact Thunderbolt 4 hub for expanding one host port into multiple high-bandwidth downstream ports.",
+      "price": 199.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 4 up to 40Gbps"
+        },
+        {
+          "name": "Ports",
+          "value": "Three downstream Thunderbolt 4 ports plus USB-A"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 60W host charging"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "USB4",
+        "USB-C storage",
+        "external displays"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/onthego-foldable-stand-hub",
+      "category": "usb-c-hubs",
+      "id": "od-web-satechi-onthego-foldable-stand-hub",
+      "slug": "satechi-onthego-foldable-stand-hub",
+      "name": "Satechi OntheGo Foldable Stand Hub",
+      "description": "A foldable laptop and tablet stand with integrated USB-C hub ports for portable display, storage, and card-reader workflows.",
+      "price": 79.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Fold-flat stand with integrated USB-C cable"
+        },
+        {
+          "name": "Ports",
+          "value": "HDMI, USB-C, USB-A, SD, and microSD access"
+        },
+        {
+          "name": "Power",
+          "value": "USB-C passthrough charging up to 100W"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "iPad",
+        "USB-C displays",
+        "SD cards",
+        "USB peripherals"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/aluminum-stand-hub-for-ipad-pro",
+      "category": "usb-c-hubs",
+      "id": "od-web-satechi-aluminum-stand-and-hub",
+      "slug": "satechi-aluminum-stand-and-hub",
+      "name": "Satechi Aluminum Stand & Hub",
+      "description": "An adjustable aluminum tablet stand with a built-in USB-C hub for HDMI, USB, audio, and card access.",
+      "price": 99.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Adjustable aluminum stand and USB-C hub"
+        },
+        {
+          "name": "Ports",
+          "value": "HDMI, USB-A, USB-C PD, audio, SD, and microSD"
+        },
+        {
+          "name": "Desk role",
+          "value": "Turns a tablet into a compact external-display workstation"
+        }
+      ],
+      "compatibility": [
+        "iPad",
+        "USB-C tablets",
+        "USB-C displays",
+        "SD cards",
+        "USB peripherals"
+      ]
+    },
+    {
+      "sourceName": "OWC official product page",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-hub",
+      "category": "usb-c-hubs",
+      "id": "od-web-owc-thunderbolt-hub",
+      "slug": "owc-thunderbolt-hub",
+      "name": "OWC Thunderbolt Hub",
+      "description": "A compact Thunderbolt hub that turns one host connection into multiple Thunderbolt ports and a USB-A port.",
+      "price": 149.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Ports",
+          "value": "Four Thunderbolt USB-C ports and one USB-A port"
+        },
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 4 and USB4-class expansion"
+        },
+        {
+          "name": "Desk role",
+          "value": "Adds high-speed downstream ports for storage and displays"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "Thunderbolt 3",
+        "USB4",
+        "USB-C devices"
+      ]
+    },
+    {
+      "sourceName": "OWC official product page",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-dock",
+      "category": "usb-c-hubs",
+      "id": "od-web-owc-11-port-thunderbolt-dock",
+      "slug": "owc-11-port-thunderbolt-dock",
+      "name": "OWC 11-Port Thunderbolt Dock",
+      "description": "An 11-port Thunderbolt dock for connecting displays, Ethernet, audio, card readers, and USB peripherals through one host cable.",
+      "price": 229.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Ports",
+          "value": "Thunderbolt, USB, Ethernet, audio, SD, and microSD"
+        },
+        {
+          "name": "Display",
+          "value": "Supports high-resolution external display workflows"
+        },
+        {
+          "name": "Desk role",
+          "value": "Permanent one-cable desk dock"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "Thunderbolt 3",
+        "Ethernet",
+        "SD cards"
+      ]
+    },
+    {
+      "sourceName": "OWC official product page",
+      "sourceUrl": "https://www.owc.com/solutions/usb-c-travel-dock",
+      "category": "usb-c-hubs",
+      "id": "od-web-owc-usb-c-travel-dock",
+      "slug": "owc-usb-c-travel-dock",
+      "name": "OWC USB-C Travel Dock",
+      "description": "A small USB-C travel dock with HDMI, USB, card access, and pass-through power for mobile work setups.",
+      "price": 54.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Ports",
+          "value": "HDMI, USB-A, SD, and USB-C power passthrough"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 100W pass-through charging"
+        },
+        {
+          "name": "Travel role",
+          "value": "Essential ports in a compact travel dock"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "iPad",
+        "USB-C",
+        "HDMI displays",
+        "SD cards"
+      ]
+    },
+    {
+      "sourceName": "OWC official product page",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-5-hub",
+      "category": "usb-c-hubs",
+      "id": "od-web-owc-thunderbolt-5-hub",
+      "slug": "owc-thunderbolt-5-hub",
+      "name": "OWC Thunderbolt 5 Hub",
+      "description": "A Thunderbolt 5 hub for expanding a single host connection into high-bandwidth downstream ports for displays, storage, and peripherals.",
+      "price": 189.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 5 with up to 80Gbps bidirectional data speed"
+        },
+        {
+          "name": "Ports",
+          "value": "Three downstream Thunderbolt 5 ports plus USB-A"
+        },
+        {
+          "name": "Desk role",
+          "value": "Future-ready expansion for high-performance workstations"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 5",
+        "Thunderbolt 4",
+        "USB4",
+        "USB-C devices"
+      ]
+    },
+    {
+      "sourceName": "OWC official product page",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-5-dock",
+      "category": "usb-c-hubs",
+      "id": "od-web-owc-thunderbolt-5-dock",
+      "slug": "owc-thunderbolt-5-dock",
+      "name": "OWC Thunderbolt 5 Dock",
+      "description": "A high-performance Thunderbolt 5 desktop dock with broad USB-C compatibility for displays, storage, network, and accessories.",
+      "price": 329.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 5-class dock connectivity"
+        },
+        {
+          "name": "Ports",
+          "value": "Thunderbolt, USB, Ethernet, audio, and card access"
+        },
+        {
+          "name": "Desk role",
+          "value": "Full workstation dock for modern and future systems"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 5",
+        "Thunderbolt 4",
+        "USB4",
+        "USB-C devices"
+      ]
+    },
+    {
+      "sourceName": "CalDigit official product page",
+      "sourceUrl": "https://www.caldigit.com/thunderbolt-4-element-hub/",
+      "category": "usb-c-hubs",
+      "id": "od-web-caldigit-thunderbolt-4-element-hub",
+      "slug": "caldigit-thunderbolt-4-element-hub",
+      "name": "CalDigit Thunderbolt 4 Element Hub",
+      "description": "A compact Thunderbolt 4 and USB4 hub with multiple downstream ports for displays, fast storage, and accessories.",
+      "price": 249.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 4 up to 40Gbps"
+        },
+        {
+          "name": "Ports",
+          "value": "Thunderbolt 4 and USB-A expansion"
+        },
+        {
+          "name": "Desk role",
+          "value": "Small high-bandwidth hub for modular desks"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "USB4",
+        "USB-C displays",
+        "USB storage"
+      ]
+    },
+    {
+      "sourceName": "CalDigit official product page",
+      "sourceUrl": "https://www.caldigit.com/thunderbolt-5-element-5-hub/",
+      "category": "usb-c-hubs",
+      "id": "od-web-caldigit-element-5-hub",
+      "slug": "caldigit-element-5-hub",
+      "name": "CalDigit Element 5 Hub",
+      "description": "A Thunderbolt 5 hub with downstream Thunderbolt ports for high-bandwidth storage, displays, and USB-C peripherals.",
+      "price": 299.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 5 with USB4 v2 compatibility"
+        },
+        {
+          "name": "Ports",
+          "value": "Multiple downstream Thunderbolt 5 ports"
+        },
+        {
+          "name": "Desk role",
+          "value": "Future-ready hub for storage and display expansion"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 5",
+        "Thunderbolt 4",
+        "USB4",
+        "USB-C devices"
+      ]
+    },
+    {
+      "sourceName": "CalDigit official product page",
+      "sourceUrl": "https://www.caldigit.com/thunderbolt-station-4/",
+      "category": "usb-c-hubs",
+      "id": "od-web-caldigit-ts4-thunderbolt-dock",
+      "slug": "caldigit-ts4-thunderbolt-dock",
+      "name": "CalDigit TS4 Thunderbolt Dock",
+      "description": "An 18-port Thunderbolt 4 dock with high-wattage laptop charging, 2.5GbE, display support, and broad workstation connectivity.",
+      "price": 399.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Ports",
+          "value": "18 ports including Thunderbolt, USB, Ethernet, audio, and card readers"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 98W laptop charging"
+        },
+        {
+          "name": "Networking",
+          "value": "2.5GbE wired networking"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "USB-C displays",
+        "Ethernet",
+        "SD cards"
+      ]
+    },
+    {
+      "sourceName": "CalDigit official product page",
+      "sourceUrl": "https://www.caldigit.com/usb-c-hdmi-dock/",
+      "category": "usb-c-hubs",
+      "id": "od-web-caldigit-usb-c-hdmi-dock",
+      "slug": "caldigit-usb-c-hdmi-dock",
+      "name": "CalDigit USB-C HDMI Dock",
+      "description": "A USB-C and Thunderbolt-compatible HDMI dock with laptop charging, card reader access, and dual-display workflows.",
+      "price": 269.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Display",
+          "value": "Dual 4K 60Hz HDMI display support where supported"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 94W laptop charging"
+        },
+        {
+          "name": "Ports",
+          "value": "USB, Ethernet, audio, and SD card access"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "USB-C",
+        "Thunderbolt 3",
+        "HDMI displays",
+        "SD cards"
+      ]
+    },
+    {
+      "sourceName": "CalDigit official product page",
+      "sourceUrl": "https://www.caldigit.com/usb-c-soho-dock/",
+      "category": "usb-c-hubs",
+      "id": "od-web-caldigit-usb-c-soho-dock",
+      "slug": "caldigit-usb-c-soho-dock",
+      "name": "CalDigit USB-C SOHO Dock",
+      "description": "A compact USB-C dock for 4K display, fast data, card reader, and pass-through charging workflows.",
+      "price": 99.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "USB-C 10Gbps performance"
+        },
+        {
+          "name": "Display",
+          "value": "4K 60Hz monitor support"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 90W laptop charging with pass-through power"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "USB-C",
+        "HDMI displays",
+        "DisplayPort displays",
+        "SD cards"
+      ]
+    },
+    {
+      "sourceName": "CalDigit official product page",
+      "sourceUrl": "https://www.caldigit.com/usb-c-pro-dock/",
+      "category": "usb-c-hubs",
+      "id": "od-web-caldigit-usb-c-pro-dock",
+      "slug": "caldigit-usb-c-pro-dock",
+      "name": "CalDigit USB-C Pro Dock",
+      "description": "A universal USB-C and Thunderbolt dock for dual display, Ethernet, audio, USB, and laptop charging workflows.",
+      "price": 199.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Connection",
+          "value": "USB-C and Thunderbolt 3 host compatibility"
+        },
+        {
+          "name": "Display",
+          "value": "Dual display support where supported"
+        },
+        {
+          "name": "Desk role",
+          "value": "Cross-platform one-cable workstation dock"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "USB-C",
+        "Thunderbolt 3",
+        "Ethernet",
+        "external displays"
+      ]
+    },
+    {
+      "sourceName": "Plugable official product page",
+      "sourceUrl": "https://plugable.com/products/tbt4-udz",
+      "category": "usb-c-hubs",
+      "id": "od-web-plugable-tbt4-udz-thunderbolt-dock",
+      "slug": "plugable-tbt4-udz-thunderbolt-dock",
+      "name": "Plugable TBT4-UDZ Thunderbolt Dock",
+      "description": "A 16-in-1 Thunderbolt 4 docking station with flexible HDMI and DisplayPort display outputs, Ethernet, USB, card readers, and host charging.",
+      "price": 269.95,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Ports",
+          "value": "16-in-1 Thunderbolt dock connectivity"
+        },
+        {
+          "name": "Display",
+          "value": "Dual 4K display support on supported systems"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 100W host charging"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "USB4",
+        "HDMI displays",
+        "DisplayPort displays"
+      ]
+    },
+    {
+      "sourceName": "Plugable official product page",
+      "sourceUrl": "https://plugable.com/products/tbt4-hub3c",
+      "category": "usb-c-hubs",
+      "id": "od-web-plugable-tbt4-hub3c-thunderbolt-hub",
+      "slug": "plugable-tbt4-hub3c-thunderbolt-hub",
+      "name": "Plugable TBT4-HUB3C Thunderbolt Hub",
+      "description": "A Thunderbolt 4 and USB4 hub with three downstream Thunderbolt ports, USB-A, and host charging for compact desk expansion.",
+      "price": 175.99,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Bandwidth",
+          "value": "Thunderbolt 4 and USB4 connectivity"
+        },
+        {
+          "name": "Ports",
+          "value": "Three downstream Thunderbolt ports plus USB-A"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 60W host charging"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "Thunderbolt 4",
+        "USB4",
+        "Thunderbolt 3",
+        "USB-C devices"
+      ]
+    },
+    {
+      "sourceName": "Plugable official product page",
+      "sourceUrl": "https://plugable.com/products/ud-4vpd",
+      "category": "usb-c-hubs",
+      "id": "od-web-plugable-ud-4vpd-usb4-dock",
+      "slug": "plugable-ud-4vpd-usb4-dock",
+      "name": "Plugable UD-4VPD USB4 Dock",
+      "description": "An 11-in-1 USB4 docking station with dual HDMI 2.1 outputs, host power delivery, Ethernet, and everyday USB expansion.",
+      "price": 199.95,
+      "images": [
+        "/images/cable-dock.png",
+        "/images/orbit-owned/apple-liquid-mac-workspace.png"
+      ],
+      "specifications": [
+        {
+          "name": "Display",
+          "value": "Dual HDMI outputs up to 4K 120Hz where supported"
+        },
+        {
+          "name": "Power",
+          "value": "Up to 100W power delivery"
+        },
+        {
+          "name": "Ports",
+          "value": "USB4 host, HDMI, Ethernet, audio, and USB expansion"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "USB4",
+        "Thunderbolt",
+        "HDMI displays",
+        "Ethernet"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/satechi-dual-vertical-laptop-stand",
+      "category": "mac-stands",
+      "id": "od-web-satechi-dual-vertical-laptop-stand",
+      "slug": "satechi-dual-vertical-laptop-stand",
+      "name": "Satechi Dual Vertical Laptop Stand",
+      "description": "An aluminum vertical stand with adjustable slots for holding laptops, tablets, or phones upright beside a monitor.",
+      "price": 49.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Dual-slot vertical aluminum stand"
+        },
+        {
+          "name": "Protection",
+          "value": "Non-slip padded grips protect devices"
+        },
+        {
+          "name": "Desk role",
+          "value": "Creates space for closed-display setups"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "iPad",
+        "laptops",
+        "tablets",
+        "external displays"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/satechi-r1-aluminum-hinge-holder-pro-stand-for-macbook-2015-2016-nintendo-switch-iphone-7-samsung-s8-and-more",
+      "category": "mac-stands",
+      "id": "od-web-satechi-r1-aluminum-foldable-stand",
+      "slug": "satechi-r1-aluminum-foldable-stand",
+      "name": "Satechi R1 Aluminum Foldable Stand",
+      "description": "A foldable aluminum hinge stand for tablets, phones, and compact laptops with adjustable viewing angles.",
+      "price": 49.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Adjustment",
+          "value": "Adjustable hinge angle"
+        },
+        {
+          "name": "Material",
+          "value": "Aluminum body with protective grips"
+        },
+        {
+          "name": "Travel role",
+          "value": "Portable stand for tablets and small screens"
+        }
+      ],
+      "compatibility": [
+        "iPad",
+        "MacBook",
+        "tablets",
+        "phones",
+        "Bluetooth keyboards"
+      ]
+    },
+    {
+      "sourceName": "MOFT official product page",
+      "sourceUrl": "https://www.moft.us/products/moft-stand-non-adhesive-version",
+      "category": "mac-stands",
+      "id": "od-web-moft-non-adhesive-laptop-stand",
+      "slug": "moft-non-adhesive-laptop-stand",
+      "name": "MOFT Non-Adhesive Laptop Stand",
+      "description": "An ultra-thin portable laptop stand with two height modes and a non-adhesive design for mobile work.",
+      "price": 29.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Profile",
+          "value": "About 0.1 inch thin and 3 oz"
+        },
+        {
+          "name": "Adjustment",
+          "value": "2-inch and 3-inch lift modes"
+        },
+        {
+          "name": "Travel role",
+          "value": "Slides into a laptop bag for mobile posture support"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "travel desks",
+        "external keyboards"
+      ]
+    },
+    {
+      "sourceName": "MOFT official product page",
+      "sourceUrl": "https://www.moft.us/products/invisible-stand",
+      "category": "mac-stands",
+      "id": "od-web-moft-invisible-stand",
+      "slug": "moft-invisible-stand",
+      "name": "MOFT Invisible Stand",
+      "description": "A slim folding laptop stand with ventilation cutouts, grip grooves, and two ergonomic lift angles.",
+      "price": 29.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Profile",
+          "value": "Ultra-slim folding stand"
+        },
+        {
+          "name": "Capacity",
+          "value": "Supports laptops up to 11 lb"
+        },
+        {
+          "name": "Desk role",
+          "value": "Improves laptop angle and airflow"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "travel desks",
+        "external keyboards"
+      ]
+    },
+    {
+      "sourceName": "MOFT official product page",
+      "sourceUrl": "https://www.moft.us/products/moft-carry-sleeve",
+      "category": "mac-stands",
+      "id": "od-web-moft-laptop-carry-sleeve",
+      "slug": "moft-laptop-carry-sleeve",
+      "name": "MOFT Laptop Carry Sleeve",
+      "description": "A laptop carry sleeve that converts into a stand and includes expandable storage for power adapters and essentials.",
+      "price": 64.95,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Sizes",
+          "value": "13-inch, 14-inch, 15-inch, and 16-inch laptop options"
+        },
+        {
+          "name": "Stand",
+          "value": "2-inch and 3-inch lift modes"
+        },
+        {
+          "name": "Travel role",
+          "value": "Sleeve, storage, and laptop stand in one"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "USB-C chargers",
+        "travel desks"
+      ]
+    },
+    {
+      "sourceName": "MOFT official product page",
+      "sourceUrl": "https://www.moft.us/products/moft-z-5-in-1-sit-stand-desk",
+      "category": "mac-stands",
+      "id": "od-web-moft-z-sit-stand-laptop-desk",
+      "slug": "moft-z-sit-stand-laptop-desk",
+      "name": "MOFT Z Sit-Stand Laptop Desk",
+      "description": "A foldable sit-stand laptop desk with multiple working modes for ergonomic desk, couch, and travel setups.",
+      "price": 69.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Modes",
+          "value": "Five folding positions including sit and stand modes"
+        },
+        {
+          "name": "Capacity",
+          "value": "Supports laptops up to 22 lb"
+        },
+        {
+          "name": "Desk role",
+          "value": "Portable posture tool for varied work locations"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "tablets",
+        "travel desks"
+      ]
+    },
+    {
+      "sourceName": "MOFT official product page",
+      "sourceUrl": "https://www.moft.us/products/airflow-stand",
+      "category": "mac-stands",
+      "id": "od-web-moft-airflow-stand",
+      "slug": "moft-airflow-stand",
+      "name": "MOFT Airflow Stand",
+      "description": "A thin adhesive laptop stand designed to improve airflow and add two ergonomic typing angles.",
+      "price": 24,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Profile",
+          "value": "About 0.1 inch thin and 2.3 oz"
+        },
+        {
+          "name": "Adjustment",
+          "value": "2-inch and 3-inch lift modes"
+        },
+        {
+          "name": "Cooling",
+          "value": "Ventilation-focused fold pattern"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "travel desks",
+        "external keyboards"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/slim-ex1-wireless-keyboard",
+      "category": "keyboard-input",
+      "id": "od-web-satechi-slim-ex1-wireless-keyboard",
+      "slug": "satechi-slim-ex1-wireless-keyboard",
+      "name": "Satechi Slim EX1 Wireless Keyboard",
+      "description": "A slim wireless keyboard with multi-device connectivity, quiet keys, and a compact layout for Mac and cross-platform desks.",
+      "price": 49.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Connection",
+          "value": "Bluetooth and 2.4GHz receiver connectivity"
+        },
+        {
+          "name": "Layout",
+          "value": "Compact slim keyboard layout"
+        },
+        {
+          "name": "Desk role",
+          "value": "Quiet everyday input for Mac and PC workspaces"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Bluetooth",
+        "USB-C receiver"
+      ]
+    },
+    {
+      "sourceName": "Logitech official product page",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/mx-master-4-business.html",
+      "category": "keyboard-input",
+      "id": "od-web-logitech-mx-master-4-for-business",
+      "slug": "logitech-mx-master-4-for-business",
+      "name": "Logitech MX Master 4 for Business",
+      "description": "A premium wireless productivity mouse with 8K DPI tracking, quiet clicks, Logi Bolt USB-C receiver, and multi-device control.",
+      "price": 119.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Sensor",
+          "value": "Darkfield high-precision 200-8000 DPI tracking"
+        },
+        {
+          "name": "Connection",
+          "value": "Logi Bolt USB-C receiver and Bluetooth"
+        },
+        {
+          "name": "Power",
+          "value": "USB-C charging with up to 70 days of use"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "ChromeOS",
+        "iPadOS",
+        "Bluetooth"
+      ]
+    },
+    {
+      "sourceName": "Logitech official product page",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/mx-anywhere-3s-business-wireless-mouse.html",
+      "category": "keyboard-input",
+      "id": "od-web-logitech-mx-anywhere-3s-for-business",
+      "slug": "logitech-mx-anywhere-3s-for-business",
+      "name": "Logitech MX Anywhere 3S for Business",
+      "description": "A compact wireless productivity mouse with quiet clicks, 8K DPI tracking, Logi Bolt, Bluetooth, and USB-C charging.",
+      "price": 99.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Sensor",
+          "value": "8K DPI tracking for varied surfaces"
+        },
+        {
+          "name": "Connection",
+          "value": "Logi Bolt receiver and Bluetooth"
+        },
+        {
+          "name": "Power",
+          "value": "USB-C charging with up to 70 days of use"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "ChromeOS",
+        "iPadOS",
+        "Bluetooth"
+      ]
+    },
+    {
+      "sourceName": "Logitech official product page",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/m650-signature-for-business.html",
+      "category": "keyboard-input",
+      "id": "od-web-logitech-signature-m650-for-business",
+      "slug": "logitech-signature-m650-for-business",
+      "name": "Logitech Signature M650 for Business",
+      "description": "A wireless business mouse with SmartWheel scrolling, quiet clicks, Logi Bolt, Bluetooth, and long battery life.",
+      "price": 37.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Scrolling",
+          "value": "SmartWheel precision and speed scrolling"
+        },
+        {
+          "name": "Connection",
+          "value": "Logi Bolt receiver and Bluetooth"
+        },
+        {
+          "name": "Power",
+          "value": "AA battery with long-life runtime"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "ChromeOS",
+        "iPadOS",
+        "Bluetooth"
+      ]
+    },
+    {
+      "sourceName": "Logitech official product page",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/m520-business.html",
+      "category": "keyboard-input",
+      "id": "od-web-logitech-signature-wired-m520-for-business",
+      "slug": "logitech-signature-wired-m520-for-business",
+      "name": "Logitech Signature Wired M520 for Business",
+      "description": "A USB-C wired business mouse with quiet clicks, SmartWheel scrolling, and multi-OS deployment support.",
+      "price": 26.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Connection",
+          "value": "USB-C wired plug-and-play"
+        },
+        {
+          "name": "Scrolling",
+          "value": "SmartWheel precision and speed scrolling"
+        },
+        {
+          "name": "Desk role",
+          "value": "Reliable wired input for managed workspaces"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "ChromeOS",
+        "USB-C"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k5-max-qmk-via-wireless-custom-mechanical-keyboard",
+      "category": "keyboard-input",
+      "id": "od-web-keychron-k5-max-keyboard",
+      "slug": "keychron-k5-max-keyboard",
+      "name": "Keychron K5 Max Keyboard",
+      "description": "A full-size low-profile wireless mechanical keyboard with 2.4GHz, Bluetooth, wired modes, and QMK/VIA customization.",
+      "price": 114.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Layout",
+          "value": "100 percent low-profile keyboard"
+        },
+        {
+          "name": "Connection",
+          "value": "2.4GHz, Bluetooth, and USB-C wired modes"
+        },
+        {
+          "name": "Customization",
+          "value": "QMK/VIA key remapping support"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Bluetooth",
+        "USB-C keyboards"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k5-ultra-slim-wireless-mechanical-keyboard",
+      "category": "keyboard-input",
+      "id": "od-web-keychron-k5-ultra-slim-keyboard",
+      "slug": "keychron-k5-ultra-slim-keyboard",
+      "name": "Keychron K5 Ultra-Slim Keyboard",
+      "description": "A full-size ultra-slim wireless mechanical keyboard with Mac and Windows keycaps, Bluetooth, and USB-C wired mode.",
+      "price": 74.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Layout",
+          "value": "Full-size ultra-slim keyboard"
+        },
+        {
+          "name": "Connection",
+          "value": "Bluetooth wireless and USB-C wired modes"
+        },
+        {
+          "name": "Desk role",
+          "value": "Low-profile mechanical input for full-size desks"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Bluetooth",
+        "USB-C keyboards"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k11-max-qmk-via-wireless-custom-mechanical-keyboard",
+      "category": "keyboard-input",
+      "id": "od-web-keychron-k11-max-keyboard",
+      "slug": "keychron-k11-max-keyboard",
+      "name": "Keychron K11 Max Keyboard",
+      "description": "A low-profile Alice-layout wireless mechanical keyboard with 2.4GHz, Bluetooth, wired modes, and programmable controls.",
+      "price": 104.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Layout",
+          "value": "65 percent Alice low-profile keyboard"
+        },
+        {
+          "name": "Connection",
+          "value": "2.4GHz, Bluetooth, and USB-C wired modes"
+        },
+        {
+          "name": "Customization",
+          "value": "QMK/VIA key remapping support"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Bluetooth",
+        "USB-C keyboards"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard",
+      "category": "keyboard-input",
+      "id": "od-web-keychron-b1-pro-ultra-slim-keyboard",
+      "slug": "keychron-b1-pro-ultra-slim-keyboard",
+      "name": "Keychron B1 Pro Ultra-Slim Keyboard",
+      "description": "An ultra-slim wireless keyboard with 2.4GHz, Bluetooth, and wired modes for compact desk and travel workflows.",
+      "price": 39.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Profile",
+          "value": "Ultra-slim portable keyboard"
+        },
+        {
+          "name": "Connection",
+          "value": "2.4GHz, Bluetooth, and USB-C wired modes"
+        },
+        {
+          "name": "Travel role",
+          "value": "Lightweight input for mobile work kits"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Bluetooth",
+        "USB-C keyboards"
+      ]
+    }
+  ]
+}

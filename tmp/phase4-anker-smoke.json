@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "externalId": "B2557122",
+      "sourceName": "www.anker.com",
+      "sourceUrl": "https://www.anker.com/products/a2557-maggo-qi2-wireless-charging-station-magsafe-compatible",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B2557T21_TD01_V3.png?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/products/A2557121_TD01_V1.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A2557121_TD03_V2_7f6e3dab-f372-43ee-bba9-097f6f20f1e9.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A2557121_Rich_image_TD02_US_V2.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/612-zUJDfdL._AC_SL1500.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71dgSsCMsdL._AC_SL1500.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71JDw0VgecL._AC_SL1500.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71bEVFK0QSL._AC_SL1500.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A2557121_Rich_image_US_V2.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B2557121_Rich_image_TD05_US_V2.jpg?v=1764230659",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B2557111_TD01_V3.png?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/products/A2557111_TD01_V1.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A2557111_Rich_image_TD02_US_V2.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A2557111_TD03_V2.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/610kTukBuSL._AC_SL1500.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71sUMGjvbgL._AC_SL1500.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71-2NyL1o3L._AC_SL1500.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71nViK5tfsL._AC_SL1500.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/718rfW96zFL._AC_SL1500.jpg?v=1761620899",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B2557111_Rich_image_TD05_US_V2.jpg?v=1761620899"
+      ],
+      "product": {
+        "id": "od-import-anker-maggo-wireless-charging-station-foldable-3-in-1",
+        "slug": "anker-maggo-wireless-charging-station-foldable-3-in-1",
+        "category": "charging-docks",
+        "name": "Anker MagGo Wireless Charging Station (Foldable 3-in-1)",
+        "description": "15W Ultra-Fast Charging: Unlock the power of high-speed 15W charging, backed by Qi2 certification. Seamlessly compatible with MagSafe, it&apos;s high-speed char",
+        "price": 109.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "b2557122",
+            "optionValues": {},
+            "price": 109.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

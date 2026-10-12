@@ -1,0 +1,3 @@
+[    5196ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://advenorace.com/favicon.ico:0
+[  166923ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://m.stripe.com/6:0
+[  166923ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://m.stripe.com/6:0

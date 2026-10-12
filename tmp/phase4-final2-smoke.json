@@ -1,0 +1,201 @@
+{
+  "products": [
+    {
+      "externalId": "PROF-DESK-MAT-M-BROWN",
+      "sourceName": "www.harberlondon.com",
+      "sourceUrl": "https://www.harberlondon.com/products/professional-leather-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-1-min_17e75be1-7794-4dae-aee9-65dcd98624f7_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-3-min_337773b5-8a77-488c-9e82-c70be32eaba5_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-4-min_61346ecf-9c3f-4ef0-9d1d-cf3d22083c69_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-2-min_13841bad-7198-412a-80a4-4dd0a6b9813e_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Black-1-min_1b8ff297-61ae-48ee-a003-65b442844ec6_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Black-3-min_80b9d68e-5821-4886-a3be-d30cae67b776_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Black-4-min_4c747da3-3d6e-46b1-a99b-cf4dbf12c26f_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Black-2-min_221d57dc-df47-4da8-8f16-1e16c6630d3a_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Caoba-1-min_252ecdf6-7614-4fdf-a164-95b268835d10_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Caoba-3-min_8f307dd3-d954-4efe-8097-ebc26f335928_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Caoba-4-min_868c4209-c82c-468e-af47-661d3fd1b6b0_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Caoba-2-min_5867ba25-a5c7-4d4a-98cb-fbc9cf66a304_1500x1500.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-1-min_17e75be1-7794-4dae-aee9-65dcd98624f7_1200x1200.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-3-min_337773b5-8a77-488c-9e82-c70be32eaba5_1200x1200.jpg?v=1727950119",
+        "https://www.harberlondon.com/cdn/shop/files/Desk-Mat-Harber-London-Brown-4-min_61346ecf-9c3f-4ef0-9d1d-cf3d22083c69_1200x1200.jpg?v=1727950119"
+      ],
+      "product": {
+        "id": "od-import-professional-leather-desk-mat",
+        "slug": "professional-leather-desk-mat",
+        "category": "desk-mats",
+        "name": "Professional Leather Desk Mat",
+        "description": "• Rich Pebbled Leather.• Perfect for professional settings, work, home office or gaming.• Transforms your workspace.• Protects your desk and gear against bumps and scratches.• Grips well to all desk surfaces.• Soft to the touch.• Expertly handcrafted by us, in our workshop in Spain.",
+        "price": 239,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "prof-desk-mat-m-brown",
+            "optionValues": {},
+            "price": 239,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "TECH-DOPP-KIT-TAN",
+      "sourceName": "www.harberlondon.com",
+      "sourceUrl": "https://www.harberlondon.com/products/tech-dopp-kit",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan---1_1500x1500.jpg?v=1716905348",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan--8_1500x1500.jpg?v=1716905351",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan--10_1500x1500.jpg?v=1716905355",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Tan_1500x1500.jpg?v=1716905358",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan---2_1500x1500.jpg?v=1716905361",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Black--1_1500x1500.jpg?v=1716905365",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Black-2_1500x1500.jpg?v=1716905368",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Black-3_1500x1500.jpg?v=1716905372",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Black-4_1500x1500.jpg?v=1716905375",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Black--2_1500x1500.jpg?v=1716905379",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-DB-1_1500x1500.jpg?v=1716905383",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-DB-2_1500x1500.jpg?v=1716905387",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-DB-4_1500x1500.jpg?v=1716905389",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-DB_1500x1500.jpg?v=1716905392",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-DB-5_1500x1500.jpg?v=1716905396",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Navy_1500x1500.jpg?v=1716905399",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Navy-2_1500x1500.jpg?v=1716905402",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Navy-3_1500x1500.jpg?v=1716905405",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Navy-6_1500x1500.jpg?v=1716905409",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Dopp-Kit-Navy-4_1500x1500.jpg?v=1716905412",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Army-1-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Army-3-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Army-5-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Army-4-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Army-2-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Grey-1-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Grey-3-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Grey-5-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Grey-4-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Grey-2-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Stone-1-Harber-London-min_a5525222-d314-476e-b02d-0820277ab92a_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Stone-3-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Stone-5-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Stone-4-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/files/Tech-Dopp-Kit-Stone-2-Harber-London-min_1500x1500.jpg?v=1742821449",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan---1_1200x1200.jpg?v=1716905348",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan--8_1200x1200.jpg?v=1716905351",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Doop-Kit-Tan--10_1200x1200.jpg?v=1716905355"
+      ],
+      "product": {
+        "id": "od-import-tech-dopp-kit",
+        "slug": "tech-dopp-kit",
+        "category": "travel-kits",
+        "name": "Tech Dopp Kit",
+        "description": "Compact leather tech dopp kit with built-in pockets and cord organisers, designed to keep your everyday essentials neatly stored and tangle-free.",
+        "price": 209,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "tech-dopp-kit-tan",
+            "optionValues": {},
+            "price": 209,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Compartments",
+            "value": "3"
+          },
+          {
+            "name": "Closure Type",
+            "value": "Zipper closure"
+          },
+          {
+            "name": "Lining Material",
+            "value": "100% Cotton Twill"
+          },
+          {
+            "name": "Hardware",
+            "value": "Premium full-grain leather, Handcrafted construction"
+          }
+        ],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-COTG67K-US",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/onthego-67w-slim-wall-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-wall-chargers-satechi-575372.webp?v=1758768735&width=3000",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-wall-chargers-satechi-575372.webp?v=1758768735&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-black-367026.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-121716.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-789293.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-952547.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-292034.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-wall-chargers-satechi-310662.webp?v=1758768919&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-sand-490720.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-640666.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-777839.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-505615.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-355572.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-wall-chargers-satechi-755264.webp?v=1758769040&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-desert-rose-237027.webp?v=1758742887&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-997215.webp?v=1758741977&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-715291.webp?v=1758741977&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-688034.webp?v=1758741977&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-715740.webp?v=1758741977&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-841014.webp?v=1758741977&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-589507.webp?v=1758741977&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-67w-slim-wall-charger-satechi-986977.webp?v=1758741977&width=800"
+      ],
+      "product": {
+        "id": "od-import-onthego-67w-slim-wall-charger",
+        "slug": "onthego-67w-slim-wall-charger",
+        "category": "travel-kits",
+        "name": "OntheGo™ 67W Slim Wall Charger",
+        "description": "Power up anywhere with the OntheGo™ 67W Slim Wall Charger—a fast, ultra-slim charging solution built for your on-the-move lifestyle. Dual USB-C ports and advanced GaN technology deliver high-speed power in a sleek, travel-ready design. Whether you’re working remotely, jet-setting for business, or keeping multiple devices charged at home, this compact charger won’t weigh you down.",
+        "price": 59.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-cotg67k-us",
+            "optionValues": {},
+            "price": 59.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+
+> orbit-desk-storefront@0.1.0 dev
+> next dev -p 3000
+
+   ▲ Next.js 15.5.20
+   - Local:        http://localhost:3000
+   - Network:      http://198.18.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 31.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 80.8s (9728 modules)
+ GET / 200 in 31014ms
+ GET / 200 in 690ms
+ ✓ Compiled in 13.6s (9714 modules)
+ ✓ Compiled in 2000ms (9714 modules)
+ GET / 200 in 1812ms
+ ✓ Compiled in 1721ms (9714 modules)
+ ✓ Compiled in 3.1s (9714 modules)
+ GET / 200 in 204ms
+ ✓ Compiled in 3.2s (9714 modules)
+ GET / 200 in 252ms
+ ✓ Compiled in 5.6s (9714 modules)
+ GET / 200 in 517ms
+ ✓ Compiled in 1416ms (9714 modules)
+ GET / 200 in 195ms
+ ✓ Compiled in 1401ms (9714 modules)
+ GET / 200 in 334ms
+ ✓ Compiled in 3.1s (9714 modules)
+ ✓ Compiled in 5.8s (9714 modules)
+ ✓ Compiled in 1695ms (9714 modules)
+ ✓ Compiled in 1866ms (9714 modules)
+ ✓ Compiled in 2.5s (9714 modules)
+ ✓ Compiled in 3.7s (9714 modules)
+ ✓ Compiled in 3.1s (9714 modules)
+ GET / 200 in 1922ms
+ GET / 200 in 103ms
+ GET / 200 in 56ms
+ GET / 200 in 138ms
+ GET / 200 in 695ms
+ ✓ Compiled in 3.5s (9714 modules)
+ GET / 200 in 932ms
+ ○ Compiling /categories/[slug] ...
+ ✓ Compiled /categories/[slug] in 16.7s (9732 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 16s (10079 modules)
+ GET / 500 in 19351ms
+ GET /categories/charging-docks/ 500 in 25991ms
+ GET /categories/mac-stands/ 500 in 25535ms
+ GET /categories/usb-c-hubs/ 500 in 25499ms
+ GET /categories/desk-mats/ 500 in 25301ms
+ GET /categories/keyboard-input/ 500 in 24077ms
+ GET /categories/travel-kits/ 500 in 36059ms
+ GET /categories/travel-kits/ 200 in 2681ms
+ GET /categories/travel-kits/ 200 in 2708ms
+ GET /categories/travel-kits/ 200 in 2713ms
+ GET / 200 in 3583ms
+ ○ Compiling /products/[slug] ...
+ ✓ Compiled /products/[slug] in 4.9s (10087 modules)
+ GET /products/satechi-aluminum-stand-and-hub/ 200 in 9104ms
+ GET / 200 in 881ms
+ GET / 200 in 597ms
+[?25h

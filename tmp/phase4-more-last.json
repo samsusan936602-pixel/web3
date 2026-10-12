@@ -1,0 +1,116 @@
+{
+  "products": [
+    {
+      "externalId": "desk-mat-slim",
+      "sourceName": "www.orbitkey.com",
+      "sourceUrl": "https://www.orbitkey.com/products/desk-mat-slim",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.orbitkey.com/cdn/shop/files/OrbitkeyDeskMat-Slim-Black-1_1200x1200.jpg?v=1751955306",
+        "http://www.orbitkey.com/cdn/shop/files/OrbitkeyDeskMat-Slim-Black-2_1200x1200.jpg?v=1751955306",
+        "http://www.orbitkey.com/cdn/shop/files/OrbitkeyDeskMat-Slim-Black-3_1200x1200.jpg?v=1751955306"
+      ],
+      "product": {
+        "id": "od-import-desk-mat-slim",
+        "slug": "desk-mat-slim",
+        "category": "desk-mats",
+        "name": "Desk Mat Slim",
+        "description": "A clever solution to organize and optimise your workspace. Document hideaway to store loose papers and notes. Magnetic cable holder keeps cables in place. Anti-slip backing reduces movement and sliding. Suitable for both right and left-handed users. Made from premium vegan leather and 100% recycled PET felt.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "desk-mat-slim",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "curve",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-for-macbook",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.twelvesouth.com/cdn/shop/products/12S_Curve_Black_ChildHero_450x450.jpg?v=1774366339",
+        "http://www.twelvesouth.com/cdn/shop/products/12S_Curve_Black_ChildHero.jpg?v=1774366339"
+      ],
+      "product": {
+        "id": "od-import-curve",
+        "slug": "curve",
+        "category": "mac-stands",
+        "name": "Curve",
+        "description": "You use the most attractive laptop in the world, so why wouldn't you pair it with the most beautiful stand? With MacBook accessories, design matters and that's why you should place it on top of Curve. With its beautiful matte finish and improved ergonomic design, it is the ultimate partnership of style and functionality.\nAdd a Curve for an eye-level screen &amp; better looking video calls.\n\nElevates your screen to a healthier, more ergonomic height\nLifts your webcam to eye level for better looking video calls\nPair with an external display for the perfect dual-screen setup\n\nClassic matte black finish complements every shade of MacBook\n\nElegant matte white finish is ideal for modern spaces &amp; white desktops",
+        "price": 59.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "curve",
+            "optionValues": {},
+            "price": 59.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "curve-se",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-se",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.twelvesouth.com/cdn/shop/files/12S_Curve_SE_ChildHero_1_450x450.jpg?v=1719418258",
+        "http://www.twelvesouth.com/cdn/shop/files/12S_Curve_SE_ChildHero_1.jpg?v=1719418258"
+      ],
+      "product": {
+        "id": "od-import-curve-se",
+        "slug": "curve-se",
+        "category": "mac-stands",
+        "name": "Curve SE",
+        "description": "Curve SE elevates your laptop for more ergonomic comfort while lifting your laptop’s camera to eye level for better looking video calls. The silver aluminum Curve SE complements most laptops and is sturdy enough to type on. For extra comfort, pair this sleek stand with a full-size keyboard and mouse to turn your laptop into a mini desktop. Your neck and shoulders will thank you.\nAdd Curve SE for an eye-level screen &amp; better looking video calls:\n\n\nElevates your screen to a healthier, more ergonomic height\n\n\nLifts your webcam to eye level for better looking video calls\n\n\nPair with an external display for the perfect dual-screen setup\n\n\nSilver aluminum finish complements most laptops",
+        "price": 9.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "curve-se",
+            "optionValues": {},
+            "price": 9.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

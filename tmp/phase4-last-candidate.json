@@ -1,0 +1,212 @@
+{
+  "products": [
+    {
+      "externalId": "DESK-MAT-M-TAN",
+      "sourceName": "harberlondon.com",
+      "sourceUrl": "https://harberlondon.com/products/leather-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan-3_e40330cf-80a9-4d14-b223-15b390362b48_1500x1500.jpg?v=1716907178",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan--2_1500x1500.jpg?v=1716907181",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan-1_4a3957c8-1e09-4d87-b437-836364e2e1b1_1500x1500.jpg?v=1716907185",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan-5_54766f35-58f4-4fe3-8d99-27f8d1f15435_1500x1500.jpg?v=1716907189",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Tan-3_5f496e94-24b9-4c25-ae3d-009fb202b786_1500x1500.jpg?v=1716907190",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Tan--1_1500x1500.jpg?v=1716907193",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Tan-2_829c2677-8eed-4ff5-b757-e05178e14dfb_1500x1500.jpg?v=1716907197",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Tan-5_fac9cafe-b6e1-44d8-abb0-1f9687298333_1500x1500.jpg?v=1716907201",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Black-1_8d3b4e5b-2173-4087-a36d-e5d00bb3887b_1500x1500.jpg?v=1716907204",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Black---3_1500x1500.jpg?v=1716907208",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Black-2_0a1a4f7d-e11b-432b-a80c-4919f6f3fd82_1500x1500.jpg?v=1716907211",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Black-5_176ea0a4-66bc-4259-8f81-b69c898cf4e7_1500x1500.jpg?v=1716907214",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Black-3_1ad46efe-08eb-4b82-a9ab-d3c00975b0c6_1500x1500.jpg?v=1716907218",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Black----1_1500x1500.jpg?v=1716907223",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Black-2_6dea34fd-470e-47b7-9dc5-ab531abdc9b7_1500x1500.jpg?v=1716907226",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Black-5_5f413925-914e-4c19-bfea-4c2e5fea6a63_1500x1500.jpg?v=1716907230",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-6_1500x1500.jpg?v=1716907233",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-7_1500x1500.jpg?v=1716907238",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-9_1500x1500.jpg?v=1716907241",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-8_1500x1500.jpg?v=1716907245",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-3_1500x1500.jpg?v=1716907248",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF--Navy-1_1500x1500.jpg?v=1716907251",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-2_1500x1500.jpg?v=1716907254",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-MF-Navy-5_1500x1500.jpg?v=1716907258",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan-3_e40330cf-80a9-4d14-b223-15b390362b48_1200x1200.jpg?v=1716907178",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan--2_1200x1200.jpg?v=1716907181",
+        "https://www.harberlondon.com/cdn/shop/products/Leather-Desk-Mat-FELT-Tan-1_4a3957c8-1e09-4d87-b437-836364e2e1b1_1200x1200.jpg?v=1716907185"
+      ],
+      "product": {
+        "id": "od-import-leather-desk-mat",
+        "slug": "leather-desk-mat",
+        "category": "desk-mats",
+        "name": "Leather Desk Mat",
+        "description": "Premium leather desk mat with a soft microfibre or wool felt base and minimalist design, crafted to elevate your workspace while protecting your desk from scratches and daily wear. Available in 3 sizes.",
+        "price": 179,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "desk-mat-m-tan",
+            "optionValues": {},
+            "price": 179,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Closure Type",
+            "value": "Open flat design (no closure)"
+          },
+          {
+            "name": "Hardware",
+            "value": "Premium full-grain leather surface Smart cable cut-through system Lightly cushioned construction Available with wool felt or microfibre base Handcrafted construction in Spain Reinforced stitched edges for durability."
+          }
+        ],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "CH-9417070-WW",
+      "sourceName": "www.corsair.com",
+      "sourceUrl": "https://www.corsair.com/us/en/p/gaming-mouse-pads/ch-9417070-ww/mm700-rgb-extended-3xl-cloth-gaming-mouse-pad-ch-9417070-ww",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_01.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_02.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_03.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_04.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_EXTENDED_Artboard05_AB.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_06.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_07.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_08.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_10.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_11.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_12.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_13.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_14.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_15.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_16.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_17.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_18.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_19.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_20.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_21.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_22.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_23.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_24.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_25.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_26.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_27.webp",
+        "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_28.webp",
+        "https://res.cloudinary.com/corsair-pwa/image/upload/c_scale%2Cq_auto%2Cw_96/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_01.png"
+      ],
+      "product": {
+        "id": "od-import-mm700-rgb-extended-mouse-pad",
+        "slug": "mm700-rgb-extended-mouse-pad",
+        "category": "desk-mats",
+        "name": "MM700 RGB Extended Mouse Pad",
+        "description": "The CORSAIR MM700 RGB Extended Cloth Gaming Mouse Pad provides an expansive 930mm x 400mm surface with ample room for your peripherals, surrounded by 360° of three-zone dynamic RGB lighting.",
+        "price": 59.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "ch-9417070-ww",
+            "optionValues": {},
+            "price": 59.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "10032",
+      "sourceName": "www.raindesigninc.com",
+      "sourceUrl": "https://www.raindesigninc.com/mstand.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://raindesigninc.com/cdn/shop/files/mstand_silver_main_918a94f9-3c57-4ccf-a124-256be144a08b.jpg?v=1722881328&width=1920",
+        "http://raindesigninc.com/cdn/shop/files/mstand_silver_main_918a94f9-3c57-4ccf-a124-256be144a08b.jpg?v=1722881328"
+      ],
+      "product": {
+        "id": "od-import-mstand",
+        "slug": "mstand",
+        "category": "mac-stands",
+        "name": "mStand",
+        "description": "Made of a single sturdy piece of aluminum, mStand transforms your notebook into a stylish and stable workstation with its elegant curves and anodized finish, so you can work comfortably and safely all day.",
+        "price": 49.9,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "10032",
+            "optionValues": {},
+            "price": 49.9,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "10036",
+      "sourceName": "www.raindesigninc.com",
+      "sourceUrl": "https://www.raindesigninc.com/mstand360.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://raindesigninc.com/cdn/shop/files/mstand360_silver_main_4308519d-b9e5-4cc2-9f58-9fb51fd7524f.jpg?v=1722881411&width=1920",
+        "http://raindesigninc.com/cdn/shop/files/mstand360_silver_main_4308519d-b9e5-4cc2-9f58-9fb51fd7524f.jpg?v=1722881411"
+      ],
+      "product": {
+        "id": "od-import-mstand360",
+        "slug": "mstand360",
+        "category": "mac-stands",
+        "name": "mStand360",
+        "description": "mStand360 with swivel base transforms your notebook into a stylish and stable workstation so you can work comfortably and share ideas with others spontaneously at the push of a finger.",
+        "price": 59.9,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "10036",
+            "optionValues": {},
+            "price": 59.9,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

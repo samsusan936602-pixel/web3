@@ -1,0 +1,1198 @@
+{
+  "products": [
+    {
+      "externalId": "duo-wireless-charger-power-stand",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/duo-wireless-charger-power-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-752969_450x450.jpg?v=1762441300",
+        "http://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-752969.jpg?v=1762441300&width=800",
+        "http://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-480083.jpg?v=1744147253&width=800",
+        "http://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-969589.png?v=1740521118&width=800",
+        "http://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-156684.png?v=1740521118&width=800",
+        "http://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-197378.png?v=1740521118&width=800",
+        "http://satechi.com/cdn/shop/products/duo-wireless-charger-power-stand-charging-stations-wireless-chargers-satechi-434195.png?v=1740521118&width=800"
+      ],
+      "product": {
+        "id": "od-import-duo-wireless-charger-power-stand",
+        "slug": "duo-wireless-charger-power-stand",
+        "category": "charging-docks",
+        "name": "Duo Wireless Charger Power Stand",
+        "description": "Perfect wireless charger power bank for streaming videos, listening to music, or making hands-free calls as you power up on the go. Supports simultaneous fast charging up to 10W total for your iPhone and AirPods. Simply lift to dock position to keep your smartphone at a convenient angle for easy viewing at a glance.\n Currently only shipping within the contiguous United States.",
+        "price": 69.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "duo-wireless-charger-power-stand",
+            "optionValues": {},
+            "price": 69.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "trio-wireless-charger-with-magnetic-pad",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/trio-wireless-charging-pad",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/trio-wireless-charging-pad-charging-stations-satechi-868975_450x450.jpg?v=1762440331",
+        "http://satechi.com/cdn/shop/products/trio-wireless-charging-pad-charging-stations-satechi-868975.jpg?v=1762440331&width=800",
+        "http://satechi.com/cdn/shop/files/trio-wireless-charger-with-magnetic-pad-wireless-chargers-satechi-489443.webp?v=1747680358&width=800",
+        "http://satechi.com/cdn/shop/products/trio-wireless-charger-with-magnetic-pad-wireless-chargers-satechi-201565.jpg?v=1747676698&width=800",
+        "http://satechi.com/cdn/shop/products/trio-wireless-charger-with-magnetic-pad-wireless-chargers-satechi-911308.jpg?v=1747676698&width=800",
+        "http://satechi.com/cdn/shop/products/trio-wireless-charging-pad-charging-stations-satechi-229331.jpg?v=1747676698&width=800",
+        "http://satechi.com/cdn/shop/products/trio-wireless-charger-with-magnetic-pad-wireless-chargers-satechi-174708.jpg?v=1747676698&width=800"
+      ],
+      "product": {
+        "id": "od-import-trio-wireless-charger-with-magnetic-pad",
+        "slug": "trio-wireless-charger-with-magnetic-pad",
+        "category": "charging-docks",
+        "name": "Trio Wireless Charger With Magnetic Pad",
+        "description": "The Satechi Trio Wireless Charger With Magnetic Pad simplifies wireless charging with a convenient place for all your devices – so you’ll never be without a charge. With faster-charging technology and intelligent safety features, the Charging Pad quickly powers a Qi-enabled smartphone, Apple Watch, and AirPods Pro all at the same time.",
+        "price": 83.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "trio-wireless-charger-with-magnetic-pad",
+            "optionValues": {},
+            "price": 83.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "qi2-trio-wireless-charging-pad",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/qi2-trio-wireless-charging-pad",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-satechi-514555_450x450.webp?v=1743704594",
+        "http://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-satechi-514555.webp?v=1743704594&width=800",
+        "http://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-satechi-884515.webp?v=1762441689&width=800",
+        "http://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-wireless-chargers-satechi-642918.webp?v=1743720072&width=800",
+        "http://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-satechi-898167.webp?v=1743704592&width=800",
+        "http://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-satechi-301741.webp?v=1743704592&width=800",
+        "http://satechi.com/cdn/shop/files/qi2-trio-wireless-charging-pad-wireless-chargers-satechi-335188.webp?v=1743720085&width=800"
+      ],
+      "product": {
+        "id": "od-import-qi2-trio-wireless-charging-pad",
+        "slug": "qi2-trio-wireless-charging-pad",
+        "category": "travel-kits",
+        "name": "Qi2 Trio Wireless Charging Pad",
+        "description": "Keep your everyday essentials charged and organized with the latest Qi2 technology: simultaneously deliver 15W of power to your smart phone, 5W of power to your AirPods, and 5W of power to your Apple Watch. Its foldable, travel-friendly design features a premium-grade aluminum enclosure, a vegan-leather base, a soft silicone charging puck, and sturdy, durable hinges that won’t weaken over time.",
+        "price": 129.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "qi2-trio-wireless-charging-pad",
+            "optionValues": {},
+            "price": 129.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-QTG21K",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/onthego-2-in-1-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-black-897980.webp?v=1762441795&width=3000",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-black-897980.webp?v=1762441795&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-509486.webp?v=1749588454&width=800",
+        "http://satechi.com/cdn/shop/files/OntheGo_2-in-1ChargerSatechiBlack.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-204130.png?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-838188.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-644604.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-sand-932819.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-319780.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/OntheGo_2-in-1ChargerSatechiSand.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-254559.png?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-283509.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-145520.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-desert-rose-592888.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-604718.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-986367.png?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-864176.webp?v=1775771768&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-2-in-1-charger-wireless-chargers-satechi-110375.webp?v=1775771768&width=800"
+      ],
+      "product": {
+        "id": "od-import-onthego-2-in-1-charger",
+        "slug": "onthego-2-in-1-charger",
+        "category": "travel-kits",
+        "name": "OntheGo™ 2-in-1 Charger",
+        "description": "Stay charged and organized with the Satechi OntheGo™ 2-in-1 Charger. Powered by the latest Qi2 technology, it delivers 15W fast charging for your iPhone and 5W for your Apple Watch, all in one sleek device. Its foldable design features soft, scratch-resistant premium material accents for a charger as stylish as it is practical. Equally suited for travel, home, or the office, its compact, durable build ensures long-lasting convenience and mobility.",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-qtg21k",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-QTG31K",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/onthego-3-in-1-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-black-224174.webp?v=1762441795&width=3000",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-black-224174.webp?v=1762441795&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-black-979956.webp?v=1749599612&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-613681.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-409644.webp?v=1749599612&width=800",
+        "http://satechi.com/cdn/shop/files/3-in-1charger.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-425460.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-sand-317642.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-sand-797730.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-231586.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-405468.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/OntheGo_3-in-1Chargersand.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-877550.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-desert-rose-647914.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-421381.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-744187.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-492452.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/OntheGo_3-in-1Chargerdesertrose.webp?v=1775771433&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-3-in-1-charger-wireless-chargers-satechi-312055.webp?v=1775771433&width=800"
+      ],
+      "product": {
+        "id": "od-import-onthego-3-in-1-charger",
+        "slug": "onthego-3-in-1-charger",
+        "category": "travel-kits",
+        "name": "OntheGo™ 3-in-1 Charger",
+        "description": "Stay charged and organized with the Satechi OntheGo™ 3-in-1 Charger. Powered by the latest Qi2 technology, it delivers 15W fast charging for your iPhone and 5W for your Apple Watch and AirPods, all in one sleek device. Its foldable design features soft, scratch-resistant premium material accents for a charger as stylish as it is practical. Equally suited for travel, home, or the office, its compact, durable build ensures long-lasting convenience and mobility.",
+        "price": 99.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-qtg31k",
+            "optionValues": {},
+            "price": 99.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "RS-2IN1-SAN",
+      "sourceName": "www.nativeunion.com",
+      "sourceUrl": "https://www.nativeunion.com/products/rise-2-in-1-magnetic-wireless-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.nativeunion.com/cdn/shop/files/2in1Side_Black.png?v=1755767346"
+      ],
+      "product": {
+        "id": "od-import-rise-2-in-1-magnetic-wireless-charger",
+        "slug": "rise-2-in-1-magnetic-wireless-charger",
+        "category": "charging-docks",
+        "name": "Rise 2-in-1 Magnetic Wireless Charger",
+        "description": "Harnessing Qi2, the latest advancement in wireless charging, this multi-device solution elevates everyday power for your iPhone and AirPods, at the same time. An even faster charge, stronger magnets, and an adjustable viewing angle for handsfree streaming or surfing; all in a sleek form that gives your charger, and your space, a warmer and more refined finish. \n\nFoldable multi-device charging stand\n\n Charge your iPhone flat, or simultaneously with your AirPods in stand mode\n\nQi2 certified &amp; MagSafe compatible for a fast, safe &amp; efficient charge up to 15W\n\n Adjust the angle for a hands-free display stand for your iPhone - stream, surf or use StandBy mode\n\n\n Compact, space-saving build keeps your space sleek &amp; neat\n\nWeighted metal base enables easy one-hand detachment - just grab &amp; go\nModern, minimalist design complements your desk, coffee table, or nightstand\nKnow when your devices are charging with discreet LED indicator\nComes with a 6.5ft / 2m USB-C to USB-C cable\n\n\n\n\n\n\n\n\n\n\n2-Year Limited Warranty\n14-Day Returns\nSecure Checkout",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "rs-2in1-san",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "VOY-2IN1-WL-BLK",
+      "sourceName": "www.nativeunion.com",
+      "sourceUrl": "https://www.nativeunion.com/products/voyage-2-in-1-magnetic-wireless-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.nativeunion.com/cdn/shop/files/Voyage_side_black.png?v=1765158909"
+      ],
+      "product": {
+        "id": "od-import-voyage-2-in-1-magnetic-wireless-charger",
+        "slug": "voyage-2-in-1-magnetic-wireless-charger",
+        "category": "travel-kits",
+        "name": "Voyage 2-in-1 Magnetic Wireless Charger",
+        "description": "Take flight and stay powered up on every adventure‚ every voyage. This Qi2-powered solution is ultra-thin, lightweight, and foldable, making it the most compact and convenient way to charge when traveling with all your devices. Opening into a multi-device charging station, set it up anywhere and move between your phone, earbuds, Apple Watch, and any Qi-compatible devices.\n\nUltra-thin &amp; foldable 2-in-1 design for travel friendly wireless charging \n\n Charge your iPhone, AirPods &amp; Apple Watch with up to two devices simultaneously\n\nQi2 certified &amp; MagSafe compatible for a fast, safe &amp; efficient charge up to 15W\nFolds into a hands-free display stand for your iPhone to join calls, stream, or use StandBy mode\nFast charge your Apple Watch Series 9 from 0-80% in around 45 minutes\nMFi certified Apple Watch charging\n\nComes with a braided 5ft / 1.5m USB-C to USB-C cable\n\n\nPlease note: Voyage 2-in-1 Magnetic Wireless Charger requires a cable and power source to operate and does not have an integrated battery.\n\n\n\n\n\n\n\n\n\n2-Year Limited Warranty\n14-Day Returns\nSecure Checkout",
+        "price": 99.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "voy-2in1-wl-blk",
+            "optionValues": {},
+            "price": 99.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "RS-SL-BLK",
+      "sourceName": "www.nativeunion.com",
+      "sourceUrl": "https://www.nativeunion.com/products/rise-magnetic-wireless-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.nativeunion.com/cdn/shop/files/SoloSide_Black.png?v=1727944200"
+      ],
+      "product": {
+        "id": "od-import-rise-magnetic-wireless-charger",
+        "slug": "rise-magnetic-wireless-charger",
+        "category": "charging-docks",
+        "name": "Rise Magnetic Wireless Charger",
+        "description": "The refined Qi2 charger that gives you the best of everything: whether it's the choice to charge flat or standing, the versatility to charge your iPhone and your range of Qi-compatible devices, and lots more. Powerful charging, wide compatibility, and customizable details to find a charging setup tailored to you and your space.\n\nSnap your iPhone into place for seamless wireless charging\n\n Foldable design lets you charge in flat or at an adjustable angle\n\nQi2 certified &amp; MagSafe compatible for a fast, safe &amp; efficient charge up to 15W\n\n Adjust the angle for a hands-free display stand for your iPhone - join calls, stream, or use StandBy mode\n\n\n Weighted metal base enables easy one-hand detachment - just grab &amp; go\n\nModern, minimalist design complements your desk, coffee table, or nightstand\nKnow when your devices are charging with discreet LED indicator\nComes with a 6.5ft / 2m USB-C to USB-C cable\n\n\n\n\n\n\n\n\n\n\n2-Year Limited Warranty\n14-Day Returns\nSecure Checkout",
+        "price": 59.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "rs-sl-blk",
+            "optionValues": {},
+            "price": 59.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "hirise-3-deluxe",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/hirise-3-deluxe",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.twelvesouth.com/cdn/shop/files/HiRise3Deluxe_Child_450x450.jpg?v=1719413002",
+        "http://www.twelvesouth.com/cdn/shop/files/HiRise3Deluxe_Child.jpg?v=1719413002"
+      ],
+      "product": {
+        "id": "od-import-hirise-3-deluxe",
+        "slug": "hirise-3-deluxe",
+        "category": "charging-docks",
+        "name": "HiRise 3 Deluxe",
+        "description": "HiRise 3 Deluxe is a luxurious, space-saving 3-in-1 wireless charger for your 3 most important devices. Place your iPhone on the vertical charger to see notifications at a glance. Pop up the Apple Watch Fast Charger to power up in Nightstand mode. Charge AirPods or even a second phone on the soft vegan leather charging base.\n\nWirelessly charge iPhone, Apple Watch and AirPods (or second phone) from one single outlet - 36W International Power Adapter included\n\nAdjust iPhone angle in portrait or landscape to view notifications, videos or turn your iPhone into a bedside clock in StandBy Mode\n\nBuilt with official 15W MagSafe Charger for iPhone, Apple Watch Fast Charger, and a Qi-certified 7.5W wireless charger for AirPods or a second phone\nSpace-saving vertical design has a footprint smaller than an iPhone Pro Max",
+        "price": 99.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "hirise-3-deluxe",
+            "optionValues": {},
+            "price": 99.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "hirise-2-deluxe-stand-for-apple-devices-twelve-south",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/hirise-2-deluxe",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/12s_HiRise2Deluxe_Black_Float_HiRes.jpg?v=1767130789"
+      ],
+      "product": {
+        "id": "od-import-hirise-2-deluxe-stand-for-apple-devices-twelve-south",
+        "slug": "hirise-2-deluxe-stand-for-apple-devices-twelve-south",
+        "category": "charging-docks",
+        "name": "HiRise 2 Deluxe Stand for Apple Devices | Twelve South",
+        "description": "HiRise 2 Deluxe combines 15W magnetic charging for iPhone and 5W base charging for AirPods in a sleek, modern, and space-saving charging stand.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "hirise-2-deluxe-stand-for-apple-devices-twelve-south",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "butterfly-2-in-1-magsafe-charger",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/butterfly-2-in-1-magsafe-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.twelvesouth.com/cdn/shop/files/ButterFly_MagSafeCharger_Child_1_450x450.jpg?v=1719418249",
+        "http://www.twelvesouth.com/cdn/shop/files/ButterFly_MagSafeCharger_Child_1.jpg?v=1719418249"
+      ],
+      "product": {
+        "id": "od-import-butterfly-2-in-1-magsafe-charger",
+        "slug": "butterfly-2-in-1-magsafe-charger",
+        "category": "travel-kits",
+        "name": "ButterFly 2-in-1 MagSafe Charger",
+        "description": "Small. Powerful. Beautiful. Charge your iPhone and Apple Watch together with ButterFly, the world’s smallest 2-in-1 USB-C MagSafe charger.\n\n\nWirelessly charge your iPhone &amp; Watch at the same time\n\n\nTravel-friendly dual charger folds to 2.25-inches by 1-inch\n\n\nIncludes 30W USB-C Power adapter + 4 international plug adapters\n\n\nDoubles as a display stand for iPhone or charging pedestal for Watch",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "butterfly-2-in-1-magsafe-charger",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "butterfly-se-15w-2-in-1-qi-charger-for-iphone-and-apple-watch",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/butterfly-se-2-in-1-qi2-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/12s_ButterFlySE_ClosedOpen_Black_Child_22f48469-4787-42da-a4e8-f26c3576e081_2.jpg?v=1759275891"
+      ],
+      "product": {
+        "id": "od-import-butterfly-se-15w-2-in-1-qi-charger-for-iphone-and-apple-watch",
+        "slug": "butterfly-se-15w-2-in-1-qi-charger-for-iphone-and-apple-watch",
+        "category": "travel-kits",
+        "name": "ButterFly SE 15W 2-in-1 Qi Charger for iPhone and Apple Watch",
+        "description": "Charge iPhone and Apple Watch with ButterFly SE, a foldable 2-in-1 Qi2 charger featuring 15W fast charging and five stylish travel-ready colors.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "butterfly-se-15w-2-in-1-qi-charger-for-iphone-and-apple-watch",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "fast-usb-c-charger-with-find-my-built-in-twelve-south",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/plugbug-multiport-usbc-charger-with-find-my",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/12s_PlugBug_120_US_Hero_HiRes.jpg?v=1725282635"
+      ],
+      "product": {
+        "id": "od-import-fast-usb-c-charger-with-find-my-built-in-twelve-south",
+        "slug": "fast-usb-c-charger-with-find-my-built-in-twelve-south",
+        "category": "travel-kits",
+        "name": "Fast USB-C Charger with Find My Built-In | Twelve South",
+        "description": "PlugBug Multiport USB-C charger with Find My supports 50W or 120W output and fast charging for multiple devices in a slim, portable GaN-powered design.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "fast-usb-c-charger-with-find-my-built-in-twelve-south",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "856504014506",
+      "sourceName": "nomadgoods.com",
+      "sourceUrl": "https://nomadgoods.com/products/stand-one-max-4th-gen-silver",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504015619_A_0c8fb290-eac5-4e74-abf2-2ae94f67bba5.jpg?v=1762973205",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504015619_C_6404e66a-b64c-4a82-b41a-85a00e9c9446.jpg?v=1762462660",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504015619_F_cdad4c9d-9118-4830-a645-7e0d4c7ad20b.jpg?v=1762278088",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504015619_G_e9104ad1-7e42-41c9-80d7-68f53d055fb9.jpg?v=1762278088",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504015619_I_13e2bbbe-0e32-4ac4-842a-83cccc4abf2f.jpg?v=1762278088",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504015619_A_0c8fb290-eac5-4e74-abf2-2ae94f67bba5.jpg?v=1762973205&amp;width=1280&amp;height=630"
+      ],
+      "product": {
+        "id": "od-import-stand-one-max",
+        "slug": "stand-one-max",
+        "category": "charging-docks",
+        "name": "Stand One Max",
+        "description": "Meet the Stand One Max – Silver — the ultimate 3-in-1 wireless charging stand combining Qi2.2 25 W power, a built-in Apple Watch Fast Charger, and an AirPods Qi pad. Crafted from premium metal and glass, it supports iPhone StandBy Mode and keeps every device elegantly powered and ready.",
+        "price": 165,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "856504014506",
+            "optionValues": {},
+            "price": 165,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "856504014513",
+      "sourceName": "nomadgoods.com",
+      "sourceUrl": "https://nomadgoods.com/products/stand-one-4th-gen-silver",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_A2.jpg?v=1762973211",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_L.jpg?v=1762277169",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_C.jpg?v=1762277169",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_H.jpg?v=1762277169",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_K.jpg?v=1762277169",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_F.jpg?v=1762277169",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_B.jpg?v=1762277169",
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/856504014513_A2.jpg?v=1762973211&amp;width=1280&amp;height=630"
+      ],
+      "product": {
+        "id": "od-import-stand-one",
+        "slug": "stand-one",
+        "category": "charging-docks",
+        "name": "Stand One",
+        "description": "Designed for speed and style, Stand One – Silver delivers 25 W Qi2.2 wireless power to your iPhone and AirPods. Its refined metal-and-glass design supports StandBy Mode and keeps your devices elegantly powered throughout the day.",
+        "price": 125,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "856504014513",
+            "optionValues": {},
+            "price": 125,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "nova-3-in-1-fast-wireless-charging-station",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/nova-3-in-1-wireless-charging-station",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://journeyofficial.com/cdn/shop/files/BW-1-2.jpg?v=1762442424&width=2048"
+      ],
+      "product": {
+        "id": "od-import-nova-3-in-1-fast-wireless-charging-station",
+        "slug": "nova-3-in-1-fast-wireless-charging-station",
+        "category": "charging-docks",
+        "name": "NOVA 3-in-1 Fast Wireless Charging Station",
+        "description": "NOVA is a sleek 3-in-1 charging station that combines cutting-edge technology with home decor elegance. Designed to fast charge your iPhone, Apple Watch, and AirPods simultaneously, NOVA blends seamlessly into any space with its unique, stylish design. Say goodbye to cluttered cables and hello to convenience with this",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "nova-3-in-1-fast-wireless-charging-station",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "alti-wireless-charging-desk-mat",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/alti-wireless-charging-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://journeyofficial.com/cdn/shop/files/ALTI-NC1BK.jpg?v=1762440334&width=2048"
+      ],
+      "product": {
+        "id": "od-import-alti-wireless-charging-desk-mat",
+        "slug": "alti-wireless-charging-desk-mat",
+        "category": "desk-mats",
+        "name": "ALTI Wireless Charging Desk Mat",
+        "description": "Upgrade your workspace with the ALTI: a reversible, water-resistant desk mat the elevates your space and wirelessly charges your devices. Shop now.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "alti-wireless-charging-desk-mat",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "JMSDMMN",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/alti-ultra-fast-wireless-charging-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://journeyofficial.com/cdn/shop/files/ALTI-Ultra-C1.jpg?v=1762441426&width=1920",
+        "http://journeyofficial.com/cdn/shop/files/ALTI-Ultra-C1.jpg?v=1762441426&width=2048"
+      ],
+      "product": {
+        "id": "od-import-alti-ultra-fast-wireless-charging-desk-mat",
+        "slug": "alti-ultra-fast-wireless-charging-desk-mat",
+        "category": "desk-mats",
+        "name": "ALTI ULTRA Fast Wireless Charging Desk Mat",
+        "description": "Experience the ultimate desk organization with our double-sided desk mat ALTI ULTRA. One side boasts a luxurious vegan leather surface, while the other offers soft felt. In between, you'll find a concealed document hideaway zone. Plus, it's equipped with a 15W MagSafe charging pad for your iPhone and wireless charging for your AirPods. Stay stylish and organized with this all-in-one desk mat.",
+        "price": 169.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "jmsdmmn",
+            "optionValues": {},
+            "price": 169.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "alti-lift-wireless-charging-desk-mat",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/alti-lift-wireless-charging-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://journeyofficial.com/cdn/shop/files/1_932648b8-31d7-4a30-af05-c27cd9f2339a.jpg?v=1762769508&width=2048"
+      ],
+      "product": {
+        "id": "od-import-alti-lift-wireless-charging-desk-mat",
+        "slug": "alti-lift-wireless-charging-desk-mat",
+        "category": "desk-mats",
+        "name": "ALTI LIFT Wireless Charging Desk Mat",
+        "description": "Discover ALTI Lift, the ultimate wireless charging desk mat that transforms your workspace. Featuring an adjustable Qi2-certified wireless charger, it fast-charges phones and earbuds simultaneously. The wider design fits full-size keyboards with ample mouse space. Enjoy dual surfaces—warm felt for winter, cool leather",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "alti-lift-wireless-charging-desk-mat",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "alti-slim-wireless-charging-desk-mat",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/alti-slim-wireless-charging-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://journeyofficial.com/cdn/shop/files/ALTI-NC1BKS.jpg?v=1762441597&width=2048"
+      ],
+      "product": {
+        "id": "od-import-alti-slim-wireless-charging-desk-mat",
+        "slug": "alti-slim-wireless-charging-desk-mat",
+        "category": "desk-mats",
+        "name": "ALTI SLIM Wireless Charging Desk Mat",
+        "description": "Meet the Alti Slim: The sleek, water-resistant desk mat that transforms your space and wirelessly charges your devices. Perfect for compact setups.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "alti-slim-wireless-charging-desk-mat",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "JWGMBK",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/alti-play-performance-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://journeyofficial.com/cdn/shop/files/AltiPlay-C1_68c22bbb-2216-4667-b003-eafeb826bb48.jpg?v=1762442460&width=1920",
+        "http://journeyofficial.com/cdn/shop/files/AltiPlay-C1_68c22bbb-2216-4667-b003-eafeb826bb48.jpg?v=1762442460&width=2048"
+      ],
+      "product": {
+        "id": "od-import-alti-play-performance-desk-mat",
+        "slug": "alti-play-performance-desk-mat",
+        "category": "desk-mats",
+        "name": "ALTI PLAY Performance Desk Mat",
+        "description": "The ALTI Play Deskmat is built for everyday use and high-performance gaming. Its premium surface ensures smooth, precise control, while the removable magnetic panel attaches on either side for flexibility. Stay powered up with 15W fast wireless charging for your phone and earbuds. Whether you’re working or gaming, ALTI Play enhances your setup with functionality, comfort, and seamless charging.",
+        "price": 119.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "jwgmbk",
+            "optionValues": {},
+            "price": 119.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "nexa-4-in-1-laptop-sleeve-with-wireless-charging",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/nexa-laptop-sleeve-with-wireless-charging",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://journeyofficial.com/cdn/shop/files/NB1.jpg?v=1762441350&width=2048"
+      ],
+      "product": {
+        "id": "od-import-nexa-4-in-1-laptop-sleeve-with-wireless-charging",
+        "slug": "nexa-4-in-1-laptop-sleeve-with-wireless-charging",
+        "category": "desk-mats",
+        "name": "NEXA 4-in-1 Laptop Sleeve with Wireless Charging",
+        "description": "Upgrade your work and travel experience with our innovative NEXA laptop sleeve. This sleek and stylish accessory not only safeguards your laptop but also boasts a built-in dual wireless charger for your phones and earbuds, ensuring you stay powered up on the go. Additionally, it doubles as a portable deskmat or mouse p",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "nexa-4-in-1-laptop-sleeve-with-wireless-charging",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2",
+      "sourceName": "journeyofficial.com",
+      "sourceUrl": "https://journeyofficial.com/products/nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://journeyofficial.com/cdn/shop/files/Nexa-2-Black-C1-16.jpg?v=1769041866&width=2048"
+      ],
+      "product": {
+        "id": "od-import-nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2",
+        "slug": "nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2",
+        "category": "desk-mats",
+        "name": "NEXA 4-in-1 Laptop Sleeve with Wireless Charging (Gen 2)",
+        "description": "Introducing the NEXA 4-in-1 Laptop Sleeve with Wireless Charging (Gen 2) — the ultimate fusion of style, protection, and versatility. Crafted with vegan leather and soft-quilted lining, it shields laptops from everyday bumps. With dual wireless charging — power your phone and earbuds — plus a magnetic flap for quick ac",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "nexa-4-in-1-laptop-sleeve-with-wireless-charging-gen-2",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "magnetic-cable-holder",
+      "sourceName": "www.orbitkey.com",
+      "sourceUrl": "https://www.orbitkey.com/products/magnetic-cable-holder-desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.orbitkey.com/cdn/shop/files/DeskMat-MagneticCableHolder.-Stone-1_1200x1200.jpg?v=1751955327",
+        "http://www.orbitkey.com/cdn/shop/files/DeskMat-MagneticCableHolder.-Stone-2_1200x1200.jpg?v=1751955327",
+        "http://www.orbitkey.com/cdn/shop/files/ProductFeature-Accessories-05_1200x1200.jpg?v=1751955327"
+      ],
+      "product": {
+        "id": "od-import-magnetic-cable-holder",
+        "slug": "magnetic-cable-holder",
+        "category": "desk-mats",
+        "name": "Magnetic Cable Holder",
+        "description": "Magnetic cable holder that keeps cables in place. Compatible with any Orbitkey Desk Mat. Made of highly durable and corrosion-resistant zinc alloy. Matte texture plated finish.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "magnetic-cable-holder",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "workspace-duo",
+      "sourceName": "www.orbitkey.com",
+      "sourceUrl": "https://www.orbitkey.com/products/workspace-duo",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.orbitkey.com/cdn/shop/files/WorkspaceDuo-Bundle-1_1200x1200.jpg?v=1754032195",
+        "http://www.orbitkey.com/cdn/shop/files/WorkspaceDuo-Bundle-4_1200x1200.jpg?v=1754032195",
+        "http://www.orbitkey.com/cdn/shop/files/WorkspaceDuo-Bundle-6_1200x1200.jpg?v=1754032195"
+      ],
+      "product": {
+        "id": "od-import-workspace-duo",
+        "slug": "workspace-duo",
+        "category": "desk-mats",
+        "name": "Workspace Duo",
+        "description": "Desk Mat (Large) A clever solution to organise and optimise your workspace Document hideaway to store loose papers and notes Magnetic cable holder keeps cables in place Nest v2 A portable and customisable desk organiser with an in-built wireless charger* Customise storage with movable dividers Unique dual-function hing",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "workspace-duo",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "desk-pouch",
+      "sourceName": "www.orbitkey.com",
+      "sourceUrl": "https://www.orbitkey.com/products/desk-pouch",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.orbitkey.com/cdn/shop/files/DeskPouch-Black-2_1200x1200.jpg?v=1773626017",
+        "http://www.orbitkey.com/cdn/shop/files/DeskPouch-Black-1_1200x1200.jpg?v=1773626017",
+        "http://www.orbitkey.com/cdn/shop/files/DeskPouch-Black-4_1200x1200.jpg?v=1773626017"
+      ],
+      "product": {
+        "id": "od-import-desk-pouch",
+        "slug": "desk-pouch",
+        "category": "travel-kits",
+        "name": "Desk Pouch",
+        "description": "Integrated fold down panel to ease access to smaller items Expandable storage Efficient self-standing design Functional pen-loop Crafted from recycled materials",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "desk-pouch",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "konmari-orbitkey-desk-pouch",
+      "sourceName": "www.orbitkey.com",
+      "sourceUrl": "https://www.orbitkey.com/products/konmari-orbitkey-desk-pouch",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.orbitkey.com/cdn/shop/files/KonMari_OrbitkeyDeskPouch-2_1200x1200.jpg?v=1751955219",
+        "http://www.orbitkey.com/cdn/shop/files/KonMari_OrbitkeyDeskPouch-3_1200x1200.jpg?v=1751955219",
+        "http://www.orbitkey.com/cdn/shop/files/desk-pouch-additional-photo-1_1200x1200.jpg?v=1751955219"
+      ],
+      "product": {
+        "id": "od-import-konmari-orbitkey-desk-pouch",
+        "slug": "konmari-orbitkey-desk-pouch",
+        "category": "travel-kits",
+        "name": "KonMari | Orbitkey Desk Pouch",
+        "description": "Designed in collaboration with KonMari by Marie Kondo Integrated fold-down panel to ease access to smaller items Expandable Storage Efficient self-standing design Functional pen-loop Crafted from Recycled materials",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "konmari-orbitkey-desk-pouch",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "STOW-ORG-SAN-FB-V2",
+      "sourceName": "www.nativeunion.com",
+      "sourceUrl": "https://www.nativeunion.com/products/stow-accessory-organizer",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.nativeunion.com/cdn/shop/files/STOW_organizer_stone.png?v=1755767252"
+      ],
+      "product": {
+        "id": "od-import-stow-organizer",
+        "slug": "stow-organizer",
+        "category": "travel-kits",
+        "name": "Stow Organizer",
+        "description": "Thoughtful storage for all your essentials, from chargers to SD cards. Housed in a minimal form with considered details for a refined everyday carry solution. Discover more about our Stow Collection.\n\nSorted &amp; tangle-free on-the-go\nCrafted with a resistant textile exterior &amp; soft quilted interior\n\nPlant-based leather alternative accents\nElastic loops, flexible pockets &amp; an exterior pocket for even quicker access\nWater-repellent zipper &amp; coated canvas finish for extra care\nClever hidden storage in the zippered compartment\n\n\n\n\n\n\n\n\n\n\n2-Year Limited Warranty\n14-Day Returns\nSecure Checkout",
+        "price": 49.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "stow-org-san-fb-v2",
+            "optionValues": {},
+            "price": 49.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "curve",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-for-macbook",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.twelvesouth.com/cdn/shop/products/12S_Curve_Black_ChildHero_450x450.jpg?v=1774366339",
+        "http://www.twelvesouth.com/cdn/shop/products/12S_Curve_Black_ChildHero.jpg?v=1774366339"
+      ],
+      "product": {
+        "id": "od-import-curve",
+        "slug": "curve",
+        "category": "mac-stands",
+        "name": "Curve",
+        "description": "You use the most attractive laptop in the world, so why wouldn't you pair it with the most beautiful stand? With MacBook accessories, design matters and that's why you should place it on top of Curve. With its beautiful matte finish and improved ergonomic design, it is the ultimate partnership of style and functionality.\nAdd a Curve for an eye-level screen &amp; better looking video calls.\n\nElevates your screen to a healthier, more ergonomic height\nLifts your webcam to eye level for better looking video calls\nPair with an external display for the perfect dual-screen setup\n\nClassic matte black finish complements every shade of MacBook\n\nElegant matte white finish is ideal for modern spaces &amp; white desktops",
+        "price": 59.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "curve",
+            "optionValues": {},
+            "price": 59.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "curve-mini",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-mini",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/TS_CurveMini_Slate_Hero_WebRes.jpg?v=1771874875"
+      ],
+      "product": {
+        "id": "od-import-curve-mini",
+        "slug": "curve-mini",
+        "category": "mac-stands",
+        "name": "Curve Mini",
+        "description": "Portable iPad and tablet stand with adjustable angles, ergonomic height, and travel-ready design. Perfect for work, calls, and streaming.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "curve-mini",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "RISE-STAND-BLK-NP",
+      "sourceName": "www.nativeunion.com",
+      "sourceUrl": "https://www.nativeunion.com/products/rise-laptop-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.nativeunion.com/cdn/shop/products/HERO.png?v=1672752444"
+      ],
+      "product": {
+        "id": "od-import-rise-laptop-stand",
+        "slug": "rise-laptop-stand",
+        "category": "mac-stands",
+        "name": "Rise Laptop Stand",
+        "description": "Flex work evolved. Create your perfect mobile workstation anywhere with a foldable laptop stand. Origami-inspired folds elevate your laptop up to a 20° viewing angle optimized for improved posture in an elegant balance of form and function.\n\nElevates your laptop to remove strain from your neck &amp; shoulders\nAlways-on, lightweight &amp; ultra-slim at only 2.5mm thin\nOrigami-inspired foldable design for easy one-hand use\nBuilt to last with coated nylon &amp; reinforced fiberglass panels\nImproves laptop performance by preventing overheating\nFlat, compact design works with all 13-16\" MacBooks\nEasy attachment with the adhesive sticky gel",
+        "price": 19.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "rise-stand-blk-np",
+            "optionValues": {},
+            "price": 19.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

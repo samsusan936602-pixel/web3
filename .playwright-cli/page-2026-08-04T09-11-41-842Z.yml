@@ -1,0 +1,254 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "ADVANINCH home" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e4]: AN
+      - generic [ref=e5]: ADVANINCH
+    - navigation "Primary navigation" [ref=e6]:
+      - link "Mac Stands" [ref=e7] [cursor=pointer]:
+        - /url: /categories/mac-stands/
+      - link "Charging Docks" [ref=e8] [cursor=pointer]:
+        - /url: /categories/charging-docks/
+      - link "USB-C Hubs" [ref=e9] [cursor=pointer]:
+        - /url: /categories/usb-c-hubs/
+      - link "Desk Mats" [ref=e10] [cursor=pointer]:
+        - /url: /categories/desk-mats/
+      - link "Keyboard & Input" [ref=e11] [cursor=pointer]:
+        - /url: /categories/keyboard-input/
+      - link "Travel Kits" [ref=e12] [cursor=pointer]:
+        - /url: /categories/travel-kits/
+      - link "Policies" [ref=e13] [cursor=pointer]:
+        - /url: /#policies
+    - generic [ref=e14]:
+      - button "Search products" [ref=e15] [cursor=pointer]
+      - link "Account" [ref=e18] [cursor=pointer]:
+        - /url: /account/
+      - button "Open cart with 0 items" [ref=e21] [cursor=pointer]:
+        - generic [ref=e24]: "0"
+  - main [ref=e25]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - button "Zoom Orbitkey Magnetic Cable Holder image" [ref=e28]:
+          - img "Orbitkey Magnetic Cable Holder" [ref=e29]
+          - generic [ref=e30]: Hero
+        - generic [ref=e31]:
+          - button "View hero image for Orbitkey Magnetic Cable Holder" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: Hero
+          - button "View in setup image for Orbitkey Magnetic Cable Holder" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: In setup
+      - generic [ref=e36]:
+        - link "Back to category" [ref=e37] [cursor=pointer]:
+          - /url: /categories/desk-mats/
+        - paragraph [ref=e38]: ADVANINCH setup piece
+        - heading "Orbitkey Magnetic Cable Holder" [level=1] [ref=e39]
+        - paragraph [ref=e40]: A magnetic cable holder for Orbitkey desk mats that keeps charging and USB-C cables in easy reach.
+        - strong [ref=e41]: $7
+        - generic [ref=e42]:
+          - generic [ref=e43]: In stock and ready to ship
+          - generic [ref=e44]: Ready to add
+        - button "Add to setup" [ref=e46] [cursor=pointer]
+        - paragraph [ref=e49]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - region "Orbitkey Magnetic Cable Holder service details" [ref=e50]:
+        - article [ref=e51]:
+          - heading "Shipping" [level=2] [ref=e52]
+          - paragraph [ref=e53]: Ships in 1-3 business days. Delivery estimates are shown again during checkout.
+        - article [ref=e54]:
+          - heading "Returns" [level=2] [ref=e55]
+          - paragraph [ref=e56]: Return unused items within 7 days in original condition. Review the returns policy before purchase.
+        - article [ref=e57]:
+          - heading "Warranty" [level=2] [ref=e58]
+          - paragraph [ref=e59]: Includes a one-year limited warranty against defects in materials and workmanship under normal personal use.
+        - article [ref=e60]:
+          - heading "Safety" [level=2] [ref=e61]
+          - paragraph [ref=e62]: Use certified adapters, keep powered accessories dry, and review compatibility before purchase.
+    - region "Orbitkey Magnetic Cable Holder buying details" [ref=e63]:
+      - article [ref=e64]:
+        - paragraph [ref=e65]: Why buy
+        - heading "Why it works" [level=2] [ref=e66]
+        - list [ref=e67]:
+          - listitem [ref=e68]: Keeps one daily Apple-compatible setup task easier to repeat without adding visual noise.
+          - listitem [ref=e71]: Uses a restrained finish palette so it can mix with Mac workspace, charging, and travel pieces.
+          - listitem [ref=e74]: Pairs with surface, power, and USB-C cable-control pieces already in the catalog.
+      - article [ref=e77]:
+        - paragraph [ref=e78]: Fit
+        - heading "Compatibility" [level=2] [ref=e79]
+        - list [ref=e80]:
+          - listitem [ref=e81]: USB-C cables
+          - listitem [ref=e84]: charging cables
+          - listitem [ref=e87]: desk mats
+          - listitem [ref=e90]: MacBook desks
+          - listitem [ref=e93]: Start with a clear surface, then place this where your hand reaches naturally.
+          - listitem [ref=e96]: Leave enough open desk area for writing, mouse movement, or a notebook.
+      - article [ref=e99]:
+        - paragraph [ref=e100]: Specs
+        - heading "Specs and notices" [level=2] [ref=e101]
+        - generic [ref=e102]:
+          - article [ref=e103]:
+            - generic [ref=e104]: Compatibility
+            - strong [ref=e105]: Works with Orbitkey Desk Mat toolbar
+          - article [ref=e106]:
+            - generic [ref=e107]: Material
+            - strong [ref=e108]: Durable zinc alloy with plated finish
+          - article [ref=e109]:
+            - generic [ref=e110]: Desk role
+            - strong [ref=e111]: Prevents cables from slipping off the desk
+        - group [ref=e112]:
+          - generic "Review compatibility, safety, and policy notes" [ref=e113] [cursor=pointer]
+    - generic [ref=e114]:
+      - generic [ref=e115]:
+        - heading "Complete the setup" [level=2] [ref=e116]
+        - paragraph [ref=e117]: Pieces from other categories that pair naturally with this product.
+      - generic [ref=e118]:
+        - article [ref=e119]:
+          - link "View ESR Qi2 3-in-1 CryoBoost Station" [ref=e121] [cursor=pointer]:
+            - /url: /products/esr-qi2-3-in-1-cryoboost-station/
+            - img "ESR Qi2 3-in-1 CryoBoost Station" [ref=e122]
+          - generic [ref=e123]:
+            - link "ESR Qi2 3-in-1 CryoBoost Station" [ref=e124] [cursor=pointer]:
+              - /url: /products/esr-qi2-3-in-1-cryoboost-station/
+            - generic [ref=e125]: $90
+          - generic "ESR Qi2 3-in-1 CryoBoost Station buying signals" [ref=e126]:
+            - generic [ref=e127]: In stock
+            - generic [ref=e128]: iPhone
+          - button "Quick add" [ref=e129] [cursor=pointer]
+        - article [ref=e130]:
+          - link "View Journey SUMMIT ULTRA 3-in-1 Station" [ref=e132] [cursor=pointer]:
+            - /url: /products/journey-summit-ultra-3-in-1-station/
+            - img "Journey SUMMIT ULTRA 3-in-1 Station" [ref=e133]
+          - generic [ref=e134]:
+            - link "Journey SUMMIT ULTRA 3-in-1 Station" [ref=e135] [cursor=pointer]:
+              - /url: /products/journey-summit-ultra-3-in-1-station/
+            - generic [ref=e136]: $170
+          - generic "Journey SUMMIT ULTRA 3-in-1 Station buying signals" [ref=e137]:
+            - generic [ref=e138]: In stock
+            - generic [ref=e139]: iPhone
+          - button "Quick add" [ref=e140] [cursor=pointer]
+        - article [ref=e141]:
+          - link "View Journey ARIA 3-in-1 Charging Station" [ref=e143] [cursor=pointer]:
+            - /url: /products/journey-aria-3-in-1-charging-station/
+            - img "Journey ARIA 3-in-1 Charging Station" [ref=e144]
+          - generic [ref=e145]:
+            - link "Journey ARIA 3-in-1 Charging Station" [ref=e146] [cursor=pointer]:
+              - /url: /products/journey-aria-3-in-1-charging-station/
+            - generic [ref=e147]: $130
+          - generic "Journey ARIA 3-in-1 Charging Station buying signals" [ref=e148]:
+            - generic [ref=e149]: In stock
+            - generic [ref=e150]: iPhone
+          - button "Quick add" [ref=e151] [cursor=pointer]
+        - article [ref=e152]:
+          - link "View ADVANINCH Fold Qi2 Pad" [ref=e154] [cursor=pointer]:
+            - /url: /products/advaninch-fold-qi2-pad/
+            - img "ADVANINCH Fold Qi2 Pad" [ref=e155]
+          - generic [ref=e156]:
+            - link "ADVANINCH Fold Qi2 Pad" [ref=e157] [cursor=pointer]:
+              - /url: /products/advaninch-fold-qi2-pad/
+            - generic [ref=e158]: $90
+          - generic "ADVANINCH Fold Qi2 Pad buying signals" [ref=e159]:
+            - generic [ref=e160]: In stock
+            - generic [ref=e161]: iPhone
+          - button "Quick add" [ref=e162] [cursor=pointer]
+  - contentinfo [ref=e163]:
+    - generic [ref=e164]:
+      - generic [ref=e165]:
+        - link "AN ADVANINCH" [ref=e166] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e167]: AN
+          - generic [ref=e168]: ADVANINCH
+        - paragraph [ref=e169]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+        - paragraph [ref=e170]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+        - link "support@advenorace.com" [ref=e171] [cursor=pointer]:
+          - /url: mailto:support@advenorace.com
+        - paragraph [ref=e172]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - generic [ref=e173]:
+        - group [ref=e174]:
+          - generic "Shop" [ref=e175] [cursor=pointer]
+          - link "Mac Stands" [ref=e176] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+          - link "Charging Docks" [ref=e177] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+          - link "USB-C Hubs" [ref=e178] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+          - link "Desk Mats" [ref=e179] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+          - link "Keyboard & Input" [ref=e180] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+          - link "Travel Kits" [ref=e181] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+        - group [ref=e182]:
+          - generic "Help" [ref=e183] [cursor=pointer]
+          - link "Support Center" [ref=e184] [cursor=pointer]:
+            - /url: /support/
+          - link "Returns Portal" [ref=e185] [cursor=pointer]:
+            - /url: /returns/
+          - link "Warranty Claim" [ref=e186] [cursor=pointer]:
+            - /url: /warranty/
+          - link "Account" [ref=e187] [cursor=pointer]:
+            - /url: /account/
+          - link "Privacy Settings" [ref=e188] [cursor=pointer]:
+            - /url: /policies/do-not-sell-share/
+        - group [ref=e189]:
+          - generic "Policies & Compliance" [ref=e190] [cursor=pointer]
+          - generic [ref=e191]:
+            - generic [ref=e192]:
+              - link "Shipping Policy" [ref=e193] [cursor=pointer]:
+                - /url: /policies/shipping/
+              - link "Returns and Refunds" [ref=e194] [cursor=pointer]:
+                - /url: /policies/returns/
+              - link "Privacy Policy" [ref=e195] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - link "Cookie Notice" [ref=e196] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - link "Payment and Billing" [ref=e197] [cursor=pointer]:
+                - /url: /policies/payment-billing/
+              - link "Terms of Service" [ref=e198] [cursor=pointer]:
+                - /url: /policies/terms/
+            - generic [ref=e199]:
+              - link "Accessibility Statement" [ref=e200] [cursor=pointer]:
+                - /url: /policies/accessibility/
+              - link "Warranty" [ref=e201] [cursor=pointer]:
+                - /url: /policies/warranty/
+              - link "Do Not Sell or Share" [ref=e202] [cursor=pointer]:
+                - /url: /policies/do-not-sell-share/
+              - link "California Proposition 65" [ref=e203] [cursor=pointer]:
+                - /url: /policies/prop-65/
+              - link "Product Safety" [ref=e204] [cursor=pointer]:
+                - /url: /policies/product-safety/
+              - link "Legal Notice" [ref=e205] [cursor=pointer]:
+                - /url: /policies/legal-notice/
+    - generic "Payment methods and copyright" [ref=e206]:
+      - generic [ref=e207]:
+        - generic [ref=e208]: Payment methods
+        - generic "Payment methods" [ref=e209]:
+          - img "Visa" [ref=e210]: VISA
+          - img "Mastercard" [ref=e211]
+          - img "American Express" [ref=e214]: AMERICANEXPRESS
+          - img "PayPal" [ref=e215]
+          - img "Apple Pay" [ref=e216]: Pay
+      - paragraph [ref=e219]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - strong: Your cart is empty
+        - paragraph: Add a few anchor pieces to build the setup.
+      - generic:
+        - generic: Subtotal
+        - strong: $0
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - dialog "Cookie preferences" [ref=e220]:
+    - generic [ref=e221]:
+      - strong [ref=e222]: Privacy choices
+      - paragraph [ref=e223]: We use necessary storage for cart and checkout. Analytics, marketing, and personalization are optional.
+      - link "Privacy settings" [active] [ref=e224] [cursor=pointer]:
+        - /url: /policies/do-not-sell-share/
+    - generic [ref=e225]:
+      - button "Manage preferences" [ref=e226] [cursor=pointer]
+      - button "Reject non-essential" [ref=e229] [cursor=pointer]
+      - button "Accept all" [ref=e230] [cursor=pointer]
+  - alert [ref=e231]

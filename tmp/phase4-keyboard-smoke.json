@@ -1,0 +1,135 @@
+{
+  "products": [
+    {
+      "externalId": "ST-BTSX1M",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-x1-bluetooth-backlit-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689&width=2500",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-134880.jpg?v=1612408690&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-678368.jpg?v=1612408700&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-916984.jpg?v=1607558281&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-249152.jpg?v=1612408732&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-silver-710174.jpg?v=1672276459&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-888591.jpg?v=1672276393&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-319637.jpg?v=1672276419&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-340965.jpg?v=1672276338&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-187556.jpg?v=1672276365&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-x1-bluetooth-backlit-keyboard",
+        "slug": "slim-x1-bluetooth-backlit-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim X1 Bluetooth Backlit Keyboard",
+        "description": "All the features you love in our most compact keyboard yet. Upgrade your on-the-go setup with the Satechi Slim X1 Bluetooth Backlit Keyboard. Designed with Apple users in mind, the keyboard features a full QWERTY layout, multi-device Bluetooth connection, and macOS function keys – all with a smaller, more compact size. The perfect accessory to pack for work on the go wherever creativity takes you. It is equipped with backlit keys and a convenient rechargeable USB-C port.",
+        "price": 69.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-btsx1m",
+            "optionValues": {},
+            "price": 69.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-BTSX3M",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-x3-bluetooth-backlit-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690&width=2500",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-180957.jpg?v=1689997231&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-224588.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-741070.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-821909.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-197895.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-silver-820179.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/files/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-652581.png?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-730039.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-943372.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-238938.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-805419.jpg?v=1742590550&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-x3-bluetooth-backlit-keyboard",
+        "slug": "slim-x3-bluetooth-backlit-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim X3 Bluetooth Backlit Keyboard",
+        "description": "All the features you love in one slim and compact keyboard. Satechi’s Slim X3 Bluetooth Backlit Keyboard is the perfect accessory to your modern desk space, allowing you to work with ease wherever creativity takes you. It features an extended keyboard layout with MacOS function keys, easy-to-use multi-device Bluetooth, adjustable backlit keys, and a rechargeable USB-C port.",
+        "price": 89.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-btsx3m",
+            "optionValues": {},
+            "price": 89.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "FK313",
+      "sourceName": "matias.store",
+      "sourceUrl": "https://matias.store/products/fk313",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://matias.store/cdn/shop/files/FK313_Angle_Side_View.jpg?v=1742926476&width=2048",
+        "http://matias.store/cdn/shop/files/FK313_Angle_Side_View.jpg?v=1742926476"
+      ],
+      "product": {
+        "id": "od-import-sculpted-ergonomic-wired-keyboard-for-mac",
+        "slug": "sculpted-ergonomic-wired-keyboard-for-mac",
+        "category": "keyboard-input",
+        "name": "Sculpted Ergonomic Wired Keyboard for Mac",
+        "description": "The Matias Sculpted Ergonomic Wired Keyboard is similar to the popular discontinued Microsoft Sculpt Keyboard. The Matias Sculpted Ergonomic Wired Keyboard stays true to the spirit of the Microsoft original, but has many upgrades, including:\n \n\nan upgraded palm support made with natural rubber, for a more premium experience\n\n \n\nimproved function keys that are slightly bigger than the original, making them easier to use\n\n \n\nbuilt-in hardware programmability, allowing you to easily program many keys with shortcuts, macros, or short phrases you type frequently, saving you time without having to install or use software\n\n \nThis particular Matias keyboard is a wired keyboard. You must have it plugged into your Mac for it to operate.\n\n \n \nSPECIFICATIONS:\nDimensions:15.29” x 9” x 2” (390 x 211 x 49 mm) with Tilt Stand15.29” x 9.08” x 1.42” (390 x 213 x 34 mm) without Tilt Stand\nWeight: 1.5 LBS (700 g)\nMatias Scissor Switches\nKey Travel: 2 mm\nIn the Box: Keyboard, User manual\nSystem Requirements:  Mac with USB-C port\nWarranty: 2 years limited warranty\n \n \nPrivacy Policy: matias.store/pages/privacyRoHS for European Residents: www.matias.ca/euProp 65 for California Residents: www.p65warnings.ca.govWarranty Terms and Conditions: matias.store/pages/warranty",
+        "price": 79,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "fk313",
+            "optionValues": {},
+            "price": 79,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

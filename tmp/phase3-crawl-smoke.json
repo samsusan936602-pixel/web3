@@ -1,0 +1,1771 @@
+{
+  "products": [
+    {
+      "externalId": "ST-DT4PMM-US",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/thunderbolt-4-multimedia-pro-dock",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-satechi-902948.jpg?v=1762441341&width=2500",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-satechi-902948.jpg?v=1762441341&width=800",
+        "http://satechi.com/cdn/shop/files/thunderbolt-4-multimedia-pro-dock-docking-satechi-861898.webp?v=1744327477&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-satechi-221822.jpg?v=1744308810&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-satechi-275388.jpg?v=1744308810&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-satechi-912890.jpg?v=1744308810&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-satechi-187310.jpg?v=1744308810&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-us-702590.png?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-478309.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/files/thunderbolt-4-multimedia-pro-dock-satechi-781642.webp?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-487489.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-682333.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-889214.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-685735.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-eu-975481.png?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-632548.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/files/thunderbolt-4-multimedia-pro-dock-docking-satechi-620084.webp?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-264769.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-450366.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-556132.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-286914.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-uk-810699.png?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-171399.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/files/thunderbolt-4-multimedia-pro-dock-docking-satechi-918897.webp?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-127036.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-987493.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-200448.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-905141.jpg?v=1768332005&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-multimedia-pro-dock-adapters-satechi-599429.png?v=1768332005&width=800"
+      ],
+      "product": {
+        "id": "od-import-thunderbolt-4-multimedia-pro-dock",
+        "slug": "thunderbolt-4-multimedia-pro-dock",
+        "category": "usb-c-hubs",
+        "name": "Thunderbolt 4 Multimedia Pro Dock",
+        "description": "Power up with the new Thunderbolt 4 Multimedia Pro Dock by Satechi. Meticulously crafted with creative professionals and content creators in mind, this 16-in-1 powerhouse has everything you need to spark innovation and power up productivity. Thunderbolt 4 Multimedia Pro Dock will transform your workspace and completely change the way you work.  \nCompatible with both Mac and Windows PC, this versatile dock offers the best-in-class Thunderbolt 40Gpbs bandwidth for connecting up to four external screens and high-speed peripherals, while simultaneously delivering 96W of charging power to the host device – so you have one less cable to worry about.",
+        "price": 349.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-dt4pmm-us",
+            "optionValues": {},
+            "price": 349.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-T4SHM",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/thunderbolt-4-slim-hub",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-us-876269.jpg?v=1762441303&width=2500",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-us-876269.jpg?v=1762441303&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-364424.png?v=1673645422&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-943275.png?v=1673645382&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-509251.png?v=1718730848&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-280278.png?v=1718730848&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-eu-701735.png?v=1768331797&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-uk-152361.png?v=1768331797&width=800",
+        "http://satechi.com/cdn/shop/products/thunderbolt-4-slim-hub-adapters-satechi-au-803741.png?v=1768331797&width=800"
+      ],
+      "product": {
+        "id": "od-import-thunderbolt-4-slim-hub",
+        "slug": "thunderbolt-4-slim-hub",
+        "category": "usb-c-hubs",
+        "name": "Thunderbolt 4 Slim Hub",
+        "description": "Ideal for creative professionals, the sleek Thunderbolt 4 Slim Hub can provide 40Gbps bandwidth for connecting external displays and high-speed peripherals while simultaneously delivering 60W of charging to the host device. It features three Thunderbolt 4 downstream ports that support daisy chaining up to six Thunderbolt devices to maximize your creative space.",
+        "price": 199.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-t4shm",
+            "optionValues": {},
+            "price": 199.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "onthego-foldable-stand-hub",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/onthego-foldable-stand-hub",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/FoldableStandHubOctopus3000x300022_450x450.png?v=1772474544",
+        "http://satechi.com/cdn/shop/files/FoldableStandHubOctopus3000x300022.png?v=1772474544&width=800",
+        "http://satechi.com/cdn/shop/files/FoldableStandHubOctopus3000x30001.png?v=1772474546&width=800",
+        "http://satechi.com/cdn/shop/files/FoldableStandHubOctopus3000x300010.png?v=1772488207&width=800",
+        "http://satechi.com/cdn/shop/files/FoldableStandHubOctopus3000x300011.png?v=1772488207&width=800",
+        "http://satechi.com/cdn/shop/files/FoldableStandHubOctopus3000x300013.png?v=1772488207&width=800",
+        "http://satechi.com/cdn/shop/files/otgstandandhiblifestyle.webp?v=1772488207&width=800"
+      ],
+      "product": {
+        "id": "od-import-onthego-foldable-stand-hub",
+        "slug": "onthego-foldable-stand-hub",
+        "category": "usb-c-hubs",
+        "name": "OntheGo™ Foldable Stand Hub",
+        "description": "The Satechi OntheGo™ Foldable Stand Hub is designed for creators and professionals who need a flexible, travel-ready workspace without sacrificing performance. Built to support iPad Pro, iPad Air, and iPad mini models from 2021 and later, it transforms your iPad into a comfortable, elevated workstation wherever you work. Featuring a fold-flat aluminum stand and a slim, travel-ready design, OntheGo™ delivers seamless power, display expansion, and high-speed access in a single, refined solution—perfect for life in motion.",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "onthego-foldable-stand-hub",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "satechi-apple-and-pc-electronic-accessories",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/aluminum-stand-hub-for-ipad-pro",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://cdn.shopify.com/s/files/1/1520/4366/files/140w_Social_Banner.webp?v=1777965767"
+      ],
+      "product": {
+        "id": "od-import-satechi-apple-and-pc-electronic-accessories",
+        "slug": "satechi-apple-and-pc-electronic-accessories",
+        "category": "usb-c-hubs",
+        "name": "Satechi® | Apple and PC Electronic Accessories",
+        "description": "Shop premium wireless chargers, keyboards, USB-C hubs, &amp; docking stations for Mac, iPhone, iPad, PC &amp; Android. Free US shipping $50+.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "satechi-apple-and-pc-electronic-accessories",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-thunderbolt-hub",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-hub",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-thunderbolt-hub",
+        "slug": "owc-thunderbolt-hub",
+        "category": "usb-c-hubs",
+        "name": "OWC Thunderbolt Hub",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-thunderbolt-hub",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-11-port-thunderbolt-dock",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-dock",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-11-port-thunderbolt-dock",
+        "slug": "owc-11-port-thunderbolt-dock",
+        "category": "usb-c-hubs",
+        "name": "OWC 11-Port Thunderbolt Dock",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-11-port-thunderbolt-dock",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-usb-c-travel-dock",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/usb-c-travel-dock",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-usb-c-travel-dock",
+        "slug": "owc-usb-c-travel-dock",
+        "category": "usb-c-hubs",
+        "name": "OWC USB-C Travel Dock",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-usb-c-travel-dock",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-thunderbolt-5-hub-more-ports-more-power",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-5-hub",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-thunderbolt-5-hub-more-ports-more-power",
+        "slug": "owc-thunderbolt-5-hub-more-ports-more-power",
+        "category": "usb-c-hubs",
+        "name": "OWC Thunderbolt 5 Hub: More Ports + More Power",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-thunderbolt-5-hub-more-ports-more-power",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-thunderbolt-5-dock-more-performance-power-and-amp-possibilities",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-5-dock",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-thunderbolt-5-dock-more-performance-power-and-amp-possibilities",
+        "slug": "owc-thunderbolt-5-dock-more-performance-power-and-amp-possibilities",
+        "category": "usb-c-hubs",
+        "name": "OWC Thunderbolt 5 Dock - More Performance, Power, &amp; Possibilities",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-thunderbolt-5-dock-more-performance-power-and-amp-possibilities",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-14-port-thunderbolt-dock",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-3-dock-14-port",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-14-port-thunderbolt-dock",
+        "slug": "owc-14-port-thunderbolt-dock",
+        "category": "usb-c-hubs",
+        "name": "OWC 14-Port Thunderbolt Dock",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-14-port-thunderbolt-dock",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-thunderbolt-go-dock-optimized-for-thunderbolt-share",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-go-dock",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-thunderbolt-go-dock-optimized-for-thunderbolt-share",
+        "slug": "owc-thunderbolt-go-dock-optimized-for-thunderbolt-share",
+        "category": "usb-c-hubs",
+        "name": "OWC Thunderbolt Go Dock: Optimized for Thunderbolt Share",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-thunderbolt-go-dock-optimized-for-thunderbolt-share",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "owc-thunderbolt-5-dual-10gbe-network-dock",
+      "sourceName": "www.owc.com",
+      "sourceUrl": "https://www.owc.com/solutions/thunderbolt-5-dual-10gbe-network-dock",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-owc-thunderbolt-5-dual-10gbe-network-dock",
+        "slug": "owc-thunderbolt-5-dual-10gbe-network-dock",
+        "category": "usb-c-hubs",
+        "name": "OWC Thunderbolt 5 Dual 10GbE Network Dock",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "owc-thunderbolt-5-dual-10gbe-network-dock",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "thunderbolt-4-usb4-element-hub-caldigit-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/thunderbolt-4-element-hub/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-thunderbolt-4-usb4-element-hub-caldigit-and-8211-caldigit",
+        "slug": "thunderbolt-4-usb4-element-hub-caldigit-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "Thunderbolt 4 | USB4 | Element Hub | CalDigit &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "thunderbolt-4-usb4-element-hub-caldigit-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "thunderbolt-5-usb4-element-5-hub-caldigit-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/thunderbolt-5-element-5-hub/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-thunderbolt-5-usb4-element-5-hub-caldigit-and-8211-caldigit",
+        "slug": "thunderbolt-5-usb4-element-5-hub-caldigit-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "Thunderbolt 5 | USB4 | Element 5 Hub | CalDigit  &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "thunderbolt-5-usb4-element-5-hub-caldigit-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "thunderbolt-4-dock-ts4-caldigit-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/thunderbolt-station-4/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-thunderbolt-4-dock-ts4-caldigit-and-8211-caldigit",
+        "slug": "thunderbolt-4-dock-ts4-caldigit-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "Thunderbolt 4 Dock | TS4 | CalDigit &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "thunderbolt-4-dock-ts4-caldigit-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "usb-c-hdmi-dock-thunderbolt-3-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/usb-c-hdmi-dock/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-usb-c-hdmi-dock-thunderbolt-3-and-8211-caldigit",
+        "slug": "usb-c-hdmi-dock-thunderbolt-3-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "USB-C HDMI Dock | Thunderbolt 3 &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "usb-c-hdmi-dock-thunderbolt-3-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "usb-c-soho-dock-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/usb-c-soho-dock/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-usb-c-soho-dock-and-8211-caldigit",
+        "slug": "usb-c-soho-dock-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "USB-C | SOHO Dock &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "usb-c-soho-dock-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "usb-c-pro-dock-thunderbolt-3-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/usb-c-pro-dock/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-usb-c-pro-dock-thunderbolt-3-and-8211-caldigit",
+        "slug": "usb-c-pro-dock-thunderbolt-3-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "USB-C Pro Dock | Thunderbolt 3 &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "usb-c-pro-dock-thunderbolt-3-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ts3-plus-thunderbolt-3-dock-and-8211-caldigit",
+      "sourceName": "www.caldigit.com",
+      "sourceUrl": "https://www.caldigit.com/ts3-plus/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-ts3-plus-thunderbolt-3-dock-and-8211-caldigit",
+        "slug": "ts3-plus-thunderbolt-3-dock-and-8211-caldigit",
+        "category": "usb-c-hubs",
+        "name": "TS3 Plus | Thunderbolt 3 Dock &#8211; CalDigit",
+        "description": "",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "ts3-plus-thunderbolt-3-dock-and-8211-caldigit",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-thunderbolt-4-16-in-1-docking-station-for-macbook-air-pro",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt4-udz",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_1b9e4c63-6926-4c33-8743-b684ec06128b.jpg?v=1782423276"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-4-16-in-1-docking-station-for-macbook-air-pro",
+        "slug": "plugable-thunderbolt-4-16-in-1-docking-station-for-macbook-air-pro",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt™ 4 16-in-1 Docking Station for MacBook Air/Pro",
+        "description": "The Thunderbolt Certified 16-in-1 Quad docking station from Plugable delivers peak performance. The innovation starts with our display connections. Connect your 4K screens through 2x HDMI ports and 2x DisplayPort ports — a rare level of display flexibility in a Thunderbolt dock. But the real expansion picks up at the p",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-4-16-in-1-docking-station-for-macbook-air-pro",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-thunderbolt-4-and-usb4-hub",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt4-hub3c",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_82d20a35-e097-43c6-bb74-9041d6a92655.jpg?v=1782434745"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-4-and-usb4-hub",
+        "slug": "plugable-thunderbolt-4-and-usb4-hub",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt 4 and USB4 Hub",
+        "description": "The Plugable Thunderbolt 4 and USB4 Hub (TBT4-HUB3C) is a hub that allows for expansion of your Thunderbolt 4, USB4, Thunderbolt 3, or USB-C system. The functionality of the hub&#39;s ports is ultimately determined by the capabilities of the of the host system.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-4-and-usb4-hub",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-usb4-dual-monitor-docking-station-with-4k-120hz-hdmi-100w-ch",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/ud-4vpd",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_1a295f84-8e6f-4897-873e-622434e60502.jpg?v=1782432422"
+      ],
+      "product": {
+        "id": "od-import-plugable-usb4-dual-monitor-docking-station-with-4k-120hz-hdmi-100w-ch",
+        "slug": "plugable-usb4-dual-monitor-docking-station-with-4k-120hz-hdmi-100w-ch",
+        "category": "usb-c-hubs",
+        "name": "Plugable USB4 Dual Monitor Docking Station with 4K 120Hz HDMI, 100W Ch",
+        "description": "The full power of USB4 is on display in the Plugable 11-in-1 Dual Monitor Docking Station (UD-4VPD). Featuring two HDMI 2.1 ports that support up to 4K 120Hz, to provide crisp, smooth clarity across your HDMI monitor setup. If you really want to pack in the pixels, extend to 1x screen at 8K 60Hz. The UD-4VPD computer d",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-usb4-dual-monitor-docking-station-with-4k-120hz-hdmi-100w-ch",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-thunderbolt-4-and-amp-usb4-hdmi-docking-station-with-96w-charging",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt4-udx1",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_1bcffa2b-b347-496f-a811-6ed77362b7ee.jpg?v=1782433924"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-4-and-amp-usb4-hdmi-docking-station-with-96w-charging",
+        "slug": "plugable-thunderbolt-4-and-amp-usb4-hdmi-docking-station-with-96w-charging",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt 4 &amp; USB4 HDMI Docking Station with 96W Charging",
+        "description": "Upgrade your setup with the Plugable TBT4-UDX1, a TAA-compliant Thunderbolt 4 docking station designed for modern laptops. With up to 100W (96W certified) power delivery, it charges your laptop while expanding connectivity through 11 essential ports—most notably two USB4 compatible downstream Thunderbolt 4 ports that s",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-4-and-amp-usb4-hdmi-docking-station-with-96w-charging",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-usb-c-docking-station-for-mac-dual-4k-monitors-100w-laptop",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/ud-6950pdh",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_fe0cf1a6-8f90-44a2-a518-5772c54ad58b.jpg?v=1782436788"
+      ],
+      "product": {
+        "id": "od-import-plugable-usb-c-docking-station-for-mac-dual-4k-monitors-100w-laptop",
+        "slug": "plugable-usb-c-docking-station-for-mac-dual-4k-monitors-100w-laptop",
+        "category": "usb-c-hubs",
+        "name": "Plugable USB-C Docking Station for Mac, Dual 4K Monitors, 100W Laptop",
+        "description": "The Plugable UD-6950PDH is a USB-C docking station designed for Mac users and business customers who need a more capable, organized workspace with multiple displays, reliable connectivity, and simplified cable management. Whether used in a traditional office, home office, or hybrid work environment, this MacBook dock h",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-usb-c-docking-station-for-mac-dual-4k-monitors-100w-laptop",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-thunderbolt-4-dock-for-4k-dual-monitors-or-single-8k-100w-la",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt4-ud5",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_34838fbf-8011-4a3a-8f0e-20a9f9f6a582.jpg?v=1782432020"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-4-dock-for-4k-dual-monitors-or-single-8k-100w-la",
+        "slug": "plugable-thunderbolt-4-dock-for-4k-dual-monitors-or-single-8k-100w-la",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt 4 Dock for 4K Dual Monitors or Single 8K, 100W La",
+        "description": "A “do-it-all” dock, the Thunderbolt Certified TBT4-UD5 Plugable Docking Station was awarded The Best Thunderbolt Docking Station by Wirecutter in 2025. It stands out as a versatile and powerful hub for modern workspaces. Its robust design includes an array of 13 ports, catering to a wide range of connectivity needs. St",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-4-dock-for-4k-dual-monitors-or-single-8k-100w-la",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-5-in-1-thunderbolt-4-and-usb4-hub",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/usb4-hub3a",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_5c26856b-cff0-43c0-9fe4-dba1e51f121d.jpg?v=1782434453"
+      ],
+      "product": {
+        "id": "od-import-plugable-5-in-1-thunderbolt-4-and-usb4-hub",
+        "slug": "plugable-5-in-1-thunderbolt-4-and-usb4-hub",
+        "category": "usb-c-hubs",
+        "name": "Plugable 5-in-1 Thunderbolt 4 and USB4 Hub",
+        "description": "Experience the full power of USB4 with the Plugable USB4 and Thunderbolt 4 Hub (USB4-HUB3A) with 60W Host Charging. The USB4-HUB3A stands out for its complement of features, including up to 60W charging for the host laptop, 3x USB4 / Thunderbolt 4 ports—each capable of up to 40Gbps, and up to 15W charging for your conn",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-5-in-1-thunderbolt-4-and-usb4-hub",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-usb-c-triple-display-docking-station-with-displaylink-usb-graphics-alt-mode-video-output",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/ud-ultcdl",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_6f645d74-643c-4f1f-9992-63a5ba0950f6.jpg?v=1782441655"
+      ],
+      "product": {
+        "id": "od-import-plugable-usb-c-triple-display-docking-station-with-displaylink-usb-graphics-alt-mode-video-output",
+        "slug": "plugable-usb-c-triple-display-docking-station-with-displaylink-usb-graphics-alt-mode-video-output",
+        "category": "usb-c-hubs",
+        "name": "Plugable USB-C Triple Display Docking Station with DisplayLink USB Graphics, Alt Mode Video Output, ...",
+        "description": "The Plugable UD-ULTCDL Triple Display Docking Station provides up to three additional displays, increases USB functionality and, more.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-usb-c-triple-display-docking-station-with-displaylink-usb-graphics-alt-mode-video-output",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt3-udz/",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_bad95e3e-2998-469f-8398-3dbd20f02ef6.jpg?v=1782435431"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+        "slug": "plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt™ and USB-C Dual Monitor Docking Station, 96W Lapt",
+        "description": "Plugable’s TBT3-UDZ Thunderbolt™ 3 and USB-C Dock supports dual DisplayPort or HDMI displays with 96W Power Delivery charging.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-thunderbolt-4-docking-station-for-4k-quad-monitors-100w-lapt",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt-6950pd",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_78056655-b64c-421c-9197-fdc6659149a6.jpg?v=1782423183"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-4-docking-station-for-4k-quad-monitors-100w-lapt",
+        "slug": "plugable-thunderbolt-4-docking-station-for-4k-quad-monitors-100w-lapt",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt 4 Docking Station for 4K Quad Monitors, 100W Lapt",
+        "description": "Plugable Thunderbolt 4 Quad Display Docking Station is the ultimate productivity solution for professionals looking to expand their workspace. Supporting up to four displays—two via HDMI and two through Thunderbolt ports—this dock offers flexibility and performance for PC, Mac, and ChromeOS users. With all four display",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-4-docking-station-for-4k-quad-monitors-100w-lapt",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-usb-c-docking-station-for-4-monitor-setup-96w-laptop-chargin",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/ud-3900c4",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_9c755cd8-f961-4b84-b5e2-8627b200ba58.jpg?v=1782423382"
+      ],
+      "product": {
+        "id": "od-import-plugable-usb-c-docking-station-for-4-monitor-setup-96w-laptop-chargin",
+        "slug": "plugable-usb-c-docking-station-for-4-monitor-setup-96w-laptop-chargin",
+        "category": "usb-c-hubs",
+        "name": "Plugable USB-C Docking Station for 4 Monitor Setup, 96W Laptop Chargin",
+        "description": "4 Monitor Docking Station for Ultimate ProductivityThe Plugable UD-3900C4 is the only solution of it’s kind - it’s the only quad monitor docking station combining DisplayLink and MST (multi-stream Transport) Alt mode technologies to deliver seamless four display expansion over USB-C. This TAA-compliant universal dockin",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-usb-c-docking-station-for-4-monitor-setup-96w-laptop-chargin",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "plugable-universal-dual-monitor-docking-station-ud-3900",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/ud-3900",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_051ede03-9607-41f3-b687-2e84dc67eac0.jpg?v=1782416020"
+      ],
+      "product": {
+        "id": "od-import-plugable-universal-dual-monitor-docking-station-ud-3900",
+        "slug": "plugable-universal-dual-monitor-docking-station-ud-3900",
+        "category": "usb-c-hubs",
+        "name": "Plugable Universal Dual Monitor Docking Station - UD-3900",
+        "description": "Expand the capabilities of your Windows laptop, desktop or tablet computer though a single USB 3.0 cable with the Plugable UD-3900 docking station.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-universal-dual-monitor-docking-station-ud-3900",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "dual-vertical-laptop-stand",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/satechi-dual-vertical-laptop-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-363769_450x450.jpg?v=1762441154",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-363769.jpg?v=1762441154&width=800",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-912756.png?v=1674968435&width=800",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-624460.png?v=1674968262&width=800",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-494807.png?v=1674968008&width=800",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-368681.png?v=1674968137&width=800",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-377461.png?v=1674968455&width=800",
+        "http://satechi.com/cdn/shop/products/dual-vertical-laptop-stand-stands-satechi-837448.jpg?v=1674968427&width=800"
+      ],
+      "product": {
+        "id": "od-import-dual-vertical-laptop-stand",
+        "slug": "dual-vertical-laptop-stand",
+        "category": "mac-stands",
+        "name": "Dual Vertical Laptop Stand",
+        "description": "Keep your workstation tidy and every device within reach with Satechi Dual Vertical Stand for laptops and tablets.  The 2-in-1 design supports your MacBook and iPad vertically at the same time, improving your working efficiency.",
+        "price": 49.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "dual-vertical-laptop-stand",
+            "optionValues": {},
+            "price": 49.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-R1M",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/satechi-r1-aluminum-hinge-holder-pro-stand-for-macbook-2015-2016-nintendo-switch-iphone-7-samsung-s8-and-more",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-silver-482009.jpg?v=1762439546&width=2500",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-silver-482009.jpg?v=1762439546&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-880699.jpg?v=1569205352&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-172127.jpg?v=1569205418&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-793131.jpg?v=1569205351&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-303712.jpg?v=1579904506&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-space-gray-375260.jpg?v=1570339606&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-405285.jpg?v=1569205443&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-364364.jpg?v=1569205370&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-179887.jpg?v=1569205351&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-326894.jpg?v=1579904469&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-black-590038.jpg?v=1570339728&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-524537.jpg?v=1569205370&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-644251.jpg?v=1569205400&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-451392.jpg?v=1569205414&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-747471.jpg?v=1579904477&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-stands-satechi-blue-303592.jpg?v=1633731206&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-stands-satechi-356918.jpg?v=1633731166&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-stands-satechi-156709.jpg?v=1633731200&width=800",
+        "http://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-stands-satechi-723823.jpg?v=1633731174&width=800"
+      ],
+      "product": {
+        "id": "od-import-r1-aluminum-hinge-holder-foldable-stand",
+        "slug": "r1-aluminum-hinge-holder-foldable-stand",
+        "category": "mac-stands",
+        "name": "R1 Aluminum Hinge Holder Foldable Stand",
+        "description": "Our updated Satechi R1 stand quickly elevates any mobile device or tablet for an optimal viewing experience. Constructed from solid aluminum, the R1's supporting grips are finished in rubber to hold your tablet without scratching or slipping. It's compatible with most cases, too.",
+        "price": 49.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-r1m",
+            "optionValues": {},
+            "price": 49.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "MS002-M-GRY-EN01",
+      "sourceName": "www.moft.us",
+      "sourceUrl": "https://www.moft.us/products/moft-stand-non-adhesive-version",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.moft.us/cdn/shop/products/MOFTLaptopStand_Non-adhesiveVersion.jpg?v=1695095890&width=2000",
+        "http://www.moft.us/cdn/shop/products/MOFTLaptopStand_Non-adhesiveVersion.jpg?v=1695095890",
+        "http://www.moft.us/cdn/shop/files/MS002Non-adhesiveLaptopStand.jpg?v=1695099035",
+        "http://www.moft.us/cdn/shop/products/MOFTLaptopStand_Non-adhesiveVersion-hole.jpg?v=1695095890"
+      ],
+      "product": {
+        "id": "od-import-non-adhesive-laptop-stand",
+        "slug": "non-adhesive-laptop-stand",
+        "category": "mac-stands",
+        "name": "Non-adhesive Laptop Stand",
+        "description": "Non-adhesive to be easily used with multiple laptops.At 0.1 in thin, 3 oz weight. Unfelt and unseen when carried. 2 or 3 inches adjustments for ideal height to work.Constructed with vegan leather and strong fiberglass.Compatible Model: 11.6&quot;-16&quot; laptops (NOT Compatible with the 14&quot; MacBooks and MacBook Air 13&quot; 2022 that have rubber feet on the bottom)",
+        "price": 29.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "ms002-m-gry-en01",
+            "optionValues": {},
+            "price": 29.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "MS002-1-MP-JTBK",
+      "sourceName": "www.moft.us",
+      "sourceUrl": "https://www.moft.us/products/invisible-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.moft.us/cdn/shop/files/invisible_stand_for_laptop_181.jpg?v=1749117226&width=1000",
+        "http://www.moft.us/cdn/shop/files/laptop_stand1.jpg?v=1744297820",
+        "http://www.moft.us/cdn/shop/files/laptop_stand2.jpg?v=1744297845",
+        "http://www.moft.us/cdn/shop/files/invisible_stand3.jpg?v=1744282602"
+      ],
+      "product": {
+        "id": "od-import-invisible-stand",
+        "slug": "invisible-stand",
+        "category": "mac-stands",
+        "name": "Invisible Stand",
+        "description": "Non-adhesive design - One Piece for Tablets and Laptops.",
+        "price": 29.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "ms002-1-mp-jtbk",
+            "optionValues": {},
+            "price": 29.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "MB002-1-13A-BK",
+      "sourceName": "www.moft.us",
+      "sourceUrl": "https://www.moft.us/products/moft-carry-sleeve",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.moft.us/cdn/shop/files/Laptop_Carry_Sleeve.png?v=1765803019&width=1002",
+        "http://www.moft.us/cdn/shop/files/Laptop_Carry_Sleeve.png?v=1765803019",
+        "http://www.moft.us/cdn/shop/products/MOFTCarrySleeve-10.jpg?v=1765803019",
+        "http://www.moft.us/cdn/shop/products/MOFTCarrySleeve-11.jpg?v=1765803019"
+      ],
+      "product": {
+        "id": "od-import-laptop-carry-sleeve",
+        "slug": "laptop-carry-sleeve",
+        "category": "mac-stands",
+        "name": "Laptop Carry Sleeve",
+        "description": "Get $10 OFF Special Offers:Any 2 Laptop Carry Sleeves in Brownie or Terracotta (mix &amp;amp; match)Bundle with the Art Bag Charm",
+        "price": 64.95,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "mb002-1-13a-bk",
+            "optionValues": {},
+            "price": 64.95,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "MS015-1-GYGY-01",
+      "sourceName": "www.moft.us",
+      "sourceUrl": "https://www.moft.us/products/moft-z-5-in-1-sit-stand-desk",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.moft.us/cdn/shop/files/CaptureOneCatalog0574_1.jpg?v=1769065552&width=1000",
+        "http://www.moft.us/cdn/shop/files/MS015-1.png?v=1769065552",
+        "http://www.moft.us/cdn/shop/files/MS015.png?v=1769065552",
+        "http://www.moft.us/cdn/shop/products/MOFT_Z5-in-1Sit-StandDesk-4.jpg?v=1769065552"
+      ],
+      "product": {
+        "id": "od-import-sit-stand-laptop-desk",
+        "slug": "sit-stand-laptop-desk",
+        "category": "mac-stands",
+        "name": "Sit-stand Laptop Desk",
+        "description": "Sneak sit-stand switches on busy days with the MOFT ZUnfolds a rich life: reading a good book, breaking a sweat...Built for the work-life balance of mobile workersCompatible Model: All laptops",
+        "price": 69.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "ms015-1-gygy-01",
+            "optionValues": {},
+            "price": 69.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "MS005-1-GY",
+      "sourceName": "www.moft.us",
+      "sourceUrl": "https://www.moft.us/products/airflow-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.moft.us/cdn/shop/files/Airflow_stand_7_2.png?v=1733914669&width=4377",
+        "http://www.moft.us/cdn/shop/files/Airflow_stand_7_2.png?v=1733914669",
+        "http://www.moft.us/cdn/shop/files/MS005.png?v=1733901244",
+        "http://www.moft.us/cdn/shop/products/0T7A4131_1.png?v=1733901244"
+      ],
+      "product": {
+        "id": "od-import-airflow-stand",
+        "slug": "airflow-stand",
+        "category": "mac-stands",
+        "name": "Airflow Stand",
+        "description": "Tailored for on-the-go PC users (Adhesive version)At 0.1 in thin, 2.3 oz weight. Unfelt and unseen when carried. 2 or 3 inches adjustments for ideal height to work.Constructed with vegan leather and strong fiberglass.Reusable and residue-free adhesive.Compatibility: 11.6&quot;-16&quot; laptops with vents near the hinge",
+        "price": 24,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "ms005-1-gy",
+            "optionValues": {},
+            "price": 24,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-KEX1S-EN",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-ex1-wireless-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-879769.webp?v=1770747426&width=4000",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-879769.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-330567.webp?v=1766609188&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-866362.webp?v=1766609178&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-580856.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-543503.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-229037.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-146045.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-603216.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-484848.webp?v=1770747426&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex1-wireless-keyboard-satechi-440334.webp?v=1770747426&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-ex1-wireless-keyboard",
+        "slug": "slim-ex1-wireless-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim EX1 Wireless Keyboard",
+        "description": "The Satechi Slim EX1 Wireless Keyboard represents the next generation of professional keyboards built for fluid, cross-platform productivity. A minimalist keyboard that blends portability and performance. The EX1 keeps you connected to all your devices — MacBook, laptop, tablet, or phone — while fitting effortlessly into smaller setups. Its calm, quiet typing experience lets you stay in your zone anywhere. Its also features 4-in-1 multi-device connectivity (3x Bluetooth + 2.4GHz dongle), instant OS key remapping, and a long-lasting rechargeable battery providing up to five weeks of power on a single charge. Sustainably designed with a removable battery that meets EU 2027 replaceability standard, the Slim EX1 Wireless Keyboard combines performance with responsibility.",
+        "price": 49.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-kex1s-en",
+            "optionValues": {},
+            "price": 49.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "mx-master-4-for-business",
+      "sourceName": "www.logitech.com",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/mx-master-4-business.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-business/gallery-images/b2b-mx-master-4-for-business-mouse-top-angle-image-1.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-business/gallery-images/b2b-mx-master-4-for-business-mouse-top-angle-image-1.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_16:9,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-business/gallery-images/b2b-mx-master-4-for-business-mouse-top-angle-image-1.png?v=1",
+        "https://resource.logitech.com/w_1200,h_630,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-business/gallery-images/b2b-mx-master-4-for-business-mouse-og-image.jpg?v=1"
+      ],
+      "product": {
+        "id": "od-import-mx-master-4-for-business",
+        "slug": "mx-master-4-for-business",
+        "category": "keyboard-input",
+        "name": "MX Master 4 for Business",
+        "description": "Boost productivity: Logitech MX Master 4 for Business. Precision wireless mouse with 8K DPI, quiet clicks, and secure Logi Bolt for enhanced control.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "mx-master-4-for-business",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "mx-anywhere-3s-for-business",
+      "sourceName": "www.logitech.com",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/mx-anywhere-3s-business-wireless-mouse.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-anywhere-3s-for-business/gallery/mx-anywhere-3s-portable-business-mouse-gallery-graphite-1.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-anywhere-3s-for-business/gallery/mx-anywhere-3s-portable-business-mouse-gallery-graphite-1.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_16:9,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-anywhere-3s-for-business/gallery/mx-anywhere-3s-portable-business-mouse-gallery-graphite-1.png?v=1",
+        "https://resource.logitech.com/w_1200,h_630,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-anywhere-3s-for-business/mx-anywhere-3s-business-og-image.jpg?v=1"
+      ],
+      "product": {
+        "id": "od-import-mx-anywhere-3s-for-business",
+        "slug": "mx-anywhere-3s-for-business",
+        "category": "keyboard-input",
+        "name": "MX ANYWHERE 3S FOR BUSINESS",
+        "description": "Experience the ultimate versatility and performance of MX Anywhere 3S for Business wherever work goes. From the home, office or on the go, work comfortably",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "mx-anywhere-3s-for-business",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "signature-m650-for-business",
+      "sourceName": "www.logitech.com",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/m650-signature-for-business.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://resource.logitech.com/w_800,c_lpad,ar_16:9,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m650-for-business/gallery/m650-signature-for-business-gallery-medium-graphite-1.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m650-for-business/gallery/m650-signature-for-business-gallery-medium-graphite-1.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m650-for-business/gallery/m650-signature-for-business-gallery-medium-graphite-1.png?v=1",
+        "https://resource.logitech.com/w_1200,h_630,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m650-for-business/m650-signature-for-business-og-image.png?v=1"
+      ],
+      "product": {
+        "id": "od-import-signature-m650-for-business",
+        "slug": "signature-m650-for-business",
+        "category": "keyboard-input",
+        "name": "Signature M650 for Business",
+        "description": "Improve productivity, comfort and overall employee experience with a Signature M650 wireless business mouse. Secured connections, fast scrolling, long battery",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "signature-m650-for-business",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "signature-wired-m520-l-for-business",
+      "sourceName": "www.logitech.com",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/m520-business.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-wired-m520-business/gallery-images/large/signature-wired-top-view-large-01.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-wired-m520-business/gallery-images/large/signature-wired-top-view-large-01.png?v=1",
+        "https://resource.logitech.com/w_800,c_lpad,ar_16:9,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-wired-m520-business/gallery-images/large/signature-wired-top-view-large-01.png?v=1",
+        "https://resource.logitech.com/w_1200,h_630,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-wired-m520-business/signature-wired-large-og-image.jpg?v=1"
+      ],
+      "product": {
+        "id": "od-import-signature-wired-m520-l-for-business",
+        "slug": "signature-wired-m520-l-for-business",
+        "category": "keyboard-input",
+        "name": "Signature Wired M520 L for Business",
+        "description": "Enhance productivity with the Signature Wired M520 L for Business. Features SmartWheel scrolling, quiet clicks, USB-C connectivity, and multi-OS compatibility.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "signature-wired-m520-l-for-business",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "keychron-k5-max-qmk-via-wireless-custom-mechanical-keyboard",
+      "sourceName": "www.keychron.com",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k5-max-qmk-via-wireless-custom-mechanical-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.keychron.com/cdn/shop/files/K5-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760599542&width=1200"
+      ],
+      "product": {
+        "id": "od-import-keychron-k5-max-qmk-via-wireless-custom-mechanical-keyboard",
+        "slug": "keychron-k5-max-qmk-via-wireless-custom-mechanical-keyboard",
+        "category": "keyboard-input",
+        "name": "Keychron K5 Max QMK/VIA Wireless Custom Mechanical Keyboard",
+        "description": "Keychron K5 Max low profile wireless custom mechanical keyboard. 100% Layout. Ultra-slim. Wireless 2.4 GHz, Bluetooth 5.1 or Wired mode. Supports QMK/VIA. Users can hotswap with any low-profile MX mechanical switch in a breeze. Works with Mac, Windows, and Linux. Connect up to 3 devices.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "keychron-k5-max-qmk-via-wireless-custom-mechanical-keyboard",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "keychron-k5-wireless-mechanical-keyboard",
+      "sourceName": "www.keychron.com",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k5-ultra-slim-wireless-mechanical-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.keychron.com/cdn/shop/products/keychron-k5-wired-wireless-low-profile-mechanical-keyboard-white-backlight-gateron-mechanical-switch-red-mac-windows.jpg?crop=center&height=1200&v=1636077096&width=1200"
+      ],
+      "product": {
+        "id": "od-import-keychron-k5-wireless-mechanical-keyboard",
+        "slug": "keychron-k5-wireless-mechanical-keyboard",
+        "category": "keyboard-input",
+        "name": "Keychron K5 Wireless Mechanical Keyboard",
+        "description": "Keychron K5 is an ultra-slim wireless mechanical keyboard. With Gateron low profile red, blue, brown switch. Wireless and type-c wired mode. Mac layout, compatible with Mac, Windows. Aluminum frame. 18 types of RGB backlight included white LED.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "keychron-k5-wireless-mechanical-keyboard",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "keychron-k11-max-alice-layout-qmk-via-wireless-custom-mechanical-key",
+      "sourceName": "www.keychron.com",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k11-max-qmk-via-wireless-custom-mechanical-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.keychron.com/cdn/shop/files/Keychron-K11-Max-QMK-VIA-Wireless-Custom-Mechanical-Keyboard-65-Percent-Alice-Layout-for-Mac-Windows-Linux-Gateron-Low-Profile-Red.jpg?crop=center&height=1200&v=1713341350&width=1200"
+      ],
+      "product": {
+        "id": "od-import-keychron-k11-max-alice-layout-qmk-via-wireless-custom-mechanical-key",
+        "slug": "keychron-k11-max-alice-layout-qmk-via-wireless-custom-mechanical-key",
+        "category": "keyboard-input",
+        "name": "Keychron K11 Max (Alice Layout) QMK/VIA Wireless Custom Mechanical Key",
+        "description": "The Keychron K11 Max is a slim, 65% Alice layout mechanical keyboard with wireless (2.4 GHz, Bluetooth 5.1) and wired connectivity. Users can hotswap with any low-profile MX mechanical switch in a breeze. Works with Mac, Windows, and Linux. Connect up to 3 devices.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "keychron-k11-max-alice-layout-qmk-via-wireless-custom-mechanical-key",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "keychron-b1-pro-ultra-slim-wireless-keyboard",
+      "sourceName": "www.keychron.com",
+      "sourceUrl": "https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.keychron.com/cdn/shop/files/B1-Pro-Iconic-Features.jpg?crop=center&height=1200&v=1766558872&width=1200"
+      ],
+      "product": {
+        "id": "od-import-keychron-b1-pro-ultra-slim-wireless-keyboard",
+        "slug": "keychron-b1-pro-ultra-slim-wireless-keyboard",
+        "category": "keyboard-input",
+        "name": "Keychron B1 Pro Ultra-Slim Wireless Keyboard",
+        "description": "Keychron B1 Pro wireless keyboard. Compact 75% Layout. Ultra-slim. Wireless 2.4 GHz, Bluetooth 5.2 or Wired mode. Supports ZMK. Works with Mac, Windows, and Linux. Connect up to 3 devices.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "keychron-b1-pro-ultra-slim-wireless-keyboard",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

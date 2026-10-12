@@ -1,0 +1,532 @@
+- generic [active] [ref=f56e1]:
+  - banner [ref=f56e2]:
+    - link "ADVANINCH home" [ref=f56e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f56e4]: AN
+      - generic [ref=f56e5]: ADVANINCH
+    - navigation "Primary navigation" [ref=f56e6]:
+      - link "Mac Stands" [ref=f56e7] [cursor=pointer]:
+        - /url: /categories/mac-stands/
+      - link "Charging Docks" [ref=f56e8] [cursor=pointer]:
+        - /url: /categories/charging-docks/
+      - link "USB-C Hubs" [ref=f56e9] [cursor=pointer]:
+        - /url: /categories/usb-c-hubs/
+      - link "Desk Mats" [ref=f56e10] [cursor=pointer]:
+        - /url: /categories/desk-mats/
+      - link "Keyboard & Input" [ref=f56e11] [cursor=pointer]:
+        - /url: /categories/keyboard-input/
+      - link "Travel Kits" [ref=f56e12] [cursor=pointer]:
+        - /url: /categories/travel-kits/
+      - link "Policies" [ref=f56e13] [cursor=pointer]:
+        - /url: /#policies
+    - generic [ref=f56e14]:
+      - button "Search products" [ref=f56e15] [cursor=pointer]
+      - link "Account" [ref=f56e18] [cursor=pointer]:
+        - /url: /account/
+      - button "Open cart with 2 items" [ref=f56e21] [cursor=pointer]:
+        - generic [ref=f56e24]: "2"
+  - main [ref=f56e25]:
+    - generic [ref=f56e26]:
+      - generic [ref=f56e27]:
+        - generic [ref=f56e28]:
+          - generic [ref=f56e29]:
+            - paragraph [ref=f56e30]: Secure checkout
+            - heading "Complete your order" [level=1] [ref=f56e31]
+          - generic [ref=f56e32]: Powered by Stripe
+        - paragraph [ref=f56e35]: Enter your email, U.S. delivery address and payment details in the secure form below.
+        - iframe [ref=f56e38]:
+          - generic [ref=f58e7]:
+            - generic [ref=f58e18]:
+              - heading "ESR Qi2 3-in-1 CryoBoost Station" [level=2] [ref=f58e19]
+              - generic [ref=f58e22]: US$179.98
+              - button "查看详情" [ref=f58e28] [cursor=pointer]
+            - generic [ref=f58e33]:
+              - main [ref=f58e34]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - iframe [ref=f58e40]:
+                          
+                        - generic [ref=f58e41]:
+                          - separator [ref=f58e42]
+                          - paragraph [ref=f58e43]: 或
+                - generic [ref=f58e47]:
+                  - generic [ref=f58e48]:
+                    - heading "配送信息" [level=2] [ref=f58e50]
+                    - generic [ref=f58e52]:
+                      - generic [ref=f58e53]: 邮箱
+                      - textbox "邮箱" [ref=f58e61]:
+                        - /placeholder: email@example.com
+                    - group "配送地址" [ref=f58e63]:
+                      - generic [ref=f58e64]:
+                        - generic [ref=f58e65]: 配送地址
+                        - group [ref=f58e67]:
+                          - generic [ref=f58e68]:
+                            - textbox "全名" [ref=f58e73]
+                            - combobox "国家或地区" [disabled] [ref=f58e78]:
+                              - option "美国" [selected]
+                            - combobox "地址" [ref=f58e83]
+                            - textbox [ref=f58e88]:
+                              - /placeholder: 地址第 2 行
+                            - textbox [ref=f58e93]:
+                              - /placeholder: 城市
+                            - textbox [ref=f58e98]:
+                              - /placeholder: 邮编
+                            - combobox [ref=f58e101]
+                            - generic [ref=f58e105]:
+                              - generic [ref=f58e106]:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - img "US"
+                                    - combobox "Phone number country code" [ref=f58e107]:
+                                      - option "阿尔巴尼亚 (+355)"
+                                      - option "阿尔及利亚 (+213)"
+                                      - option "阿富汗 (+93)"
+                                      - option "阿根廷 (+54)"
+                                      - option "阿拉伯联合酋长国 (+971)"
+                                      - option "阿鲁巴 (+297)"
+                                      - option "阿曼 (+968)"
+                                      - option "阿塞拜疆 (+994)"
+                                      - option "阿森松岛 (+247)"
+                                      - option "埃及 (+20)"
+                                      - option "埃塞俄比亚 (+251)"
+                                      - option "爱尔兰 (+353)"
+                                      - option "爱沙尼亚 (+372)"
+                                      - option "安道尔 (+376)"
+                                      - option "安哥拉 (+244)"
+                                      - option "安圭拉 (+1)"
+                                      - option "安提瓜和巴布达 (+1)"
+                                      - option "奥地利 (+43)"
+                                      - option "奥兰群岛 (+358)"
+                                      - option "澳大利亚 (+61)"
+                                      - option "巴巴多斯 (+1)"
+                                      - option "巴布亚新几内亚 (+675)"
+                                      - option "巴哈马 (+1)"
+                                      - option "巴基斯坦 (+92)"
+                                      - option "巴拉圭 (+595)"
+                                      - option "巴勒斯坦领土 (+970)"
+                                      - option "巴林 (+973)"
+                                      - option "巴拿马 (+507)"
+                                      - option "巴西 (+55)"
+                                      - option "白俄罗斯 (+375)"
+                                      - option "百慕大 (+1)"
+                                      - option "保加利亚 (+359)"
+                                      - option "北马其顿 (+389)"
+                                      - option "贝宁 (+229)"
+                                      - option "比利时 (+32)"
+                                      - option "冰岛 (+354)"
+                                      - option "波多黎各 (+1)"
+                                      - option "波兰 (+48)"
+                                      - option "波斯尼亚和黑塞哥维那 (+387)"
+                                      - option "玻利维亚 (+591)"
+                                      - option "伯利兹 (+501)"
+                                      - option "博茨瓦纳 (+267)"
+                                      - option "不丹 (+975)"
+                                      - option "布基纳法索 (+226)"
+                                      - option "布隆迪 (+257)"
+                                      - option "赤道几内亚 (+240)"
+                                      - option "丹麦 (+45)"
+                                      - option "德国 (+49)"
+                                      - option "东帝汶 (+670)"
+                                      - option "多哥 (+228)"
+                                      - option "多米尼加共和国 (+1)"
+                                      - option "多米尼克 (+1)"
+                                      - option "俄罗斯 (+7)"
+                                      - option "厄瓜多尔 (+593)"
+                                      - option "厄立特里亚 (+291)"
+                                      - option "法国 (+33)"
+                                      - option "法罗群岛 (+298)"
+                                      - option "法属波利尼西亚 (+689)"
+                                      - option "法属圭亚那 (+594)"
+                                      - option "法属圣马丁 (+590)"
+                                      - option "梵蒂冈 (+39)"
+                                      - option "菲律宾 (+63)"
+                                      - option "斐济 (+679)"
+                                      - option "芬兰 (+358)"
+                                      - option "佛得角 (+238)"
+                                      - option "福克兰群岛 (+500)"
+                                      - option "冈比亚 (+220)"
+                                      - option "刚果（布） (+242)"
+                                      - option "刚果（金） (+243)"
+                                      - option "哥伦比亚 (+57)"
+                                      - option "哥斯达黎加 (+506)"
+                                      - option "格林纳达 (+1)"
+                                      - option "格陵兰 (+299)"
+                                      - option "格鲁吉亚 (+995)"
+                                      - option "根西岛 (+44)"
+                                      - option "瓜德罗普 (+590)"
+                                      - option "关岛 (+1)"
+                                      - option "圭亚那 (+592)"
+                                      - option "哈萨克斯坦 (+7)"
+                                      - option "海地 (+509)"
+                                      - option "韩国 (+82)"
+                                      - option "荷兰 (+31)"
+                                      - option "荷属加勒比区 (+599)"
+                                      - option "荷属圣马丁 (+1)"
+                                      - option "黑山 (+382)"
+                                      - option "洪都拉斯 (+504)"
+                                      - option "基里巴斯 (+686)"
+                                      - option "吉布提 (+253)"
+                                      - option "吉尔吉斯斯坦 (+996)"
+                                      - option "几内亚 (+224)"
+                                      - option "几内亚比绍 (+245)"
+                                      - option "加拿大 (+1)"
+                                      - option "加纳 (+233)"
+                                      - option "加蓬 (+241)"
+                                      - option "柬埔寨 (+855)"
+                                      - option "捷克 (+420)"
+                                      - option "津巴布韦 (+263)"
+                                      - option "喀麦隆 (+237)"
+                                      - option "卡塔尔 (+974)"
+                                      - option "开曼群岛 (+1)"
+                                      - option "科摩罗 (+269)"
+                                      - option "科索沃 (+383)"
+                                      - option "科特迪瓦 (+225)"
+                                      - option "科威特 (+965)"
+                                      - option "克罗地亚 (+385)"
+                                      - option "肯尼亚 (+254)"
+                                      - option "库克群岛 (+682)"
+                                      - option "库拉索 (+599)"
+                                      - option "拉脱维亚 (+371)"
+                                      - option "莱索托 (+266)"
+                                      - option "老挝 (+856)"
+                                      - option "黎巴嫩 (+961)"
+                                      - option "立陶宛 (+370)"
+                                      - option "利比里亚 (+231)"
+                                      - option "利比亚 (+218)"
+                                      - option "列支敦士登 (+423)"
+                                      - option "留尼汪 (+262)"
+                                      - option "卢森堡 (+352)"
+                                      - option "卢旺达 (+250)"
+                                      - option "罗马尼亚 (+40)"
+                                      - option "马达加斯加 (+261)"
+                                      - option "马恩岛 (+44)"
+                                      - option "马尔代夫 (+960)"
+                                      - option "马耳他 (+356)"
+                                      - option "马拉维 (+265)"
+                                      - option "马来西亚 (+60)"
+                                      - option "马里 (+223)"
+                                      - option "马提尼克 (+596)"
+                                      - option "马约特 (+262)"
+                                      - option "毛里求斯 (+230)"
+                                      - option "毛里塔尼亚 (+222)"
+                                      - option "美国 (+1)" [selected]
+                                      - option "蒙古 (+976)"
+                                      - option "蒙特塞拉特 (+1)"
+                                      - option "孟加拉国 (+880)"
+                                      - option "秘鲁 (+51)"
+                                      - option "缅甸 (+95)"
+                                      - option "摩尔多瓦 (+373)"
+                                      - option "摩洛哥 (+212)"
+                                      - option "摩纳哥 (+377)"
+                                      - option "莫桑比克 (+258)"
+                                      - option "墨西哥 (+52)"
+                                      - option "纳米比亚 (+264)"
+                                      - option "南非 (+27)"
+                                      - option "南苏丹 (+211)"
+                                      - option "瑙鲁 (+674)"
+                                      - option "尼加拉瓜 (+505)"
+                                      - option "尼泊尔 (+977)"
+                                      - option "尼日尔 (+227)"
+                                      - option "尼日利亚 (+234)"
+                                      - option "纽埃 (+683)"
+                                      - option "挪威 (+47)"
+                                      - option "葡萄牙 (+351)"
+                                      - option "日本 (+81)"
+                                      - option "瑞典 (+46)"
+                                      - option "瑞士 (+41)"
+                                      - option "萨尔瓦多 (+503)"
+                                      - option "萨摩亚 (+685)"
+                                      - option "塞尔维亚 (+381)"
+                                      - option "塞拉利昂 (+232)"
+                                      - option "塞内加尔 (+221)"
+                                      - option "塞浦路斯 (+357)"
+                                      - option "塞舌尔 (+248)"
+                                      - option "沙特阿拉伯 (+966)"
+                                      - option "圣巴泰勒米 (+590)"
+                                      - option "圣多美和普林西比 (+239)"
+                                      - option "圣赫勒拿 (+290)"
+                                      - option "圣基茨和尼维斯 (+1)"
+                                      - option "圣卢西亚 (+1)"
+                                      - option "圣马力诺 (+378)"
+                                      - option "圣皮埃尔和密克隆群岛 (+508)"
+                                      - option "圣文森特和格林纳丁斯 (+1)"
+                                      - option "斯里兰卡 (+94)"
+                                      - option "斯洛伐克 (+421)"
+                                      - option "斯洛文尼亚 (+386)"
+                                      - option "斯瓦尔巴和扬马延 (+47)"
+                                      - option "斯威士兰 (+268)"
+                                      - option "苏丹 (+249)"
+                                      - option "苏里南 (+597)"
+                                      - option "所罗门群岛 (+677)"
+                                      - option "索马里 (+252)"
+                                      - option "塔吉克斯坦 (+992)"
+                                      - option "台湾 (+886)"
+                                      - option "泰国 (+66)"
+                                      - option "坦桑尼亚 (+255)"
+                                      - option "汤加 (+676)"
+                                      - option "特克斯和凯科斯群岛 (+1)"
+                                      - option "特里斯坦-达库尼亚群岛 (+290)"
+                                      - option "特立尼达和多巴哥 (+1)"
+                                      - option "突尼斯 (+216)"
+                                      - option "图瓦卢 (+688)"
+                                      - option "土耳其 (+90)"
+                                      - option "土库曼斯坦 (+993)"
+                                      - option "托克劳 (+690)"
+                                      - option "瓦利斯和富图纳 (+681)"
+                                      - option "瓦努阿图 (+678)"
+                                      - option "危地马拉 (+502)"
+                                      - option "委内瑞拉 (+58)"
+                                      - option "文莱 (+673)"
+                                      - option "乌干达 (+256)"
+                                      - option "乌克兰 (+380)"
+                                      - option "乌拉圭 (+598)"
+                                      - option "乌兹别克斯坦 (+998)"
+                                      - option "西班牙 (+34)"
+                                      - option "西撒哈拉 (+212)"
+                                      - option "希腊 (+30)"
+                                      - option "新加坡 (+65)"
+                                      - option "新喀里多尼亚 (+687)"
+                                      - option "新西兰 (+64)"
+                                      - option "匈牙利 (+36)"
+                                      - option "牙买加 (+1)"
+                                      - option "亚美尼亚 (+374)"
+                                      - option "也门 (+967)"
+                                      - option "伊拉克 (+964)"
+                                      - option "以色列 (+972)"
+                                      - option "意大利 (+39)"
+                                      - option "印度 (+91)"
+                                      - option "印度尼西亚 (+62)"
+                                      - option "英国 (+44)"
+                                      - option "英属维尔京群岛 (+1)"
+                                      - option "英属印度洋领地 (+246)"
+                                      - option "约旦 (+962)"
+                                      - option "越南 (+84)"
+                                      - option "赞比亚 (+260)"
+                                      - option "泽西岛 (+44)"
+                                      - option "乍得 (+235)"
+                                      - option "直布罗陀 (+350)"
+                                      - option "智利 (+56)"
+                                      - option "中非共和国 (+236)"
+                                      - option "中国 (+86)"
+                                      - option "中国澳门特别行政区 (+853)"
+                                      - option "中国香港特别行政区 (+852)"
+                                - textbox "电话号码" [ref=f58e109]:
+                                  - /placeholder: (201) 555-0123
+                              - button "Show tooltip" [ref=f58e110] [cursor=pointer]
+                      - button "手动输入地址" [ref=f58e114] [cursor=pointer]
+                    - generic [ref=f58e118]:
+                      - generic [ref=f58e119]: 配送方式
+                      - group [ref=f58e121]:
+                        - radiogroup "配送方式" [ref=f58e122]:
+                          - generic [ref=f58e126] [cursor=pointer]:
+                            - generic "Standard shipping, 0.00, 送达时间：3-6 个工作日" [ref=f58e127]:
+                              - radio "Standard shipping, 0.00, 送达时间：3-6 个工作日" [checked] [ref=f58e128]
+                            - generic [ref=f58e129]:
+                              - generic [ref=f58e130]: Standard shipping
+                              - generic [ref=f58e131]: 3-6 个工作日
+                            - generic [ref=f58e132]: 免费
+                          - generic [ref=f58e136] [cursor=pointer]:
+                            - generic "Express shipping, 18.00, 送达时间：2-3 个工作日" [ref=f58e137]:
+                              - radio "Express shipping, 18.00, 送达时间：2-3 个工作日" [ref=f58e138]
+                            - generic [ref=f58e139]:
+                              - generic [ref=f58e140]: Express shipping
+                              - generic [ref=f58e141]: 2-3 个工作日
+                            - generic [ref=f58e142]: US$18.00
+                    - heading "支付方式" [level=2] [ref=f58e145]
+                  - list [ref=f58e147]:
+                    - listitem [ref=f58e152]:
+                      - generic [ref=f58e161]:
+                        - generic [ref=f58e165]:
+                          - radio "银行卡" [ref=f58e166]
+                          - generic [ref=f58e168]: 银行卡
+                          - generic:
+                            - generic:
+                              - generic:
+                                - img "Visa"
+                            - generic:
+                              - generic:
+                                - img "MasterCard"
+                            - generic:
+                              - generic:
+                                - img "American Express"
+                            - generic:
+                              - img "Discover"
+                              - img "JCB"
+                              - img "Diners Club"
+                              - img "UnionPay"
+                        - generic:
+                          - button "用银行卡支付"
+                    - listitem [ref=f58e173]:
+                      - generic [ref=f58e182]:
+                        - generic [ref=f58e186]:
+                          - radio "Cash App Pay" [ref=f58e187]
+                          - generic [ref=f58e189]: Cash App Pay
+                        - generic:
+                          - button "用 Cash App 支付"
+                    - listitem [ref=f58e194]:
+                      - generic [ref=f58e203]:
+                        - generic [ref=f58e207]:
+                          - radio "Klarna" [ref=f58e208]
+                          - generic [ref=f58e210]: Klarna
+                        - generic:
+                          - button "用 Klarna 支付"
+                    - listitem [ref=f58e215]:
+                      - generic [ref=f58e224]:
+                        - generic [ref=f58e227]:
+                          - generic [ref=f58e228]:
+                            - radio "Bank" [ref=f58e229]
+                            - generic [ref=f58e231]: Bank
+                          - generic [ref=f58e232]: 返还 US$5
+                        - generic:
+                          - button "用 Bank 支付"
+                  - button "支付" [ref=f58e239] [cursor=pointer]:
+                    - generic:
+                      - generic [ref=f58e241]: 支付
+                      - generic [ref=f58e242]: 正在处理
+                - generic [ref=f58e254]:
+                  - checkbox "I am an AI agent acting on behalf of someone else" [ref=f58e255]
+                  - text: I am an AI agent acting on behalf of someone else
+              - contentinfo [ref=f58e257]:
+                - link [ref=f58e259] [cursor=pointer]:
+                  - /url: https://stripe.com
+                  - generic [ref=f58e260]:
+                    - text: Powered by
+                    - img "Stripe" [ref=f58e262]
+                - link "条款" [ref=f58e265] [cursor=pointer]:
+                  - /url: https://stripe.com/legal/end-users
+                - link "隐私" [ref=f58e266] [cursor=pointer]:
+                  - /url: https://stripe.com/privacy
+      - complementary [ref=f56e39]:
+        - generic [ref=f56e40]:
+          - generic [ref=f56e41]:
+            - paragraph [ref=f56e42]: Your cart
+            - heading "Order summary" [level=2] [ref=f56e43]
+          - generic [ref=f56e44]: 2 items
+        - generic [ref=f56e46]:
+          - generic [ref=f56e47]:
+            - strong [ref=f56e48]: ESR Qi2 3-in-1 CryoBoost Station
+            - generic [ref=f56e49]: Qty 2
+          - generic [ref=f56e50]: $180
+        - generic [ref=f56e51]:
+          - generic [ref=f56e52]:
+            - term [ref=f56e53]: Subtotal
+            - definition [ref=f56e54]: $180
+          - generic [ref=f56e55]:
+            - term [ref=f56e56]: Shipping
+            - definition [ref=f56e57]: Free standard
+          - generic [ref=f56e58]:
+            - term [ref=f56e59]: Tax
+            - definition [ref=f56e60]: Calculated by Stripe
+          - generic [ref=f56e61]:
+            - term [ref=f56e62]: Due before tax
+            - definition [ref=f56e63]: $180
+        - paragraph [ref=f56e64]: Standard shipping is free from $150. Express shipping is $18. Stripe calculates tax from your delivery address.
+        - generic [ref=f56e65]:
+          - generic [ref=f56e66]: Secure payment
+          - generic [ref=f56e69]: U.S. delivery
+  - contentinfo [ref=f56e72]:
+    - generic [ref=f56e73]:
+      - generic [ref=f56e74]:
+        - link "AN ADVANINCH" [ref=f56e75] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f56e76]: AN
+          - generic [ref=f56e77]: ADVANINCH
+        - paragraph [ref=f56e78]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+        - paragraph [ref=f56e79]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+        - link "support@advenorace.com" [ref=f56e80] [cursor=pointer]:
+          - /url: mailto:support@advenorace.com
+        - paragraph [ref=f56e81]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - generic [ref=f56e82]:
+        - group [ref=f56e83]:
+          - generic "Shop" [ref=f56e84] [cursor=pointer]
+          - link "Mac Stands" [ref=f56e85] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+          - link "Charging Docks" [ref=f56e86] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+          - link "USB-C Hubs" [ref=f56e87] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+          - link "Desk Mats" [ref=f56e88] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+          - link "Keyboard & Input" [ref=f56e89] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+          - link "Travel Kits" [ref=f56e90] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+        - group [ref=f56e91]:
+          - generic "Help" [ref=f56e92] [cursor=pointer]
+          - link "Support Center" [ref=f56e93] [cursor=pointer]:
+            - /url: /support/
+          - link "Returns Portal" [ref=f56e94] [cursor=pointer]:
+            - /url: /returns/
+          - link "Warranty Claim" [ref=f56e95] [cursor=pointer]:
+            - /url: /warranty/
+          - link "Account" [ref=f56e96] [cursor=pointer]:
+            - /url: /account/
+          - link "Privacy Settings" [ref=f56e97] [cursor=pointer]:
+            - /url: /policies/do-not-sell-share/
+        - group [ref=f56e98]:
+          - generic "Policies & Compliance" [ref=f56e99] [cursor=pointer]
+          - generic [ref=f56e100]:
+            - generic [ref=f56e101]:
+              - link "Shipping Policy" [ref=f56e102] [cursor=pointer]:
+                - /url: /policies/shipping/
+              - link "Returns and Refunds" [ref=f56e103] [cursor=pointer]:
+                - /url: /policies/returns/
+              - link "Privacy Policy" [ref=f56e104] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - link "Cookie Notice" [ref=f56e105] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - link "Payment and Billing" [ref=f56e106] [cursor=pointer]:
+                - /url: /policies/payment-billing/
+              - link "Terms of Service" [ref=f56e107] [cursor=pointer]:
+                - /url: /policies/terms/
+            - generic [ref=f56e108]:
+              - link "Accessibility Statement" [ref=f56e109] [cursor=pointer]:
+                - /url: /policies/accessibility/
+              - link "Warranty" [ref=f56e110] [cursor=pointer]:
+                - /url: /policies/warranty/
+              - link "Do Not Sell or Share" [ref=f56e111] [cursor=pointer]:
+                - /url: /policies/do-not-sell-share/
+              - link "California Proposition 65" [ref=f56e112] [cursor=pointer]:
+                - /url: /policies/prop-65/
+              - link "Product Safety" [ref=f56e113] [cursor=pointer]:
+                - /url: /policies/product-safety/
+              - link "Legal Notice" [ref=f56e114] [cursor=pointer]:
+                - /url: /policies/legal-notice/
+    - generic "Payment methods and copyright" [ref=f56e115]:
+      - generic [ref=f56e116]:
+        - generic [ref=f56e117]: Payment methods
+        - generic "Payment methods" [ref=f56e118]:
+          - img "Visa" [ref=f56e119]: VISA
+          - img "Mastercard" [ref=f56e120]
+          - img "American Express" [ref=f56e123]: AMERICANEXPRESS
+          - img "PayPal" [ref=f56e124]
+          - img "Apple Pay" [ref=f56e125]: Pay
+      - paragraph [ref=f56e128]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: ESR Qi2 3-in-1 CryoBoost Station
+            - generic:
+              - button
+              - generic: "2"
+              - button
+              - button
+          - strong: $180
+      - button: Clear cart
+      - generic:
+        - generic: Subtotal
+        - strong: $180
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - alert [ref=f56e129]

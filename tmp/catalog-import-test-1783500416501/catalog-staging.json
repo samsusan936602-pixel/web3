@@ -1,0 +1,146 @@
+{
+  "products": [
+    {
+      "externalId": "sample-monitor-stand",
+      "sourceName": "Example Supplier",
+      "sourceUrl": "https://example.com/item/123",
+      "supplier": "Example Supplier",
+      "originalLink": "https://example.com/item/123?aff=source",
+      "licenseStatus": "authorized",
+      "usageStatus": "approved",
+      "reviewNotes": "Supplier media kit allows resale listing use.",
+      "product": {
+        "id": "od-import-stand-01",
+        "slug": "sample-monitor-stand",
+        "category": "mac-stands",
+        "name": "Sample Monitor Stand",
+        "description": "A minimal aluminum monitor stand with routed cable space.",
+        "price": 64,
+        "currency": "USD",
+        "images": [
+          {
+            "localPath": "/images/laptop-stand.png",
+            "sourceUrl": "https://example.com/a.png",
+            "licenseStatus": "authorized"
+          },
+          {
+            "localPath": "/images/hero-desk-studio.png",
+            "sourceUrl": "https://example.com/b.png",
+            "licenseStatus": "authorized"
+          }
+        ],
+        "options": [
+          {
+            "name": "Finish",
+            "values": [
+              "Silver",
+              "Graphite"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "od-import-stand-01-silver",
+            "optionValues": {
+              "Finish": "Silver"
+            },
+            "price": 64,
+            "available": true
+          },
+          {
+            "id": "od-import-stand-01-graphite",
+            "optionValues": {
+              "Finish": "Graphite"
+            },
+            "price": 64,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Material",
+            "value": "Aluminum"
+          }
+        ],
+        "compatibility": [
+          "Monitors up to 27 inches"
+        ],
+        "availability": "In stock",
+        "legalDisclosures": [
+          "Monitor shown for context only."
+        ]
+      }
+    },
+    {
+      "externalId": "needs-license",
+      "sourceName": "Example Supplier",
+      "sourceUrl": "https://example.com/item/123",
+      "supplier": "Example Supplier",
+      "originalLink": "https://example.com/item/123?aff=source",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Supplier media kit allows resale listing use.",
+      "product": {
+        "id": "od-import-needs-license-01",
+        "slug": "needs-license-shelf",
+        "category": "mac-stands",
+        "name": "Sample Monitor Stand",
+        "description": "A minimal aluminum monitor stand with routed cable space.",
+        "price": 64,
+        "currency": "USD",
+        "images": [
+          {
+            "localPath": "/images/laptop-stand.png",
+            "sourceUrl": "https://example.com/a.png",
+            "licenseStatus": "authorized"
+          },
+          {
+            "localPath": "/images/hero-desk-studio.png",
+            "sourceUrl": "https://example.com/b.png",
+            "licenseStatus": "authorized"
+          }
+        ],
+        "options": [
+          {
+            "name": "Finish",
+            "values": [
+              "Silver",
+              "Graphite"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "od-import-stand-01-silver",
+            "optionValues": {
+              "Finish": "Silver"
+            },
+            "price": 64,
+            "available": true
+          },
+          {
+            "id": "od-import-stand-01-graphite",
+            "optionValues": {
+              "Finish": "Graphite"
+            },
+            "price": 64,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Material",
+            "value": "Aluminum"
+          }
+        ],
+        "compatibility": [
+          "Monitors up to 27 inches"
+        ],
+        "availability": "In stock",
+        "legalDisclosures": [
+          "Monitor shown for context only."
+        ]
+      }
+    }
+  ]
+}

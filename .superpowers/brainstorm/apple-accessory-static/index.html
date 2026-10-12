@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orbit Desk Apple Liquid Glass Direction</title>
+    <style>
+      :root {
+        --ink: #0b0f14;
+        --muted: #60707d;
+        --line: rgba(255, 255, 255, 0.48);
+        --glass: rgba(255, 255, 255, 0.58);
+        --glass-strong: rgba(255, 255, 255, 0.78);
+        --dark-glass: rgba(10, 16, 22, 0.72);
+        --blue: #007aff;
+        --green: #34c759;
+        --violet: #af52de;
+        --shadow: 0 34px 120px rgba(45, 58, 72, 0.18);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        color: var(--ink);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+        background:
+          radial-gradient(circle at 12% 8%, rgba(0, 122, 255, 0.23), transparent 32%),
+          radial-gradient(circle at 86% 14%, rgba(175, 82, 222, 0.16), transparent 30%),
+          radial-gradient(circle at 72% 78%, rgba(52, 199, 89, 0.16), transparent 34%),
+          linear-gradient(135deg, #f8fbff 0%, #eef4f8 48%, #f7f9fb 100%);
+        overflow-x: hidden;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image: linear-gradient(rgba(255,255,255,.16) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.16) 1px, transparent 1px);
+        background-size: 48px 48px;
+        mask-image: linear-gradient(to bottom, rgba(0,0,0,.55), transparent 75%);
+      }
+      main {
+        width: min(1240px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 22px 0 72px;
+      }
+      .nav {
+        position: sticky;
+        top: 14px;
+        z-index: 5;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        gap: 24px;
+        min-height: 64px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(255,255,255,.42);
+        box-shadow: 0 16px 54px rgba(40,55,70,.12);
+        backdrop-filter: blur(30px) saturate(180%);
+        padding: 0 16px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 760;
+      }
+      .mark {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 14px;
+        background: var(--dark-glass);
+        color: white;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.26);
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 26px;
+        color: rgba(11,15,20,.62);
+        font-size: .92rem;
+      }
+      .nav-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 8px;
+      }
+      .icon {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border: 1px solid rgba(255,255,255,.52);
+        border-radius: 999px;
+        background: rgba(255,255,255,.62);
+        color: rgba(11,15,20,.7);
+        backdrop-filter: blur(18px);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, .92fr) minmax(420px, 1.08fr);
+        gap: clamp(28px, 5vw, 72px);
+        align-items: center;
+        min-height: 760px;
+        padding: 46px 0 26px;
+      }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 34px;
+        border: 1px solid rgba(255,255,255,.54);
+        border-radius: 999px;
+        background: rgba(255,255,255,.48);
+        color: rgba(11,15,20,.7);
+        padding: 0 12px;
+        font-size: .82rem;
+        font-weight: 720;
+        backdrop-filter: blur(22px);
+      }
+      h1 {
+        margin: 20px 0 0;
+        max-width: 680px;
+        font-size: clamp(4rem, 8vw, 8.2rem);
+        line-height: .88;
+        letter-spacing: 0;
+      }
+      .hero p {
+        max-width: 540px;
+        margin: 24px 0 0;
+        color: var(--muted);
+        font-size: clamp(1.08rem, 2vw, 1.28rem);
+        line-height: 1.55;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 34px;
+      }
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 50px;
+        border: 1px solid rgba(255,255,255,.5);
+        border-radius: 999px;
+        padding: 0 20px;
+        font-weight: 760;
+        box-shadow: 0 14px 34px rgba(32,45,58,.12);
+      }
+      .button.primary {
+        background: rgba(0, 122, 255, .96);
+        color: white;
+      }
+      .button.glass {
+        background: rgba(255,255,255,.58);
+        color: var(--ink);
+        backdrop-filter: blur(22px) saturate(170%);
+      }
+      .hero-stage {
+        position: relative;
+        min-height: 620px;
+      }
+      .orbital-card {
+        position: absolute;
+        border: 1px solid rgba(255,255,255,.52);
+        border-radius: 34px;
+        background: rgba(255,255,255,.48);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(34px) saturate(180%);
+      }
+      .device-card {
+        inset: 30px 0 auto 36px;
+        height: 470px;
+        padding: 24px;
+        overflow: hidden;
+      }
+      .device-scene {
+        position: relative;
+        height: 100%;
+        border-radius: 28px;
+        background:
+          radial-gradient(circle at 20% 15%, rgba(255,255,255,.75), transparent 32%),
+          linear-gradient(135deg, #dfe9ef, #ffffff 48%, #dce6ee);
+        overflow: hidden;
+      }
+      .mac {
+        position: absolute;
+        right: 64px;
+        top: 92px;
+        width: 330px;
+        height: 214px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #161d24, #050608);
+        box-shadow: 0 36px 80px rgba(8,12,18,.24);
+      }
+      .mac::after {
+        content: "";
+        position: absolute;
+        left: 92px;
+        bottom: -70px;
+        width: 150px;
+        height: 18px;
+        border-radius: 999px;
+        background: #cdd6dc;
+        box-shadow: 0 -34px 0 -20px #68747d;
+      }
+      .dock {
+        position: absolute;
+        left: 62px;
+        bottom: 72px;
+        width: 220px;
+        height: 124px;
+        border-radius: 30px;
+        background: rgba(15,21,26,.9);
+        box-shadow: 0 28px 60px rgba(10,15,20,.25), inset 0 1px 0 rgba(255,255,255,.16);
+      }
+      .dock .phone {
+        position: absolute;
+        left: 26px;
+        top: -86px;
+        width: 82px;
+        height: 148px;
+        border-radius: 24px;
+        background: #090b0e;
+        transform: rotate(-5deg);
+        box-shadow: inset 0 0 0 2px rgba(255,255,255,.08);
+      }
+      .dock .watch {
+        position: absolute;
+        right: 28px;
+        top: 24px;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: #f4f8f6;
+      }
+      .dock .pods {
+        position: absolute;
+        right: 36px;
+        bottom: 20px;
+        width: 48px;
+        height: 30px;
+        border-radius: 16px;
+        background: #f6f8f6;
+      }
+      .floating-spec {
+        right: 24px;
+        bottom: 38px;
+        width: 260px;
+        padding: 18px;
+      }
+      .floating-spec strong {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 1.05rem;
+      }
+      .floating-spec span {
+        color: var(--muted);
+        line-height: 1.45;
+        font-size: .92rem;
+      }
+      .mini-price {
+        left: 0;
+        top: 420px;
+        width: 250px;
+        padding: 18px;
+      }
+      .mini-price span { color: var(--muted); }
+      .mini-price strong {
+        display: block;
+        margin-top: 6px;
+        font-size: 2rem;
+      }
+      .section-heading {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        align-items: end;
+        margin-bottom: 18px;
+      }
+      h2 {
+        margin: 0;
+        font-size: clamp(2.2rem, 5vw, 4.8rem);
+        line-height: .94;
+      }
+      .section-heading p {
+        max-width: 430px;
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+      .category-grid, .kit-grid {
+        display: grid;
+        gap: 16px;
+      }
+      .category-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+      .glass-tile {
+        min-height: 190px;
+        border: 1px solid rgba(255,255,255,.55);
+        border-radius: 28px;
+        background: rgba(255,255,255,.5);
+        box-shadow: 0 20px 70px rgba(40,55,70,.11);
+        padding: 18px;
+        backdrop-filter: blur(26px) saturate(170%);
+      }
+      .glass-tile .glyph {
+        width: 52px;
+        height: 52px;
+        border-radius: 18px;
+        background: rgba(255,255,255,.68);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
+        margin-bottom: 18px;
+      }
+      .glass-tile h3 { margin: 0 0 8px; font-size: 1.1rem; }
+      .glass-tile p { margin: 0; color: var(--muted); line-height: 1.45; font-size: .9rem; }
+      .kit-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .kit-card {
+        overflow: hidden;
+        border: 1px solid rgba(255,255,255,.56);
+        border-radius: 34px;
+        background: rgba(255,255,255,.52);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(30px) saturate(175%);
+      }
+      .kit-visual {
+        height: 220px;
+        background:
+          radial-gradient(circle at 28% 20%, rgba(255,255,255,.8), transparent 28%),
+          linear-gradient(135deg, rgba(0,122,255,.14), rgba(255,255,255,.72), rgba(52,199,89,.12));
+        display: grid;
+        place-items: center;
+      }
+      .kit-device {
+        width: 148px;
+        height: 112px;
+        border-radius: 22px;
+        background: rgba(12,18,24,.82);
+        box-shadow: 0 20px 60px rgba(0,0,0,.2);
+      }
+      .kit-body { padding: 18px; }
+      .kit-body h3 { margin: 0 0 8px; }
+      .kit-body p { margin: 0 0 16px; color: var(--muted); line-height: 1.45; }
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .pill {
+        border: 1px solid rgba(255,255,255,.55);
+        border-radius: 999px;
+        background: rgba(255,255,255,.62);
+        color: rgba(11,15,20,.66);
+        padding: 6px 9px;
+        font-size: .78rem;
+        font-weight: 720;
+      }
+      .note {
+        margin-top: 34px;
+        border: 1px solid rgba(255,255,255,.52);
+        border-radius: 30px;
+        background: rgba(10,16,22,.72);
+        color: white;
+        box-shadow: 0 26px 100px rgba(10,16,22,.22);
+        padding: 24px;
+        backdrop-filter: blur(30px) saturate(160%);
+      }
+      .note h2 { color: white; font-size: clamp(2rem, 4vw, 3.4rem); }
+      .note p { color: rgba(255,255,255,.72); max-width: 860px; }
+      @media (max-width: 980px) {
+        .nav { grid-template-columns: 1fr auto; }
+        .nav-links { display: none; }
+        .hero, .category-grid, .kit-grid { grid-template-columns: 1fr; }
+        .hero-stage { min-height: 560px; }
+        .device-card { left: 0; }
+        .section-heading { display: grid; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="nav">
+        <div class="brand"><span class="mark">OD</span><span>Orbit for Apple</span></div>
+        <div class="nav-links">
+          <span>Mac</span><span>Charging</span><span>Hubs</span><span>Kits</span>
+        </div>
+        <div class="nav-actions"><span class="icon">⌕</span><span class="icon">♡</span><span class="icon">Bag</span></div>
+      </nav>
+
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Apple-inspired liquid glass direction</span>
+          <h1>Build a cleaner Mac workspace.</h1>
+          <p>MacBook stands, iPhone charging docks, USB-C hubs, and travel-ready power kits designed as one calm Apple accessory system.</p>
+          <div class="actions">
+            <span class="button primary">Shop Mac desk kits</span>
+            <span class="button glass">Explore charging trio</span>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="orbital-card device-card">
+            <div class="device-scene">
+              <div class="mac"></div>
+              <div class="dock"><div class="phone"></div><div class="watch"></div><div class="pods"></div></div>
+            </div>
+          </div>
+          <div class="orbital-card floating-spec">
+            <strong>Works with your Apple setup</strong>
+            <span>iPhone, Apple Watch, AirPods, MacBook, iPad, and USB-C desk power.</span>
+          </div>
+          <div class="orbital-card mini-price">
+            <span>Apple Charging Trio</span>
+            <strong>$118</strong>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">New category architecture</span>
+            <h2>Six Apple-first shopping paths.</h2>
+          </div>
+          <p>保留现有 6 类工程结构，但让用户感知变成明确的 Mac + Apple 配件站。</p>
+        </div>
+        <div class="category-grid">
+          <article class="glass-tile"><div class="glyph"></div><h3>Mac Stands</h3><p>MacBook and iPad stands for desk and travel.</p></article>
+          <article class="glass-tile"><div class="glyph"></div><h3>Charging Docks</h3><p>iPhone, Watch, and AirPods charging systems.</p></article>
+          <article class="glass-tile"><div class="glyph"></div><h3>USB-C Hubs</h3><p>MacBook desk hubs, ports, and cable paths.</p></article>
+          <article class="glass-tile"><div class="glyph"></div><h3>Desk Mats</h3><p>Mac-ready surfaces for keyboard, mouse, and trackpad.</p></article>
+          <article class="glass-tile"><div class="glyph"></div><h3>Keyboard & Input</h3><p>Mac layouts, wrist rests, keycap accents, and input comfort.</p></article>
+          <article class="glass-tile"><div class="glyph"></div><h3>Travel Kits</h3><p>Foldable stands, compact power, and cable carry.</p></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Merchandising system</span>
+            <h2>Setup kits instead of generic grids.</h2>
+          </div>
+          <p>首页变成 Apple setup builder，减少全量 catalog 的廉价感。</p>
+        </div>
+        <div class="kit-grid">
+          <article class="kit-card"><div class="kit-visual"><div class="kit-device"></div></div><div class="kit-body"><h3>Mac Desk Core</h3><p>Stand, hub, surface, and cable route.</p><div class="pill-row"><span class="pill">MacBook</span><span class="pill">USB-C</span></div></div></article>
+          <article class="kit-card"><div class="kit-visual"><div class="kit-device"></div></div><div class="kit-body"><h3>Apple Charging Trio</h3><p>iPhone, Watch, and AirPods dock.</p><div class="pill-row"><span class="pill">MagSafe-style</span><span class="pill">Desk</span></div></div></article>
+          <article class="kit-card"><div class="kit-visual"><div class="kit-device"></div></div><div class="kit-body"><h3>Creator Mac Kit</h3><p>Hub, light, keyboard, and mat.</p><div class="pill-row"><span class="pill">Creator</span><span class="pill">Ports</span></div></div></article>
+          <article class="kit-card"><div class="kit-visual"><div class="kit-device"></div></div><div class="kit-body"><h3>Travel Power Kit</h3><p>Foldable stand and compact charging.</p><div class="pill-row"><span class="pill">Travel</span><span class="pill">Carry</span></div></div></article>
+        </div>
+      </section>
+
+      <section class="note">
+        <h2>Design stance</h2>
+        <p>我们可以做 Apple-inspired Liquid Glass：半透明、折射感、柔光、层叠卡片、大留白、精准排版。但不直接复制 Apple 官网，不用 Apple logo，不声称 Apple 授权，也不使用未授权官方产品图。</p>
+      </section>
+    </main>
+  </body>
+</html>

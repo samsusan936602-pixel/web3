@@ -1,0 +1,277 @@
+{
+  "products": [
+    {
+      "externalId": "3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+      "sourceName": "www.belkin.com",
+      "sourceUrl": "https://www.belkin.com/p/3-in-1-magnetic-wireless-charging-stand-with-qi2-15w/WIZ023ttBK.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+        "slug": "3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+        "category": "charging-docks",
+        "name": "3-in-1 Magnetic Wireless Charging Stand with Qi2 15W, MagSafe-compatible | Belkin US",
+        "description": "Shop for an innovative 3-in-1 desk stand for iPhone and Apple Watch and AirPod devices. Secure Qi2 magnetic fit assures fast wireless charging. MagSafe-compatible.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-CMBPM",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/type-c-pro-hub-adapter",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-space-gray-289028.jpg?v=1762439545&width=2500",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-space-gray-289028.jpg?v=1762439545&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-550084.jpg?v=1595287935&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-449312.jpg?v=1595288423&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-787198.jpg?v=1595288338&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-847554.jpg?v=1595288795&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-698905.jpg?v=1595288415&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-974253.jpg?v=1595288287&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-silver-349954.jpg?v=1595288190&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-354628.jpg?v=1595288499&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-292375.jpg?v=1595288368&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-255719.jpg?v=1595287928&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-869717.jpg?v=1595288045&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-305405.jpg?v=1595288222&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-813356.jpg?v=1595288361&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-gold-787237.jpg?v=1595288316&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-233288.jpg?v=1595288536&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-973900.jpg?v=1595288836&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-713852.jpg?v=1595288684&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-303502.jpg?v=1595288724&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-865322.jpg?v=1595288198&width=800",
+        "http://satechi.com/cdn/shop/products/type-c-pro-hub-adapter-hubs-satechi-931123.jpg?v=1595288662&width=800",
+        "http://satechi.com/cdn/shop/products/aluminum-type-c-pro-hub-adapter-usb-c-satechi-526955.jpg?v=1569205405&width=800",
+        "http://satechi.com/cdn/shop/products/aluminum-type-c-pro-hub-adapter-usb-c-satechi-639720.jpg?v=1569205385&width=800"
+      ],
+      "product": {
+        "id": "od-import-type-c-pro-hub-adapter",
+        "slug": "type-c-pro-hub-adapter",
+        "category": "usb-c-hubs",
+        "name": "Type-C Pro Hub Adapter",
+        "description": "The Aluminum Type-C Pro Hub Adapter is the perfect USB C hub companion for your latest MacBook Pro/Air, with a multitude of ports to easily expand your MacBook Pro's capabilities.\n\n\nDual display not supported on Apple M1 Macs.",
+        "price": 69.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-cmbpm",
+            "optionValues": {},
+            "price": 69.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "curve-flex-adjustable-laptop-desktop-stand",
+      "sourceName": "twelvesouth.eu",
+      "sourceUrl": "https://twelvesouth.eu/products/curve-flex-for-macbook",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://twelvesouth.eu/cdn/shop/products/CurveFlex_ChildImage_White.jpg?v=1660656059"
+      ],
+      "product": {
+        "id": "od-import-curve-flex-adjustable-laptop-desktop-stand",
+        "slug": "curve-flex-adjustable-laptop-desktop-stand",
+        "category": "mac-stands",
+        "name": "Curve Flex | Adjustable laptop desktop stand",
+        "description": "Carry your Curve Flex to the coffee shop and position the stand as a handy desktop wedge.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "curve-flex-adjustable-laptop-desktop-stand",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "DESK-MAT-BLKKFT",
+      "sourceName": "www.nativeunion.com",
+      "sourceUrl": "https://www.nativeunion.com/products/desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.nativeunion.com/cdn/shop/files/Black.png?v=1755767336"
+      ],
+      "product": {
+        "id": "od-import-desk-mat",
+        "slug": "desk-mat",
+        "category": "desk-mats",
+        "name": "Desk Mat",
+        "description": "Bring warmth to your workspace with this double-sided desk mat. Made with animal-free and recycled materials and designed with our signature textured contrast in two distinct colors, this clutter-free work surface creates the perfect backdrop for your innovation and productivity.\n\n\nElevate your work desk or home office with enhanced comfort &amp; style\n\n\nDouble-sided, reversible design with two modern colors to easily switch up your space\n\n\nFinished with a refined, textured accent for an elegant touch\n\nSmooth finish is great as a mousepad or writing surface\nNon-slip grip keeps the mat, your laptop, monitor, keyboard and more in place\nKeep your desk scratch &amp; spill-free with a highly durable, water-resistant &amp; easy-to-clean surface\nMade better for the Earth with an animal-free &amp; recycled* leather alternative\n\n\n\n\n\n\n\n\n\n\n\nRecycled Materials\n2-Year Limited Warranty\n14-Day Returns\nSecure Checkout",
+        "price": 49.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "desk-mat-blkkft",
+            "optionValues": {},
+            "price": 49.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "keychron-k2-wireless-mechanical-keyboard-for-mac-and-windows",
+      "sourceName": "www.keychron.com",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k2-wireless-mechanical-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.keychron.com/cdn/shop/products/Keychron-K2-wireless-mechanical-keyboard-for-Mac-Windows-iOS-Gateron-switch-red-with-type-C-RGB-white-backlight-exclusive-color.jpg?crop=center&height=1200&v=1650445595&width=1200"
+      ],
+      "product": {
+        "id": "od-import-keychron-k2-wireless-mechanical-keyboard-for-mac-and-windows",
+        "slug": "keychron-k2-wireless-mechanical-keyboard-for-mac-and-windows",
+        "category": "keyboard-input",
+        "name": "Keychron K2 Wireless Mechanical Keyboard for Mac and Windows",
+        "description": "Keychron K2 is a 75% layout tactile wireless mechanical keyboard giving you all the keys and functions you need while keeping it compact. With the largest battery seen in a mechanical board, Mac layout, connect up to 3 devices, comes with wired cable option, and 15+ types of RGB lighting option.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "keychron-k2-wireless-mechanical-keyboard-for-mac-and-windows",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "401316229",
+      "sourceName": "www.mophie.com",
+      "sourceUrl": "https://www.mophie.com/products/3in1-portable-travel-charging-station-global-edition-2024",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.mophie.com/cdn/shop/files/401316229_3in1Travel_Heros_M2_2.jpg?v=1763353480"
+      ],
+      "product": {
+        "id": "od-import-3-in-1-portable-travel-charger-with-magsafe-global-edition",
+        "slug": "3-in-1-portable-travel-charger-with-magsafe-global-edition",
+        "category": "travel-kits",
+        "name": "3-in-1 Portable Travel Charger with MagSafe Global Edition",
+        "description": "The Wireless 3-in-1 Portable Travel Charging Station has designated charging spots for all your main Apple devices. It’s Qi2-certified and MagSafe compatible which means your devices snap magnetically into place a full, uninterrupted flow of fast-charging power. The 3-in-1 Travel Charger comes with a 40W wall adapter, international adapters, a USB-C cable and a premium travel pouch.",
+        "price": 150,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "401316229",
+            "optionValues": {},
+            "price": 150,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "55964",
+      "sourceName": "us.ugreen.com",
+      "sourceUrl": "https://us.ugreen.com/products/ugreen-25w-3-in-1-iphone-charger-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://us.ugreen.com/cdn/shop/files/ugreen-magflow-3-in-1-magnetic-wireless-charger-qi2-25w-magsafe-compatible-6449335.webp?v=1757928596"
+      ],
+      "product": {
+        "id": "od-import-ugreen-magflow-3-in-1-magnetic-wireless-charger-qi2-25w-magsafe-compatible",
+        "slug": "ugreen-magflow-3-in-1-magnetic-wireless-charger-qi2-25w-magsafe-compatible",
+        "category": "travel-kits",
+        "name": "UGREEN MagFlow 3-in-1 Magnetic Wireless Charger (Qi2 25W, MagSafe-Compatible)",
+        "description": "Previous page\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNext page\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrevious page\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNext page\n\n\n\n\n\n 1 Snaps Tight and Stays Put   2 ThermalGuard   3 8 Layers of Protection   4 Reinforced Build \n\n\n\n\n\n\n\n\n\n\n\nPrevious page\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNext page\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrevious page\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNext page",
+        "price": 99.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "55964",
+            "optionValues": {},
+            "price": 99.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

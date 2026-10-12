@@ -1,0 +1,38 @@
+{
+  "products": [
+    {
+      "externalId": "3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+      "sourceName": "www.belkin.com",
+      "sourceUrl": "https://www.belkin.com/p/3-in-1-magnetic-wireless-charging-stand-with-qi2-15w/WIZ023ttBK.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [],
+      "product": {
+        "id": "od-import-3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+        "slug": "3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+        "category": "charging-docks",
+        "name": "3-in-1 Magnetic Wireless Charging Stand with Qi2 15W, MagSafe-compatible | Belkin US",
+        "description": "Shop for an innovative 3-in-1 desk stand for iPhone and Apple Watch and AirPod devices. Secure Qi2 magnetic fit assures fast wireless charging. MagSafe-compatible.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "3-in-1-magnetic-wireless-charging-stand-with-qi2-15w-magsafe-compatible-belkin-us",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

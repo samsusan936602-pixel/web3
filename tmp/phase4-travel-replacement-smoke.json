@@ -1,0 +1,54 @@
+{
+  "products": [
+    {
+      "externalId": "ST-UC100WSM-AU",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/100w-usb-c-pd-wall-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-584443.jpg?v=1762440902&width=2500",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-584443.jpg?v=1762440902&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-208627.png?v=1673645369&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-477185.png?v=1673645170&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-152813.png?v=1673645053&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-us-960784.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-eu-919767.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-646119.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-eu-183776.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-uk-449391.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-697821.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-uk-229210.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-au-100562.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-851482.png?v=1768331434&width=800",
+        "http://satechi.com/cdn/shop/products/100w-usb-c-pd-wall-charger-wall-chargers-satechi-au-907972.png?v=1768331434&width=800"
+      ],
+      "product": {
+        "id": "od-import-100w-usb-c-pd-wall-charger",
+        "slug": "100w-usb-c-pd-wall-charger",
+        "category": "travel-kits",
+        "name": "100W USB-C PD Wall Charger",
+        "description": "Unlock the full potential of USB-C Power Delivery with the Satechi 100W USB-C PD Wall Charger, featuring next-gen Gallium Nitride (GaN) technology to provide a faster, more efficient charge than before. With up to 100W output, the charger keeps up with even your most intensive tasks with a convenient foldable plug that makes it easy to take with you, wherever you need a powerful charge.",
+        "price": 48.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-uc100wsm-au",
+            "optionValues": {},
+            "price": 48.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-07-07T06:51:32.783Z",
+  "accepted": [
+    {
+      "sourceName": "Example Supplier",
+      "sourceUrl": "https://example.com/item/123",
+      "licenseStatus": "authorized",
+      "usageStatus": "approved",
+      "reviewNotes": "Supplier media kit allows resale listing use.",
+      "issues": [],
+      "publicProduct": {
+        "id": "od-import-stand-01",
+        "slug": "sample-monitor-stand",
+        "category": "mac-stands",
+        "name": "Sample Monitor Stand",
+        "description": "A minimal aluminum monitor stand with routed cable space.",
+        "price": 64,
+        "currency": "USD",
+        "images": [
+          "/images/laptop-stand.png",
+          "/images/hero-desk-studio.png"
+        ],
+        "options": [
+          {
+            "name": "Finish",
+            "values": [
+              "Silver",
+              "Graphite"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "od-import-stand-01-silver",
+            "optionValues": {
+              "Finish": "Silver"
+            },
+            "price": 64,
+            "available": true
+          },
+          {
+            "id": "od-import-stand-01-graphite",
+            "optionValues": {
+              "Finish": "Graphite"
+            },
+            "price": 64,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Material",
+            "value": "Aluminum"
+          }
+        ],
+        "compatibility": [
+          "Monitors up to 27 inches"
+        ],
+        "availability": "In stock",
+        "legalDisclosures": [
+          "Monitor shown for context only."
+        ]
+      }
+    }
+  ],
+  "needs-license": [
+    {
+      "sourceName": "Example Supplier",
+      "sourceUrl": "https://example.com/item/123",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Supplier media kit allows resale listing use.",
+      "issues": [
+        {
+          "code": "duplicate-variant-id",
+          "message": "Variant id already exists: od-import-stand-01-silver",
+          "variantId": "od-import-stand-01-silver"
+        },
+        {
+          "code": "duplicate-variant-id",
+          "message": "Variant id already exists: od-import-stand-01-graphite",
+          "variantId": "od-import-stand-01-graphite"
+        },
+        {
+          "code": "image-license-not-approved",
+          "message": "Images are not approved for storefront publication"
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "missing-images": []
+}

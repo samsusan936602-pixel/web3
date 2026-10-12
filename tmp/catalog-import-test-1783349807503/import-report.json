@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-07-06T14:56:48.443Z",
+  "accepted": [],
+  "needs-license": [
+    {
+      "sourceName": "Example Supplier",
+      "sourceUrl": "https://example.com/item/123",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Supplier media kit allows resale listing use.",
+      "issues": [
+        {
+          "code": "bad-category",
+          "message": "Unsupported category stands",
+          "category": "stands"
+        },
+        {
+          "code": "image-license-not-approved",
+          "message": "Images are not approved for storefront publication"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "sourceName": "Example Supplier",
+      "sourceUrl": "https://example.com/item/123",
+      "licenseStatus": "authorized",
+      "usageStatus": "approved",
+      "reviewNotes": "Supplier media kit allows resale listing use.",
+      "issues": [
+        {
+          "code": "bad-category",
+          "message": "Unsupported category stands",
+          "category": "stands"
+        }
+      ]
+    }
+  ],
+  "missing-images": []
+}

@@ -1,0 +1,421 @@
+{
+  "products": [
+    {
+      "externalId": "authorized-line-cable-kit",
+      "sourceName": "Authorized Demo Media Kit",
+      "sourceUrl": "https://example.com/authorized/line-cable-kit",
+      "licenseStatus": "authorized",
+      "usageStatus": "approved",
+      "reviewNotes": "Demo record uses local Orbit Desk-owned imagery for pipeline validation.",
+      "product": {
+        "id": "od-import-cable-kit-01",
+        "slug": "line-cable-management-kit",
+        "category": "organization",
+        "name": "Line Cable Management Kit",
+        "description": "A compact routing kit with magnetic clips, a low-profile channel, and a tidy under-desk anchor.",
+        "price": 46,
+        "currency": "USD",
+        "images": [
+          {
+            "localPath": "/images/cable-dock.png",
+            "sourceUrl": "https://example.com/authorized/line-cable-kit/a.png",
+            "licenseStatus": "authorized"
+          },
+          {
+            "localPath": "/images/hero-desk-studio.png",
+            "sourceUrl": "https://example.com/authorized/line-cable-kit/b.png",
+            "licenseStatus": "authorized"
+          }
+        ],
+        "options": [
+          {
+            "name": "Pack",
+            "values": [
+              "Core",
+              "Extended"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "od-import-cable-kit-01-core",
+            "optionValues": {
+              "Pack": "Core"
+            },
+            "price": 46,
+            "available": true
+          },
+          {
+            "id": "od-import-cable-kit-01-extended",
+            "optionValues": {
+              "Pack": "Extended"
+            },
+            "price": 64,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Mount",
+            "value": "Reusable adhesive and magnetic clips"
+          },
+          {
+            "name": "Included",
+            "value": "Cable channel, six clips, two anchors"
+          }
+        ],
+        "compatibility": [
+          "USB-C cables",
+          "Lightning cables",
+          "Desktop power leads"
+        ],
+        "availability": "In stock",
+        "legalDisclosures": [
+          "Adhesion depends on desk surface texture.",
+          "Cables shown for context only."
+        ]
+      }
+    },
+    {
+      "externalId": "aliexpress-public-reference-shelf",
+      "sourceName": "AliExpress public page reference",
+      "sourceUrl": "https://example.com/aliexpress/reference-shelf",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Public product reference retained for sourcing review only; images are not published without authorization.",
+      "sourceImages": [
+        "https://cdn.example.com/reference-shelf-a.jpg",
+        "https://cdn.example.com/reference-shelf-b.jpg"
+      ],
+      "product": {
+        "id": "od-import-reference-shelf-01",
+        "slug": "reference-desk-shelf-review",
+        "category": "stands",
+        "name": "Reference Desk Shelf Review",
+        "description": "A sourcing reference for an aluminum desk shelf pending image and listing authorization.",
+        "price": 39,
+        "currency": "USD",
+        "images": [],
+        "options": [
+          {
+            "name": "Finish",
+            "values": [
+              "Silver"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "od-import-reference-shelf-01-silver",
+            "optionValues": {
+              "Finish": "Silver"
+            },
+            "price": 39,
+            "available": true
+          }
+        ],
+        "specifications": [
+          {
+            "name": "Material",
+            "value": "Aluminum"
+          }
+        ],
+        "compatibility": [
+          "Desk setup review"
+        ],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Do not publish until media and listing rights are approved."
+        ]
+      }
+    },
+    {
+      "externalId": "desk-mat",
+      "sourceName": "www.orbitkey.com",
+      "sourceUrl": "https://www.orbitkey.com/products/desk-mat",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.orbitkey.com/cdn/shop/files/Orbitkey-Desk-mat-Large-Black-5_7acfc91c-860d-4cc8-b0ee-f446d29c0209_1200x1200.jpg?v=1753776320",
+        "http://www.orbitkey.com/cdn/shop/files/Orbitkey-Desk-mat-Large-Black-3_042aed5c-0d80-409a-a7cb-fba780773fe9_1200x1200.jpg?v=1753776320",
+        "http://www.orbitkey.com/cdn/shop/files/orbitkey-desk-mat-medium-black-4_704731ad-28ae-42ca-ad75-cad581a49bdb_1200x1200.jpg?v=1753776319"
+      ],
+      "product": {
+        "id": "od-import-desk-mat",
+        "slug": "desk-mat",
+        "category": "desk-mats",
+        "name": "Desk Mat",
+        "description": "A clever solution to organize and optimise your workspace. Document hideaway to store loose papers and notes. Magnetic cable holder keeps cables in place. Made from premium vegan leather and 100% recycled PET felt. Available in Medium (686 x 373 x 4.9mm) and Large (896 x 423 x 4.9mm).",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "desk-mat",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "laptop-and-amp-desktop-gear-nomad",
+      "sourceName": "nomadgoods.com",
+      "sourceUrl": "https://nomadgoods.com/products/mousepad-rustic-brown",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://cdn.shopify.com/s/files/1/0384/6721/files/apple-watch-natural-metal-band-front.jpg?v=1728060667&amp;width=1280&amp;height=630"
+      ],
+      "product": {
+        "id": "od-import-laptop-and-amp-desktop-gear-nomad",
+        "slug": "laptop-and-amp-desktop-gear-nomad",
+        "category": "desk-mats",
+        "name": "Laptop &amp; Desktop Gear | NOMAD®",
+        "description": "Unleash your tech vibes with our collection of modern laptop sleeves and desks! Whether you&#x27;re at home, in the office, or on the go, our products are de...",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "laptop-and-amp-desktop-gear-nomad",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "twelve-south-bookarc-flex-sleek-vertical-laptop-stand",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/bookarc-flex",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/BookArcFlexBlack.jpg?v=1719424229"
+      ],
+      "product": {
+        "id": "od-import-twelve-south-bookarc-flex-sleek-vertical-laptop-stand",
+        "slug": "twelve-south-bookarc-flex-sleek-vertical-laptop-stand",
+        "category": "mac-stands",
+        "name": "Twelve South BookArc Flex: Sleek Vertical Laptop Stand",
+        "description": "Create a clean, organized desk with BookArc Flex. This vertical stand holds your MacBook firmly and enhances airflow for better performance and focus.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "twelve-south-bookarc-flex-sleek-vertical-laptop-stand",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/hirise-pro-for-macbook",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/twelvesouth_logo_stacked_9175ea72-25ad-425f-8651-d91bd23254b6.jpg?v=1598297227"
+      ],
+      "product": {
+        "id": "od-import-twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+        "slug": "twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+        "category": "mac-stands",
+        "name": "Twelve South - Luxury tech accessories designed for your lifestyle.",
+        "description": "We create beautiful accessories that take your tech to the next level, in style &amp; functionality. From our beautiful collection of desktop stands to our elegant charging solutions, our innovative products enhance, inspire, &amp; personalize the experience of using your favorite devices.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+      "sourceName": "www.twelvesouth.com",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-riser",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://www.twelvesouth.com/cdn/shop/files/twelvesouth_logo_stacked_9175ea72-25ad-425f-8651-d91bd23254b6.jpg?v=1598297227"
+      ],
+      "product": {
+        "id": "od-import-twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+        "slug": "twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+        "category": "mac-stands",
+        "name": "Twelve South - Luxury tech accessories designed for your lifestyle.",
+        "description": "We create beautiful accessories that take your tech to the next level, in style &amp; functionality. From our beautiful collection of desktop stands to our elegant charging solutions, our innovative products enhance, inspire, &amp; personalize the experience of using your favorite devices.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "twelve-south-luxury-tech-accessories-designed-for-your-lifestyle",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "145w-usb-c-4-port-gan-travel-charger",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/145w-usb-c-4-port-gan-travel-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-charging-stations-satechi-988772_450x450.png?v=1763147415",
+        "http://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-charging-stations-satechi-988772.png?v=1763147415&width=800",
+        "http://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-wall-chargers-satechi-865114.webp?v=1763150507&width=800",
+        "http://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-wall-chargers-satechi-680630.webp?v=1763147415&width=800",
+        "http://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-charging-stations-satechi-740294.png?v=1763147415&width=800",
+        "http://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-charging-stations-satechi-458151.png?v=1763147415&width=800",
+        "http://satechi.com/cdn/shop/files/145w-usb-c-4-port-gan-travel-charger-wall-chargers-satechi-908116.webp?v=1763147415&width=800"
+      ],
+      "product": {
+        "id": "od-import-145w-usb-c-4-port-gan-travel-charger",
+        "slug": "145w-usb-c-4-port-gan-travel-charger",
+        "category": "travel-kits",
+        "name": "145W USB-C 4-Port GaN Travel Charger",
+        "description": "Efficiently charge up to four devices at a time with the Satechi 145W USB-C 4-Port GaN Travel Charger. Driven by powerful GaN technology, this sleek charger utilizes the latest Power Delivery 3.1 protocol with smart power distribution to adjust power delivery based on the ports and devices connected. Its innovative, travel-friendly design includes four interchangeable travel adapters and a mesh bag for your carrying convenience.",
+        "price": 119.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "145w-usb-c-4-port-gan-travel-charger",
+            "optionValues": {},
+            "price": 119.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-UC165GM-EU",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/165w-usb-c-4-port-pd-gan-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-us-414152.jpg?v=1762441064&width=2500",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-us-414152.jpg?v=1762441064&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-398550.webp?v=1746742025&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-336261.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-415047.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-722638.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-666432.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-us-768139.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-641528.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-800258.webp?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-937532.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-481249.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-148769.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-303676.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-eu-677183.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-621858.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-428732.webp?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-731250.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-348036.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-539999.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-457842.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-uk-738164.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-463501.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-771658.webp?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-433154.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-462233.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-251886.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-351932.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-au-441640.png?v=1746722867&width=800"
+      ],
+      "product": {
+        "id": "od-import-165w-usb-c-4-port-pd-gan-charger",
+        "slug": "165w-usb-c-4-port-pd-gan-charger",
+        "category": "travel-kits",
+        "name": "165W USB-C 4-Port PD GaN Charger",
+        "description": "Take your desktop charging to the next level with the Satechi 165W USB-C 4-Port PD GaN Charger, featuring Gallium Nitride (GaN) technology to power up to four devices simultaneously. Equipped with four USB-C PD ports to support multiple power configurations up to 165W, the 165W USB-C 4-Port PD GaN Charger can easily power your MacBook Pro M1 at full speed, or your iPad Pro setup on-the-go, so you can keep working while your devices are charging.",
+        "price": 119.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-uc165gm-eu",
+            "optionValues": {},
+            "price": 119.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

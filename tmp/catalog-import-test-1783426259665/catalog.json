@@ -1,0 +1,113 @@
+{
+  "categories": [
+    {
+      "slug": "mac-stands",
+      "name": "Mac Stands",
+      "summary": "MacBook and iPad stands that lift screens, clear desk space, and pack cleanly when work moves.",
+      "image": "/images/orbit-owned/category-mac-stands.png",
+      "shortName": "Lift",
+      "merchandisingText": "Raise the screen, clear the cable path, and make the desk feel lighter.",
+      "featuredProductSlug": "journey-nexa-lift-laptop-sleeve"
+    },
+    {
+      "slug": "charging-docks",
+      "name": "Charging Docks",
+      "summary": "Apple-compatible charging docks for iPhone, Apple Watch, AirPods, and USB-C desk power.",
+      "image": "/images/orbit-owned/category-charging-docks.png",
+      "shortName": "Charge",
+      "merchandisingText": "Give daily devices one visible home with a cleaner rear cable route.",
+      "featuredProductSlug": "esr-qi2-3-in-1-cryoboost-station"
+    },
+    {
+      "slug": "usb-c-hubs",
+      "name": "USB-C Hubs",
+      "summary": "MacBook-ready hubs, port trays, and cable paths that keep connections close without clutter.",
+      "image": "/images/orbit-owned/category-usb-c-hubs.png",
+      "shortName": "Connect",
+      "merchandisingText": "Keep displays, storage, charging, and desk power close without visual noise.",
+      "featuredProductSlug": "satechi-thunderbolt-4-multimedia-pro-dock"
+    },
+    {
+      "slug": "desk-mats",
+      "name": "Desk Mats",
+      "summary": "Mac-ready desk surfaces for keyboards, trackpads, mice, notebooks, and cleaner visual zones.",
+      "image": "/images/orbit-owned/category-desk-mats.png",
+      "shortName": "Surface",
+      "merchandisingText": "Define the keyboard, writing, mouse, and charging zones in one layer.",
+      "featuredProductSlug": "orbitkey-desk-mat"
+    },
+    {
+      "slug": "keyboard-input",
+      "name": "Keyboard & Input",
+      "summary": "Mac layout keyboards, wrist rests, keycap accents, and input details for calmer typing.",
+      "image": "/images/orbit-owned/category-keyboard-input.png",
+      "shortName": "Type",
+      "merchandisingText": "Tune the hand zone with Mac-ready typing, pointing, and wrist support.",
+      "featuredProductSlug": "keychron-k2-wireless-keyboard"
+    },
+    {
+      "slug": "travel-kits",
+      "name": "Travel Kits",
+      "summary": "Foldable stands, compact chargers, cable carry, and portable Apple-compatible setup kits.",
+      "image": "/images/orbit-owned/category-travel-kits.png",
+      "shortName": "Travel",
+      "merchandisingText": "Pack a compact lift, charge, and cable routine for work away from the desk.",
+      "featuredProductSlug": "satechi-165w-usb-c-gan-charger"
+    }
+  ],
+  "products": [
+    {
+      "id": "od-import-stand-01",
+      "slug": "sample-monitor-stand",
+      "category": "mac-stands",
+      "name": "Sample Monitor Stand",
+      "description": "A minimal aluminum monitor stand with routed cable space.",
+      "price": 64,
+      "currency": "USD",
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/hero-desk-studio.png"
+      ],
+      "options": [
+        {
+          "name": "Finish",
+          "values": [
+            "Silver",
+            "Graphite"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "od-import-stand-01-silver",
+          "optionValues": {
+            "Finish": "Silver"
+          },
+          "price": 64,
+          "available": true
+        },
+        {
+          "id": "od-import-stand-01-graphite",
+          "optionValues": {
+            "Finish": "Graphite"
+          },
+          "price": 64,
+          "available": true
+        }
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aluminum"
+        }
+      ],
+      "compatibility": [
+        "Monitors up to 27 inches"
+      ],
+      "availability": "In stock",
+      "legalDisclosures": [
+        "Monitor shown for context only."
+      ]
+    }
+  ]
+}

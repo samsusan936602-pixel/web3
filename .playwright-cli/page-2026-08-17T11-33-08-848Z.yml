@@ -1,0 +1,199 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e264]:
+    - link "ADVANINCH home" [ref=e265] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e266]: AN
+      - generic [ref=e267]: ADVANINCH
+    - navigation "Primary navigation" [ref=e268]:
+      - link "Mac Stands" [ref=e269] [cursor=pointer]:
+        - /url: /categories/mac-stands/
+      - link "Charging Docks" [ref=e270] [cursor=pointer]:
+        - /url: /categories/charging-docks/
+      - link "USB-C Hubs" [ref=e271] [cursor=pointer]:
+        - /url: /categories/usb-c-hubs/
+      - link "Desk Mats" [ref=e272] [cursor=pointer]:
+        - /url: /categories/desk-mats/
+      - link "Keyboard & Input" [ref=e273] [cursor=pointer]:
+        - /url: /categories/keyboard-input/
+      - link "Travel Kits" [ref=e274] [cursor=pointer]:
+        - /url: /categories/travel-kits/
+      - link "Policies" [ref=e275] [cursor=pointer]:
+        - /url: /#policies
+    - generic [ref=e276]:
+      - button "Search products" [ref=e277] [cursor=pointer]
+      - link "Account" [ref=e280] [cursor=pointer]:
+        - /url: /account/
+      - button "Open cart with 1 items" [ref=e283] [cursor=pointer]:
+        - generic [ref=e286]: "1"
+  - main [ref=e287]:
+    - generic [ref=e288]:
+      - generic [ref=e289]:
+        - paragraph [ref=e290]: Cart
+        - heading "Cart" [level=1] [ref=e291]
+        - paragraph [ref=e292]: Review your setup, estimate delivery, and apply savings before continuing to checkout.
+        - generic [ref=e293]:
+          - article [ref=e294]:
+            - generic [ref=e295]:
+              - link "Orbitkey Magnetic Cable Holder" [ref=e296] [cursor=pointer]:
+                - /url: /products/orbitkey-magnetic-cable-holder/
+              - generic [ref=e297]: In stock
+            - generic [ref=e298]:
+              - button "Decrease quantity" [ref=e299] [cursor=pointer]
+              - generic [ref=e302]: "1"
+              - button "Increase quantity" [ref=e303] [cursor=pointer]
+              - button "Remove line" [ref=e306] [cursor=pointer]
+            - strong [ref=e309]: $6.99
+          - button "Clear cart" [ref=e310] [cursor=pointer]
+      - complementary [ref=e311]:
+        - heading "Order estimate" [level=2] [ref=e312]
+        - generic [ref=e313]:
+          - textbox "Promo code" [ref=e314]:
+            - /placeholder: DESK10
+          - button "Apply" [ref=e315] [cursor=pointer]
+        - generic [ref=e316]:
+          - text: Shipping region
+          - combobox "Shipping region estimate" [ref=e317]:
+            - option "Other US state" [selected]
+            - option "California"
+        - generic [ref=e318]:
+          - generic [ref=e319]:
+            - term [ref=e320]: Items
+            - definition [ref=e321]: "1"
+          - generic [ref=e322]:
+            - term [ref=e323]: Subtotal
+            - definition [ref=e324]: $6.99
+          - generic [ref=e325]:
+            - term [ref=e326]: Discount
+            - definition [ref=e327]: "-$0"
+          - generic [ref=e328]:
+            - term [ref=e329]: Shipping estimate
+            - definition [ref=e330]: $8
+          - generic [ref=e331]:
+            - term [ref=e332]: Estimated tax
+            - definition [ref=e333]: $0
+          - generic [ref=e334]:
+            - term [ref=e335]: Estimated total
+            - definition [ref=e336]: $14.99
+        - generic [ref=e337]:
+          - generic [ref=e338]: Secure checkout-ready flow
+          - generic [ref=e341]: Free shipping over $150
+          - generic [ref=e344]: Warranty and returns linked below
+          - generic [ref=e347]: Payment details handled by provider
+        - generic [ref=e350]:
+          - link "Shipping" [ref=e351] [cursor=pointer]:
+            - /url: /policies/shipping/
+          - link "Returns" [ref=e352] [cursor=pointer]:
+            - /url: /policies/returns/
+          - link "Payment" [ref=e353] [cursor=pointer]:
+            - /url: /policies/payment-billing/
+          - link "Privacy" [ref=e354] [cursor=pointer]:
+            - /url: /policies/privacy/
+        - paragraph [ref=e356]:
+          - text: "Orbitkey Magnetic Cable Holder: WARNING: Cancer and Reproductive Harm - www.P65Warnings.ca.gov."
+          - link "Prop 65 details" [ref=e357] [cursor=pointer]:
+            - /url: /policies/prop-65/
+        - link "Go to checkout" [ref=e358] [cursor=pointer]:
+          - /url: /checkout/
+  - contentinfo [ref=e359]:
+    - generic [ref=e360]:
+      - generic [ref=e361]:
+        - link "AN ADVANINCH" [ref=e362] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e363]: AN
+          - generic [ref=e364]: ADVANINCH
+        - paragraph [ref=e365]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+        - paragraph [ref=e366]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+        - link "support@advenorace.com" [ref=e367] [cursor=pointer]:
+          - /url: mailto:support@advenorace.com
+        - paragraph [ref=e368]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - generic [ref=e369]:
+        - group [ref=e370]:
+          - generic "Shop" [ref=e371] [cursor=pointer]
+          - link "Mac Stands" [ref=e372] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+          - link "Charging Docks" [ref=e373] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+          - link "USB-C Hubs" [ref=e374] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+          - link "Desk Mats" [ref=e375] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+          - link "Keyboard & Input" [ref=e376] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+          - link "Travel Kits" [ref=e377] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+        - group [ref=e378]:
+          - generic "Help" [ref=e379] [cursor=pointer]
+          - link "Support Center" [ref=e380] [cursor=pointer]:
+            - /url: /support/
+          - link "Returns Portal" [ref=e381] [cursor=pointer]:
+            - /url: /returns/
+          - link "Warranty Claim" [ref=e382] [cursor=pointer]:
+            - /url: /warranty/
+          - link "Account" [ref=e383] [cursor=pointer]:
+            - /url: /account/
+          - link "Privacy Settings" [ref=e384] [cursor=pointer]:
+            - /url: /policies/do-not-sell-share/
+        - group [ref=e385]:
+          - generic "Policies & Compliance" [ref=e386] [cursor=pointer]
+          - generic [ref=e387]:
+            - generic [ref=e388]:
+              - link "Shipping Policy" [ref=e389] [cursor=pointer]:
+                - /url: /policies/shipping/
+              - link "Returns and Refunds" [ref=e390] [cursor=pointer]:
+                - /url: /policies/returns/
+              - link "Privacy Policy" [ref=e391] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - link "Cookie Notice" [ref=e392] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - link "Payment and Billing" [ref=e393] [cursor=pointer]:
+                - /url: /policies/payment-billing/
+              - link "Terms of Service" [ref=e394] [cursor=pointer]:
+                - /url: /policies/terms/
+            - generic [ref=e395]:
+              - link "Accessibility Statement" [ref=e396] [cursor=pointer]:
+                - /url: /policies/accessibility/
+              - link "Warranty" [ref=e397] [cursor=pointer]:
+                - /url: /policies/warranty/
+              - link "Do Not Sell or Share" [ref=e398] [cursor=pointer]:
+                - /url: /policies/do-not-sell-share/
+              - link "California Proposition 65" [ref=e399] [cursor=pointer]:
+                - /url: /policies/prop-65/
+              - link "Product Safety" [ref=e400] [cursor=pointer]:
+                - /url: /policies/product-safety/
+              - link "Legal Notice" [ref=e401] [cursor=pointer]:
+                - /url: /policies/legal-notice/
+    - generic "Payment methods and copyright" [ref=e402]:
+      - generic [ref=e403]:
+        - generic [ref=e404]: Payment methods
+        - generic "Payment methods" [ref=e405]:
+          - img "Visa" [ref=e406]: VISA
+          - img "Mastercard" [ref=e407]
+          - img "American Express" [ref=e410]: AMERICANEXPRESS
+          - img "PayPal" [ref=e411]
+          - img "Apple Pay" [ref=e412]: Pay
+      - paragraph [ref=e415]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: Orbitkey Magnetic Cable Holder
+            - generic:
+              - button
+              - generic: "1"
+              - button
+              - button
+          - strong: $6.99
+      - button: Clear cart
+      - generic:
+        - generic: Subtotal
+        - strong: $6.99
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - alert [ref=e231]: Cart | ADVANINCH

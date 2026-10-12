@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "slug": "charging",
+      "name": "Charging",
+      "summary": "Magnetic power stations, fast cables, and compact docks for tidy daily charging."
+    },
+    {
+      "slug": "desk-surfaces",
+      "name": "Desk Surfaces",
+      "summary": "Desk mats and surface layers that make a setup feel deliberate."
+    },
+    {
+      "slug": "stands",
+      "name": "Stands",
+      "summary": "Aluminum risers and holders that improve posture without visual bulk."
+    },
+    {
+      "slug": "lighting",
+      "name": "Lighting",
+      "summary": "Desk lighting that adds focus without glare or screen reflection."
+    },
+    {
+      "slug": "organization",
+      "name": "Organization",
+      "summary": "Cable, hub, and carry pieces that remove visual noise."
+    },
+    {
+      "slug": "keyboard",
+      "name": "Keyboard",
+      "summary": "Compact keyboard details for a calmer, more tactile desktop."
+    }
+  ],
+  "products": [
+    {
+      "id": "od-import-stand-01",
+      "slug": "sample-monitor-stand",
+      "category": "stands",
+      "name": "Sample Monitor Stand",
+      "description": "A minimal aluminum monitor stand with routed cable space.",
+      "price": 64,
+      "currency": "USD",
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/hero-desk-studio.png"
+      ],
+      "options": [
+        {
+          "name": "Finish",
+          "values": [
+            "Silver",
+            "Graphite"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "od-import-stand-01-silver",
+          "optionValues": {
+            "Finish": "Silver"
+          },
+          "price": 64,
+          "available": true
+        },
+        {
+          "id": "od-import-stand-01-graphite",
+          "optionValues": {
+            "Finish": "Graphite"
+          },
+          "price": 64,
+          "available": true
+        }
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aluminum"
+        }
+      ],
+      "compatibility": [
+        "Monitors up to 27 inches"
+      ],
+      "availability": "In stock",
+      "legalDisclosures": [
+        "Monitor shown for context only."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e553]:
+    - banner [ref=e554]:
+      - link "ADVANINCH home" [ref=e555] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e556]: AN
+        - generic [ref=e557]: ADVANINCH
+      - navigation "Primary navigation" [ref=e558]:
+        - link "Mac Stands" [ref=e559] [cursor=pointer]:
+          - /url: /categories/mac-stands/
+        - link "Charging Docks" [ref=e560] [cursor=pointer]:
+          - /url: /categories/charging-docks/
+        - link "USB-C Hubs" [ref=e561] [cursor=pointer]:
+          - /url: /categories/usb-c-hubs/
+        - link "Desk Mats" [ref=e562] [cursor=pointer]:
+          - /url: /categories/desk-mats/
+        - link "Keyboard & Input" [ref=e563] [cursor=pointer]:
+          - /url: /categories/keyboard-input/
+        - link "Travel Kits" [ref=e564] [cursor=pointer]:
+          - /url: /categories/travel-kits/
+        - link "Policies" [ref=e565] [cursor=pointer]:
+          - /url: /#policies
+      - generic [ref=e566]:
+        - button "Search products" [ref=e567] [cursor=pointer]
+        - link "Account" [ref=e570] [cursor=pointer]:
+          - /url: /account/
+        - button "Open cart with 1 items" [ref=e573] [cursor=pointer]:
+          - generic [ref=e576]: "1"
+    - main [ref=e577]:
+      - generic [ref=e578]:
+        - generic [ref=e579]:
+          - paragraph [ref=e580]: Apple-compatible setup system
+          - heading "Shop a cleaner Mac workspace." [level=1] [ref=e581]
+          - paragraph [ref=e582]: MacBook stands, Qi2 charging docks, USB-C hubs, desk mats, and travel power organized by the setup problem they solve.
+          - generic [ref=e583]:
+            - link "Shop setup zones" [ref=e584] [cursor=pointer]:
+              - /url: "#categories"
+            - link "Charging from $90" [ref=e587] [cursor=pointer]:
+              - /url: /categories/charging-docks
+          - generic [ref=e588]:
+            - generic [ref=e589]: Free shipping over $150
+            - generic [ref=e590]: 7-day unused-item returns
+        - generic [ref=e591]:
+          - link "ADVANINCH owned image of unbranded Apple-compatible Mac workspace accessories arranged with translucent glass panels Featured setup ESR Qi2 3-in-1 CryoBoost Station $90" [ref=e592] [cursor=pointer]:
+            - /url: /products/esr-qi2-3-in-1-cryoboost-station/
+            - img "ADVANINCH owned image of unbranded Apple-compatible Mac workspace accessories arranged with translucent glass panels" [ref=e593]
+            - generic [ref=e594]:
+              - generic [ref=e595]: Featured setup
+              - strong [ref=e596]: ESR Qi2 3-in-1 CryoBoost Station
+              - generic [ref=e597]: $90
+          - generic "Primary shopping paths" [ref=e598]:
+            - link "Charging trio $90" [ref=e599] [cursor=pointer]:
+              - /url: /categories/charging-docks/
+              - generic [ref=e600]: Charging trio
+              - strong [ref=e601]: $90
+            - link "Mac lift $100" [ref=e602] [cursor=pointer]:
+              - /url: /categories/mac-stands/
+              - generic [ref=e603]: Mac lift
+              - strong [ref=e604]: $100
+            - link "Desk surface $80" [ref=e605] [cursor=pointer]:
+              - /url: /categories/desk-mats/
+              - generic [ref=e606]: Desk surface
+              - strong [ref=e607]: $80
+      - region [ref=e608]:
+        - generic [ref=e609]:
+          - heading "Shop by setup zone" [level=2] [ref=e610]
+          - paragraph [ref=e611]: Start with the part of the desk that needs the most help, then build outward.
+        - generic [ref=e612]:
+          - link "Lift Mac Stands From $10 Raise the screen, clear the cable path, and make the desk feel lighter. Start with Journey NEXA Lift Laptop Sleeve" [ref=e613] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+            - generic [ref=e614]: Lift
+            - strong [ref=e615]: Mac Stands
+            - generic [ref=e616]: From $10
+            - paragraph [ref=e618]: Raise the screen, clear the cable path, and make the desk feel lighter.
+            - generic [ref=e619]: Start with Journey NEXA Lift Laptop Sleeve
+          - link "Charge Charging Docks From $60 Give daily devices one visible home with a cleaner rear cable route. Start with ESR Qi2 3-in-1 CryoBoost Station" [ref=e622] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+            - generic [ref=e623]: Charge
+            - strong [ref=e624]: Charging Docks
+            - generic [ref=e625]: From $60
+            - paragraph [ref=e627]: Give daily devices one visible home with a cleaner rear cable route.
+            - generic [ref=e628]: Start with ESR Qi2 3-in-1 CryoBoost Station
+          - link "Connect USB-C Hubs From $30 Keep displays, storage, charging, and desk power close without visual noise. Start with Satechi Thunderbolt 4 Multimedia Pro Dock" [ref=e631] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+            - generic [ref=e632]: Connect
+            - strong [ref=e633]: USB-C Hubs
+            - generic [ref=e634]: From $30
+            - paragraph [ref=e636]: Keep displays, storage, charging, and desk power close without visual noise.
+            - generic [ref=e637]: Start with Satechi Thunderbolt 4 Multimedia Pro Dock
+          - link "Surface Desk Mats From $12 Define the keyboard, writing, mouse, and charging zones in one layer. Start with Orbitkey Desk Mat" [ref=e640] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+            - generic [ref=e641]: Surface
+            - strong [ref=e642]: Desk Mats
+            - generic [ref=e643]: From $12
+            - paragraph [ref=e645]: Define the keyboard, writing, mouse, and charging zones in one layer.
+            - generic [ref=e646]: Start with Orbitkey Desk Mat
+          - link "Type Keyboard & Input From $27 Tune the hand zone with Mac-ready typing, pointing, and wrist support. Start with Keychron K2 Wireless Keyboard" [ref=e649] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+            - generic [ref=e650]: Type
+            - strong [ref=e651]: Keyboard & Input
+            - generic [ref=e652]: From $27
+            - paragraph [ref=e654]: Tune the hand zone with Mac-ready typing, pointing, and wrist support.
+            - generic [ref=e655]: Start with Keychron K2 Wireless Keyboard
+          - link "Travel Travel Kits From $35 Pack a compact lift, charge, and cable routine for work away from the desk. Start with Satechi 165W USB-C GaN Charger" [ref=e658] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+            - generic [ref=e659]: Travel
+            - strong [ref=e660]: Travel Kits
+            - generic [ref=e661]: From $35
+            - paragraph [ref=e663]: Pack a compact lift, charge, and cable routine for work away from the desk.
+            - generic [ref=e664]: Start with Satechi 165W USB-C GaN Charger
+      - region [ref=e667]:
+        - generic [ref=e668]:
+          - heading "Mac workspace essentials" [level=2] [ref=e669]
+          - paragraph [ref=e670]: "Four pieces establish the Orbit system: height, ports, surface, and quiet input."
+        - generic [ref=e671]:
+          - img "ADVANINCH owned image of a Mac workspace with stand, hub, mat, and input accessories" [ref=e672]
+          - generic [ref=e673]:
+            - link "Journey NEXA Lift Laptop Sleeve $100" [ref=e674] [cursor=pointer]:
+              - /url: /products/journey-nexa-lift-laptop-sleeve/
+              - generic [ref=e675]: Journey NEXA Lift Laptop Sleeve
+              - strong [ref=e676]: $100
+            - link "Satechi Thunderbolt 4 Multimedia Pro Dock $350" [ref=e677] [cursor=pointer]:
+              - /url: /products/satechi-thunderbolt-4-multimedia-pro-dock/
+              - generic [ref=e678]: Satechi Thunderbolt 4 Multimedia Pro Dock
+              - strong [ref=e679]: $350
+            - link "Orbitkey Desk Mat $80" [ref=e680] [cursor=pointer]:
+              - /url: /products/orbitkey-desk-mat/
+              - generic [ref=e681]: Orbitkey Desk Mat
+              - strong [ref=e682]: $80
+            - link "Keychron K2 Wireless Keyboard $80" [ref=e683] [cursor=pointer]:
+              - /url: /products/keychron-k2-wireless-keyboard/
+              - generic [ref=e684]: Keychron K2 Wireless Keyboard
+              - strong [ref=e685]: $80
+      - region [ref=e686]:
+        - article [ref=e687]:
+          - heading "Compatibility reassurance" [level=2] [ref=e691]
+          - paragraph [ref=e692]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+        - article [ref=e693]:
+          - heading "Mac workspace" [level=3] [ref=e697]
+          - paragraph [ref=e698]: MacBook, iPad, USB-C hubs, desk mats, keyboards, trackpads, and mice.
+        - article [ref=e699]:
+          - heading "Apple charging" [level=3] [ref=e703]
+          - paragraph [ref=e704]: iPhone, Apple Watch, AirPods, USB-C power, and compact travel charging.
+        - article [ref=e705]:
+          - heading "Travel-ready" [level=3] [ref=e709]
+          - paragraph [ref=e710]: Foldable support, cable carry, compact docks, and small desk surfaces for work that moves.
+      - generic [ref=e711]:
+        - generic [ref=e712]:
+          - heading "Featured catalog" [level=2] [ref=e713]
+          - paragraph [ref=e714]: Switch categories for a focused edit, or open the full collection page for deeper comparison.
+        - generic "Product category filters" [ref=e715]:
+          - button "Mac Stands" [ref=e716] [cursor=pointer]
+          - button "Charging Docks" [ref=e717] [cursor=pointer]
+          - button "USB-C Hubs" [ref=e718] [cursor=pointer]
+          - button "Desk Mats" [ref=e719] [cursor=pointer]
+          - button "Keyboard & Input" [ref=e720] [cursor=pointer]
+          - button "Travel Kits" [ref=e721] [cursor=pointer]
+        - generic [ref=e722]:
+          - article [ref=e723]:
+            - link "View Journey NEXA Lift Laptop Sleeve" [ref=e725] [cursor=pointer]:
+              - /url: /products/journey-nexa-lift-laptop-sleeve/
+              - img "Journey NEXA Lift Laptop Sleeve" [ref=e726]
+            - generic [ref=e727]:
+              - link "Journey NEXA Lift Laptop Sleeve" [ref=e728] [cursor=pointer]:
+                - /url: /products/journey-nexa-lift-laptop-sleeve/
+              - generic [ref=e729]: $100
+            - generic "Journey NEXA Lift Laptop Sleeve buying signals" [ref=e730]:
+              - generic [ref=e731]: In stock
+              - generic [ref=e732]: MacBook
+            - button "Quick add" [ref=e733] [cursor=pointer]
+          - article [ref=e734]:
+            - link "View Satechi Dual Dock Stand" [ref=e736] [cursor=pointer]:
+              - /url: /products/satechi-dual-dock-stand/
+              - img "Satechi Dual Dock Stand" [ref=e737]
+            - generic [ref=e738]:
+              - link "Satechi Dual Dock Stand" [ref=e739] [cursor=pointer]:
+                - /url: /products/satechi-dual-dock-stand/
+              - generic [ref=e740]: $150
+            - generic "Satechi Dual Dock Stand buying signals" [ref=e741]:
+              - generic [ref=e742]: In stock
+              - generic [ref=e743]: MacBook
+            - button "Quick add" [ref=e744] [cursor=pointer]
+          - article [ref=e745]:
+            - link "View Rain Design mStand360" [ref=e747] [cursor=pointer]:
+              - /url: /products/rain-design-mstand360/
+              - img "Rain Design mStand360" [ref=e748]
+            - generic [ref=e749]:
+              - link "Rain Design mStand360" [ref=e750] [cursor=pointer]:
+                - /url: /products/rain-design-mstand360/
+              - generic [ref=e751]: $60
+            - generic "Rain Design mStand360 buying signals" [ref=e752]:
+              - generic [ref=e753]: In stock
+              - generic [ref=e754]: MacBook
+            - button "Quick add" [ref=e755] [cursor=pointer]
+          - article [ref=e756]:
+            - link "View Rain Design mStand" [ref=e758] [cursor=pointer]:
+              - /url: /products/rain-design-mstand/
+              - img "Rain Design mStand" [ref=e759]
+            - generic [ref=e760]:
+              - link "Rain Design mStand" [ref=e761] [cursor=pointer]:
+                - /url: /products/rain-design-mstand/
+              - generic [ref=e762]: $50
+            - generic "Rain Design mStand buying signals" [ref=e763]:
+              - generic [ref=e764]: In stock
+              - generic [ref=e765]: MacBook
+            - button "Quick add" [ref=e766] [cursor=pointer]
+    - contentinfo [ref=e767]:
+      - generic [ref=e768]:
+        - generic [ref=e769]:
+          - link "AN ADVANINCH" [ref=e770] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e771]: AN
+            - generic [ref=e772]: ADVANINCH
+          - paragraph [ref=e773]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+          - paragraph [ref=e774]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+          - link "support@advenorace.com" [ref=e775] [cursor=pointer]:
+            - /url: mailto:support@advenorace.com
+          - paragraph [ref=e776]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+        - generic [ref=e777]:
+          - group [ref=e778]:
+            - generic "Shop" [ref=e779] [cursor=pointer]
+            - link "Mac Stands" [ref=e780] [cursor=pointer]:
+              - /url: /categories/mac-stands/
+            - link "Charging Docks" [ref=e781] [cursor=pointer]:
+              - /url: /categories/charging-docks/
+            - link "USB-C Hubs" [ref=e782] [cursor=pointer]:
+              - /url: /categories/usb-c-hubs/
+            - link "Desk Mats" [ref=e783] [cursor=pointer]:
+              - /url: /categories/desk-mats/
+            - link "Keyboard & Input" [ref=e784] [cursor=pointer]:
+              - /url: /categories/keyboard-input/
+            - link "Travel Kits" [ref=e785] [cursor=pointer]:
+              - /url: /categories/travel-kits/
+          - group [ref=e786]:
+            - generic "Help" [ref=e787] [cursor=pointer]
+            - link "Support Center" [ref=e788] [cursor=pointer]:
+              - /url: /support/
+            - link "Returns Portal" [ref=e789] [cursor=pointer]:
+              - /url: /returns/
+            - link "Warranty Claim" [ref=e790] [cursor=pointer]:
+              - /url: /warranty/
+            - link "Account" [ref=e791] [cursor=pointer]:
+              - /url: /account/
+            - link "Privacy Settings" [ref=e792] [cursor=pointer]:
+              - /url: /policies/do-not-sell-share/
+          - group [ref=e793]:
+            - generic "Policies & Compliance" [ref=e794] [cursor=pointer]
+            - generic [ref=e795]:
+              - generic [ref=e796]:
+                - link "Shipping Policy" [ref=e797] [cursor=pointer]:
+                  - /url: /policies/shipping/
+                - link "Returns and Refunds" [ref=e798] [cursor=pointer]:
+                  - /url: /policies/returns/
+                - link "Privacy Policy" [ref=e799] [cursor=pointer]:
+                  - /url: /policies/privacy/
+                - link "Cookie Notice" [ref=e800] [cursor=pointer]:
+                  - /url: /policies/cookies/
+                - link "Payment and Billing" [ref=e801] [cursor=pointer]:
+                  - /url: /policies/payment-billing/
+                - link "Terms of Service" [ref=e802] [cursor=pointer]:
+                  - /url: /policies/terms/
+              - generic [ref=e803]:
+                - link "Accessibility Statement" [ref=e804] [cursor=pointer]:
+                  - /url: /policies/accessibility/
+                - link "Warranty" [ref=e805] [cursor=pointer]:
+                  - /url: /policies/warranty/
+                - link "Do Not Sell or Share" [ref=e806] [cursor=pointer]:
+                  - /url: /policies/do-not-sell-share/
+                - link "California Proposition 65" [ref=e807] [cursor=pointer]:
+                  - /url: /policies/prop-65/
+                - link "Product Safety" [ref=e808] [cursor=pointer]:
+                  - /url: /policies/product-safety/
+                - link "Legal Notice" [ref=e809] [cursor=pointer]:
+                  - /url: /policies/legal-notice/
+      - generic "Payment methods and copyright" [ref=e810]:
+        - generic [ref=e811]:
+          - generic [ref=e812]: Payment methods
+          - generic "Payment methods" [ref=e813]:
+            - img "Visa" [ref=e814]: VISA
+            - img "Mastercard" [ref=e815]
+            - img "American Express" [ref=e818]: AMERICANEXPRESS
+            - img "PayPal" [ref=e819]
+            - img "Apple Pay" [ref=e820]: Pay
+        - paragraph [ref=e823]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: ESR Qi2 3-in-1 CryoBoost Station
+            - generic:
+              - button
+              - generic: "1"
+              - button
+              - button
+          - strong: $90
+      - button: Clear cart
+      - generic:
+        - generic: Subtotal
+        - strong: $90
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - alert [ref=e241]: ADVANINCH | Mac workspace and Apple-compatible charging accessories

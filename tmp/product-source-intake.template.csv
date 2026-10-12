@@ -1,0 +1,3 @@
+sourceName,sourceUrl,sourceFile,category,name,description,price,currency,imageLocalPath,imageUrl,imageLicenseStatus,imageUsageStatus,reviewNotes
+Example Brand,https://example.com/products/sample-dock,,charging-docks,Sample Charging Dock,Public product facts for review only,99,USD,,https://example.com/media/sample-dock.jpg,unknown,needs-license,Replace with a real public URL or authorized media kit before import.
+Owned Media Kit,,D:\path\to\authorized-media-kit.json,mac-stands,Sample Mac Stand,Merchant supplied product facts with owned media,129,USD,/images/imported/sample-mac-stand-1.png,,authorized,approved,Only use when the local image and media terms are confirmed.

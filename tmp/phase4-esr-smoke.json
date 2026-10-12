@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "externalId": "15w-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug",
+      "sourceName": "www.esrtech.com",
+      "sourceUrl": "https://www.esrtech.com/products/qi2-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://www.esrtech.com/cdn/shop/files/15W-3-in-1-Wireless-Charging-Station-with-CryoBoost-_HaloLock_-White-US-Plug-ESR-234378794.jpg?v=1767183214&width=2800",
+        "http://www.esrtech.com/cdn/shop/files/15W-3-in-1-Wireless-Charging-Station-with-CryoBoost-_HaloLock_-White-US-Plug-ESR-234378794.jpg?v=1767183214"
+      ],
+      "product": {
+        "id": "od-import-15w-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug",
+        "slug": "15w-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug",
+        "category": "charging-docks",
+        "name": "15W 3-in-1 Wireless Charging Station with CryoBoost (HaloLock) - White - US Plug",
+        "description": "Compatibility: Only for iPhone 12 series or later, iphone 17e,AirPods 3/2/Pro, Apple Watch (all series), official MagSafe cases, ESR magnetic cases, and ESR Universal Rings\nCryoBoost Tech: CryoBoost technology enhances charging to make it safer and more reliable\nFast Charging: delivers stable 15W output\n3-in-1: Organize your space with charging for your iPhone, Apple Watch, and AirPods",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "15w-3-in-1-wireless-charging-station-with-cryoboost-halolock-white-us-plug",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+ ⨯ Error: Cannot find module './124.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\build\swc\options.js
+- D:\codex-project\web3\node_modules\next\dist\build\swc\index.js
+- D:\codex-project\web3\node_modules\next\dist\build\analysis\parse-module.js
+- D:\codex-project\web3\node_modules\next\dist\build\analysis\get-page-static-info.js
+- D:\codex-project\web3\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\codex-project\web3\node_modules\next\dist\server\lib\router-server.js
+- D:\codex-project\web3\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (D:\codex-project\web3\.next\server\app\page.js:2:46048)
+    at Object.<anonymous> (D:\codex-project\web3\.next\server\app\page.js:2:46109) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/@phosphor-icons.js'
+Require stack:
+- D:\codex-project\web3\.next\server\webpack-runtime.js
+- D:\codex-project\web3\.next\server\app\categories\[slug]\page.js
+- D:\codex-project\web3\node_modules\next\dist\server\require.js
+- D:\codex-project\web3\node_modules\next\dist\server\load-components.js
+- D:\codex-project\web3\node_modules\next\dist\build\utils.js
+- D:\codex-project\web3\node_modules\next\dist\server\dev\static-paths-worker.js
+- D:\codex-project\web3\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/categories/travel-kits'
+}

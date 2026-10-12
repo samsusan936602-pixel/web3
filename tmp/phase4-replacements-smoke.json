@@ -1,0 +1,141 @@
+{
+  "products": [
+    {
+      "externalId": "plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+      "sourceName": "plugable.com",
+      "sourceUrl": "https://plugable.com/products/tbt3-udz",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "http://plugable.com/cdn/shop/files/main-max_bad95e3e-2998-469f-8398-3dbd20f02ef6.jpg?v=1782435431"
+      ],
+      "product": {
+        "id": "od-import-plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+        "slug": "plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+        "category": "usb-c-hubs",
+        "name": "Plugable Thunderbolt™ and USB-C Dual Monitor Docking Station, 96W Lapt",
+        "description": "Plugable’s TBT3-UDZ Thunderbolt™ 3 and USB-C Dock supports dual DisplayPort or HDMI displays with 96W Power Delivery charging.",
+        "price": 0,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "plugable-thunderbolt-and-usb-c-dual-monitor-docking-station-96w-lapt",
+            "optionValues": {},
+            "price": 0,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "10036",
+      "sourceName": "www.raindesigninc.com",
+      "sourceUrl": "https://www.raindesigninc.com/mstand360.html",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://raindesigninc.com/cdn/shop/files/mstand360_silver_main_4308519d-b9e5-4cc2-9f58-9fb51fd7524f.jpg?v=1722881411&width=1920",
+        "http://raindesigninc.com/cdn/shop/files/mstand360_silver_main_4308519d-b9e5-4cc2-9f58-9fb51fd7524f.jpg?v=1722881411"
+      ],
+      "product": {
+        "id": "od-import-mstand360",
+        "slug": "mstand360",
+        "category": "mac-stands",
+        "name": "mStand360",
+        "description": "mStand360 with swivel base transforms your notebook into a stylish and stable workstation so you can work comfortably and share ideas with others spontaneously at the push of a finger.",
+        "price": 59.9,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "10036",
+            "optionValues": {},
+            "price": 59.9,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-UC165GM-EU",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/165w-usb-c-4-port-pd-gan-charger",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-us-414152.jpg?v=1762441064&width=2500",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-us-414152.jpg?v=1762441064&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-398550.webp?v=1746742025&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-336261.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-415047.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-722638.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-666432.png?v=1746722867&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-us-768139.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-641528.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-800258.webp?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-937532.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-481249.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-148769.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-303676.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-eu-677183.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-621858.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-428732.webp?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-731250.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-348036.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-539999.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-457842.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-uk-738164.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-463501.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/files/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-771658.webp?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-433154.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-462233.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-251886.png?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-351932.jpg?v=1768331711&width=800",
+        "http://satechi.com/cdn/shop/products/165w-usb-c-4-port-pd-gan-charger-wall-chargers-satechi-au-441640.png?v=1746722867&width=800"
+      ],
+      "product": {
+        "id": "od-import-165w-usb-c-4-port-pd-gan-charger",
+        "slug": "165w-usb-c-4-port-pd-gan-charger",
+        "category": "travel-kits",
+        "name": "165W USB-C 4-Port PD GaN Charger",
+        "description": "Take your desktop charging to the next level with the Satechi 165W USB-C 4-Port PD GaN Charger, featuring Gallium Nitride (GaN) technology to power up to four devices simultaneously. Equipped with four USB-C PD ports to support multiple power configurations up to 165W, the 165W USB-C 4-Port PD GaN Charger can easily power your MacBook Pro M1 at full speed, or your iPad Pro setup on-the-go, so you can keep working while your devices are charging.",
+        "price": 119.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-uc165gm-eu",
+            "optionValues": {},
+            "price": 119.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

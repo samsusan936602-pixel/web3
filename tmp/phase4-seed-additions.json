@@ -1,0 +1,1365 @@
+{
+  "products": [
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/3-in-1-foldable-wireless-charging-stand-with-qi2-25w",
+      "category": "charging-docks",
+      "id": "od-web-satechi-qi2-25w-foldable-3-in-1-stand",
+      "slug": "satechi-qi2-25w-foldable-3-in-1-stand",
+      "name": "Satechi Qi2 25W Foldable 3-in-1 Stand",
+      "description": "A foldable Qi2 charging stand for a phone, watch, and earbuds with a compact travel-ready hinge and USB-C power.",
+      "price": 129.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Qi2 wireless charging with multi-device zones"
+        },
+        {
+          "name": "Form",
+          "value": "Foldable stand for desk and travel use"
+        },
+        {
+          "name": "Power",
+          "value": "USB-C wall adapter included on source listing"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "Apple Watch",
+        "AirPods",
+        "Qi2",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/2-in-1-foldable-qi2-wireless-charging-stand",
+      "category": "charging-docks",
+      "id": "od-web-satechi-2-in-1-foldable-qi2-stand",
+      "slug": "satechi-2-in-1-foldable-qi2-stand",
+      "name": "Satechi 2-in-1 Foldable Qi2 Stand",
+      "description": "A folding Qi2 phone and earbuds charger with an aluminum enclosure for bedside, desk, and travel charging.",
+      "price": 79.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Qi2 phone charging plus earbuds pad"
+        },
+        {
+          "name": "Form",
+          "value": "Foldable aluminum stand"
+        },
+        {
+          "name": "Desk role",
+          "value": "Compact two-device charging station"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "AirPods",
+        "Qi2",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/3-in-1-foldable-qi2-wireless-charging-stand",
+      "category": "charging-docks",
+      "id": "od-web-satechi-3-in-1-foldable-qi2-stand",
+      "slug": "satechi-3-in-1-foldable-qi2-stand",
+      "name": "Satechi 3-in-1 Foldable Qi2 Stand",
+      "description": "A fold-flat Qi2 charging stand with separate phone, watch, and earbuds charging zones for compact Apple-compatible kits.",
+      "price": 129.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Qi2 wireless charging with watch and earbuds zones"
+        },
+        {
+          "name": "Form",
+          "value": "Fold-flat hinge for storage"
+        },
+        {
+          "name": "Use case",
+          "value": "Desk, nightstand, and travel charging"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "Apple Watch",
+        "AirPods",
+        "Qi2",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/aluminum-2-in-1-magnetic-wireless-charging-stand",
+      "category": "charging-docks",
+      "id": "od-web-satechi-aluminum-2-in-1-magnetic-stand",
+      "slug": "satechi-aluminum-2-in-1-magnetic-stand",
+      "name": "Satechi Aluminum 2-in-1 Magnetic Stand",
+      "description": "An aluminum magnetic phone stand with a second wireless charging pad for earbuds or another compact accessory.",
+      "price": 59.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Magnetic phone charging plus accessory pad"
+        },
+        {
+          "name": "Material",
+          "value": "Aluminum stand body"
+        },
+        {
+          "name": "Desk role",
+          "value": "Hands-free phone display and everyday charging"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "AirPods",
+        "wireless charging",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Belkin official product page",
+      "sourceUrl": "https://www.belkin.com/p/2-in-1-wireless-charging-dock-with-qi2-15w/WIZ027ttH36.html",
+      "category": "charging-docks",
+      "id": "od-web-belkin-qi2-2-in-1-charging-dock",
+      "slug": "belkin-qi2-2-in-1-charging-dock",
+      "name": "Belkin Qi2 2-in-1 Charging Dock",
+      "description": "A compact Qi2 wireless charging dock for phone and watch charging with a small footprint for desks and nightstands.",
+      "price": 79.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Qi2 wireless charging up to 15W where supported"
+        },
+        {
+          "name": "Device zones",
+          "value": "Phone stand and watch charging area"
+        },
+        {
+          "name": "Desk role",
+          "value": "Compact everyday charging dock"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "Apple Watch",
+        "Qi2",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Belkin official product page",
+      "sourceUrl": "https://www.belkin.com/p/2-in-1-magnetic-wireless-charging-pad-with-qi2-15w/WIZ021ttBK.html",
+      "category": "charging-docks",
+      "id": "od-web-belkin-qi2-2-in-1-magnetic-charging-pad",
+      "slug": "belkin-qi2-2-in-1-magnetic-charging-pad",
+      "name": "Belkin Qi2 2-in-1 Magnetic Charging Pad",
+      "description": "A low-profile Qi2 magnetic charging pad with a secondary USB-C charging output for a clean tabletop layout.",
+      "price": 79.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Qi2 magnetic charging up to 15W where supported"
+        },
+        {
+          "name": "Expansion",
+          "value": "Secondary USB-C charging output"
+        },
+        {
+          "name": "Form",
+          "value": "Flat pad for travel or desk use"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "AirPods",
+        "Qi2",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Belkin official product page",
+      "sourceUrl": "https://www.belkin.com/p/2-in-1-foldable-magnetic-charger-with-qi2-25w/BBB010-BK.html",
+      "category": "charging-docks",
+      "id": "od-web-belkin-ultracharge-qi2-foldable-2-in-1",
+      "slug": "belkin-ultracharge-qi2-foldable-2-in-1",
+      "name": "Belkin UltraCharge Qi2 Foldable 2-in-1",
+      "description": "A foldable Qi2 charger for phone and earbuds charging that packs flat for commuting and travel setups.",
+      "price": 89.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Qi2 magnetic phone charging with earbuds zone"
+        },
+        {
+          "name": "Form",
+          "value": "Foldable travel charger"
+        },
+        {
+          "name": "Use case",
+          "value": "Hotel, carry-on, and compact desk charging"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "AirPods",
+        "Qi2",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/aria-3-in-1-wireless-charging-station",
+      "category": "charging-docks",
+      "id": "od-web-journey-aria-3-in-1-charging-station",
+      "slug": "journey-aria-3-in-1-charging-station",
+      "name": "Journey ARIA 3-in-1 Charging Station",
+      "description": "A foldable wireless charging station with phone, watch, and earbuds zones plus ambient desk lighting.",
+      "price": 129.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Three wireless charging areas"
+        },
+        {
+          "name": "Feature",
+          "value": "Touch-controlled ambient light"
+        },
+        {
+          "name": "Form",
+          "value": "Foldable stand for home and travel"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "Apple Watch",
+        "AirPods",
+        "wireless charging",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/summit-ultra-3-in-1-wireless-charging-station",
+      "category": "charging-docks",
+      "id": "od-web-journey-summit-ultra-3-in-1-station",
+      "slug": "journey-summit-ultra-3-in-1-station",
+      "name": "Journey SUMMIT ULTRA 3-in-1 Station",
+      "description": "A premium multi-device charging station with adjustable phone viewing and separate watch and earbuds charging zones.",
+      "price": 169.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-charging-trio.png",
+        "/images/charge-dock.png"
+      ],
+      "specifications": [
+        {
+          "name": "Charging",
+          "value": "Three-zone wireless charging station"
+        },
+        {
+          "name": "Adjustment",
+          "value": "Adjustable phone viewing angle"
+        },
+        {
+          "name": "Desk role",
+          "value": "Permanent nightstand or desktop charger"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "Apple Watch",
+        "AirPods",
+        "wireless charging",
+        "USB-C power"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/vegan-leather-premium-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-satechi-vegan-leather-desk-mat",
+      "slug": "satechi-vegan-leather-desk-mat",
+      "name": "Satechi Vegan-Leather Desk Mat",
+      "description": "A premium vegan-leather desk surface that defines keyboard, mouse, and notebook space while protecting the desktop.",
+      "price": 39.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Vegan-leather desk mat"
+        },
+        {
+          "name": "Use case",
+          "value": "Keyboard, mouse, and writing surface"
+        },
+        {
+          "name": "Care",
+          "value": "Wipe-clean desktop layer"
+        }
+      ],
+      "compatibility": [
+        "MacBook desks",
+        "keyboards",
+        "mice",
+        "trackpads"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/vegan-leather-premium-mouse-pad",
+      "category": "desk-mats",
+      "id": "od-web-satechi-vegan-leather-mouse-pad",
+      "slug": "satechi-vegan-leather-mouse-pad",
+      "name": "Satechi Vegan-Leather Mouse Pad",
+      "description": "A compact vegan-leather mouse pad for smaller workstations, travel desks, or secondary input zones.",
+      "price": 19.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Vegan-leather mouse pad"
+        },
+        {
+          "name": "Use case",
+          "value": "Compact cursor-control zone"
+        },
+        {
+          "name": "Care",
+          "value": "Wipe-clean surface"
+        }
+      ],
+      "compatibility": [
+        "MacBook desks",
+        "mice",
+        "trackpads",
+        "travel desks"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-keychron-desk-mat",
+      "slug": "keychron-desk-mat",
+      "name": "Keychron Desk Mat",
+      "description": "A large desk mat for mechanical keyboard and mouse setups with a soft surface and workspace-defining footprint.",
+      "price": 19.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Large cloth work surface"
+        },
+        {
+          "name": "Use case",
+          "value": "Keyboard and mouse desk zone"
+        },
+        {
+          "name": "Desk role",
+          "value": "Adds a stable layer under input devices"
+        }
+      ],
+      "compatibility": [
+        "keyboards",
+        "mice",
+        "MacBook desks",
+        "USB-C workstations"
+      ]
+    },
+    {
+      "sourceName": "Razer official product page",
+      "sourceUrl": "https://www.razer.com/gaming-mouse-mats/razer-atlas",
+      "category": "desk-mats",
+      "id": "od-web-razer-atlas-glass-mouse-mat",
+      "slug": "razer-atlas-glass-mouse-mat",
+      "name": "Razer Atlas Glass Mouse Mat",
+      "description": "A tempered-glass mouse mat with a smooth, hard surface for precise cursor control in a clean workstation.",
+      "price": 99.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Tempered glass mouse mat"
+        },
+        {
+          "name": "Use case",
+          "value": "Precision cursor control"
+        },
+        {
+          "name": "Care",
+          "value": "Easy-clean hard surface"
+        }
+      ],
+      "compatibility": [
+        "mice",
+        "MacBook desks",
+        "desktop workstations"
+      ]
+    },
+    {
+      "sourceName": "Razer official product page",
+      "sourceUrl": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+      "category": "desk-mats",
+      "id": "od-web-razer-gigantus-v2-desk-mat",
+      "slug": "razer-gigantus-v2-desk-mat",
+      "name": "Razer Gigantus V2 Desk Mat",
+      "description": "A large soft mouse mat that creates an extended input area for keyboard and mouse desk setups.",
+      "price": 29.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Soft cloth mouse mat"
+        },
+        {
+          "name": "Use case",
+          "value": "Extended keyboard and mouse zone"
+        },
+        {
+          "name": "Base",
+          "value": "Anti-slip rubber base"
+        }
+      ],
+      "compatibility": [
+        "keyboards",
+        "mice",
+        "MacBook desks"
+      ]
+    },
+    {
+      "sourceName": "Razer official product page",
+      "sourceUrl": "https://www.razer.com/gaming-mouse-mats/razer-atlas-pro",
+      "category": "desk-mats",
+      "id": "od-web-razer-atlas-pro-glass-mouse-mat",
+      "slug": "razer-atlas-pro-glass-mouse-mat",
+      "name": "Razer Atlas Pro Glass Mouse Mat",
+      "description": "An ultra-thin glass mouse mat for a firm, low-friction cursor surface on premium desktop setups.",
+      "price": 119.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Ultra-thin glass mat"
+        },
+        {
+          "name": "Use case",
+          "value": "Low-friction pointer movement"
+        },
+        {
+          "name": "Desk role",
+          "value": "Hard-surface input layer"
+        }
+      ],
+      "compatibility": [
+        "mice",
+        "MacBook desks",
+        "desktop workstations"
+      ]
+    },
+    {
+      "sourceName": "Razer official product page",
+      "sourceUrl": "https://www.razer.com/gaming-mouse-mats/razer-strider-chroma",
+      "category": "desk-mats",
+      "id": "od-web-razer-strider-chroma-hybrid-mat",
+      "slug": "razer-strider-chroma-hybrid-mat",
+      "name": "Razer Strider Chroma Hybrid Mat",
+      "description": "A hybrid desk mat with a wide input area and edge lighting for users who want a larger illuminated workspace surface.",
+      "price": 129.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Hybrid soft/hard-feel mat"
+        },
+        {
+          "name": "Feature",
+          "value": "Edge lighting through USB connection"
+        },
+        {
+          "name": "Use case",
+          "value": "Wide keyboard and mouse surface"
+        }
+      ],
+      "compatibility": [
+        "keyboards",
+        "mice",
+        "USB-C desks",
+        "desktop workstations"
+      ]
+    },
+    {
+      "sourceName": "Razer official product page",
+      "sourceUrl": "https://www.razer.com/gaming-mouse-mats/razer-sphex-v3",
+      "category": "desk-mats",
+      "id": "od-web-razer-sphex-v3-hard-mouse-mat",
+      "slug": "razer-sphex-v3-hard-mouse-mat",
+      "name": "Razer Sphex V3 Hard Mouse Mat",
+      "description": "A thin hard mouse mat for compact desks where a low-profile, wipeable cursor surface is preferred.",
+      "price": 19.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Thin hard mouse mat"
+        },
+        {
+          "name": "Use case",
+          "value": "Compact pointer-control zone"
+        },
+        {
+          "name": "Profile",
+          "value": "Low-profile desk layer"
+        }
+      ],
+      "compatibility": [
+        "mice",
+        "MacBook desks",
+        "compact workstations"
+      ]
+    },
+    {
+      "sourceName": "Razer official product page",
+      "sourceUrl": "https://www.razer.com/gaming-mouse-mats/razer-firefly-v2-pro",
+      "category": "desk-mats",
+      "id": "od-web-razer-firefly-v2-pro-mouse-mat",
+      "slug": "razer-firefly-v2-pro-mouse-mat",
+      "name": "Razer Firefly V2 Pro Mouse Mat",
+      "description": "A backlit hard mouse mat with an illuminated surface for desks that mix input precision and ambient lighting.",
+      "price": 99.99,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Hard illuminated mouse mat"
+        },
+        {
+          "name": "Feature",
+          "value": "USB-powered lighting"
+        },
+        {
+          "name": "Use case",
+          "value": "Pointer surface with ambient desk effect"
+        }
+      ],
+      "compatibility": [
+        "mice",
+        "USB-C desks",
+        "desktop workstations"
+      ]
+    },
+    {
+      "sourceName": "Nomad official product page",
+      "sourceUrl": "https://nomadgoods.com/products/mousepad-rustic-brown",
+      "category": "desk-mats",
+      "id": "od-web-nomad-leather-mousepad",
+      "slug": "nomad-leather-mousepad",
+      "name": "Nomad Leather Mousepad",
+      "description": "A leather mousepad for compact premium desk setups that need a defined input surface without a full-width mat.",
+      "price": 39,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Leather mousepad"
+        },
+        {
+          "name": "Use case",
+          "value": "Compact mouse and pointer zone"
+        },
+        {
+          "name": "Desk role",
+          "value": "Premium surface accent for focused desks"
+        }
+      ],
+      "compatibility": [
+        "mice",
+        "MacBook desks",
+        "compact workstations"
+      ]
+    },
+    {
+      "sourceName": "Harber London official product page",
+      "sourceUrl": "https://harberlondon.com/products/leather-desk-mat",
+      "category": "desk-mats",
+      "id": "od-web-harber-london-leather-desk-mat",
+      "slug": "harber-london-leather-desk-mat",
+      "name": "Harber London Leather Desk Mat",
+      "description": "A leather desk mat for premium workspaces that supports writing, keyboard, and mouse use while protecting the tabletop.",
+      "price": 91,
+      "images": [
+        "/images/desk-mat.png",
+        "/images/orbit-owned/pdp-desk-mat-detail.png"
+      ],
+      "specifications": [
+        {
+          "name": "Surface",
+          "value": "Leather desk mat"
+        },
+        {
+          "name": "Use case",
+          "value": "Writing, keyboard, and mouse area"
+        },
+        {
+          "name": "Desk role",
+          "value": "Premium desktop protection layer"
+        }
+      ],
+      "compatibility": [
+        "MacBook desks",
+        "keyboards",
+        "mice",
+        "trackpads"
+      ]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/hoverbar-duo",
+      "category": "mac-stands",
+      "id": "od-web-twelve-south-hoverbar-duo",
+      "slug": "twelve-south-hoverbar-duo",
+      "name": "Twelve South HoverBar Duo",
+      "description": "A flexible arm stand for tablets and phones that supports raised second-screen, video call, and kitchen-counter workflows.",
+      "price": 79.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Flexible arm with desk base and shelf clamp options"
+        },
+        {
+          "name": "Adjustment",
+          "value": "Positionable arm for viewing and capture"
+        },
+        {
+          "name": "Use case",
+          "value": "Second-screen and video-call setups"
+        }
+      ],
+      "compatibility": [
+        "iPad",
+        "iPhone",
+        "tablets",
+        "phones",
+        "MacBook desks"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/usb-c-monitor-stand-hub-xl",
+      "category": "mac-stands",
+      "id": "od-web-satechi-usb-c-monitor-stand-hub-xl",
+      "slug": "satechi-usb-c-monitor-stand-hub-xl",
+      "name": "Satechi USB-C Monitor Stand Hub XL",
+      "description": "A monitor riser with built-in front-facing ports for organizing a display, accessories, and everyday USB-C desk tasks.",
+      "price": 69.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Monitor stand with integrated hub"
+        },
+        {
+          "name": "Ports",
+          "value": "USB, USB-C, card reader, and audio access"
+        },
+        {
+          "name": "Desk role",
+          "value": "Raises display while moving ports forward"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "USB-C accessories",
+        "SD cards",
+        "external displays"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/aluminum-imac-stand",
+      "category": "mac-stands",
+      "id": "od-web-satechi-type-c-aluminum-monitor-stand-hub",
+      "slug": "satechi-type-c-aluminum-monitor-stand-hub",
+      "name": "Satechi Type-C Aluminum Monitor Stand Hub",
+      "description": "An aluminum monitor stand with integrated USB-C hub access for a cleaner desktop and easier front-port reach.",
+      "price": 89.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Aluminum monitor stand with USB-C hub"
+        },
+        {
+          "name": "Ports",
+          "value": "USB, card reader, and audio access"
+        },
+        {
+          "name": "Desk role",
+          "value": "Display riser and accessory hub"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "USB-C accessories",
+        "SD cards",
+        "external displays"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/mac-mini-m4-stand-hub-with-ssd-enclosure",
+      "category": "mac-stands",
+      "id": "od-web-satechi-mac-mini-m4-stand-and-hub",
+      "slug": "satechi-mac-mini-m4-stand-and-hub",
+      "name": "Satechi Mac Mini M4 Stand & Hub",
+      "description": "A compact stand and hub for Mac mini setups with front-facing ports and internal SSD enclosure support.",
+      "price": 99.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Stand and hub for compact desktops"
+        },
+        {
+          "name": "Storage",
+          "value": "Integrated SSD enclosure support"
+        },
+        {
+          "name": "Ports",
+          "value": "Front-facing USB and card access"
+        }
+      ],
+      "compatibility": [
+        "Mac mini",
+        "USB-C accessories",
+        "SD cards",
+        "desktop storage"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/nexa-lift-laptop-sleeve",
+      "category": "mac-stands",
+      "id": "od-web-journey-nexa-lift-laptop-sleeve",
+      "slug": "journey-nexa-lift-laptop-sleeve",
+      "name": "Journey NEXA Lift Laptop Sleeve",
+      "description": "A laptop sleeve that converts into a work stand, pairing device protection with a raised mobile desk angle.",
+      "price": 99.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Laptop sleeve with integrated stand mode"
+        },
+        {
+          "name": "Use case",
+          "value": "Mobile work posture and device carry"
+        },
+        {
+          "name": "Travel role",
+          "value": "Protective sleeve plus desk riser"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "travel desks",
+        "external keyboards"
+      ]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/hirise-pro-for-macbook",
+      "category": "mac-stands",
+      "id": "od-web-twelve-south-hirise-pro-stand",
+      "slug": "twelve-south-hirise-pro-stand",
+      "name": "Twelve South HiRise Pro Stand",
+      "description": "A height-adjustable laptop stand for aligning a notebook screen with an external display in a full desktop setup.",
+      "price": 149.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Adjustment",
+          "value": "Height-adjustable laptop riser"
+        },
+        {
+          "name": "Desk role",
+          "value": "Aligns laptop and external display sightlines"
+        },
+        {
+          "name": "Use case",
+          "value": "Clamshell-adjacent and open-laptop workstations"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "external displays",
+        "keyboards"
+      ]
+    },
+    {
+      "sourceName": "Twelve South official product page",
+      "sourceUrl": "https://www.twelvesouth.com/products/curve-riser",
+      "category": "mac-stands",
+      "id": "od-web-twelve-south-curve-riser",
+      "slug": "twelve-south-curve-riser",
+      "name": "Twelve South Curve Riser",
+      "description": "A metal display and laptop riser with a shelf-like footprint for lifting a workstation screen and creating space beneath.",
+      "price": 79.99,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Raised metal workstation riser"
+        },
+        {
+          "name": "Desk role",
+          "value": "Lifts display height and opens storage underneath"
+        },
+        {
+          "name": "Use case",
+          "value": "Monitor, laptop, and compact desktop setups"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "monitors",
+        "keyboards",
+        "desktop workstations"
+      ]
+    },
+    {
+      "sourceName": "Rain Design official product page",
+      "sourceUrl": "https://www.raindesigninc.com/mstand.html",
+      "category": "mac-stands",
+      "id": "od-web-rain-design-mstand",
+      "slug": "rain-design-mstand",
+      "name": "Rain Design mStand",
+      "description": "A single-piece aluminum laptop stand that raises a notebook screen and opens space beneath for keyboards or desk essentials.",
+      "price": 49.9,
+      "images": [
+        "/images/laptop-stand.png",
+        "/images/orbit-owned/scene-work-from-home.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Aluminum laptop stand"
+        },
+        {
+          "name": "Desk role",
+          "value": "Raises notebook display height"
+        },
+        {
+          "name": "Storage",
+          "value": "Open space below the stand for desk items"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "external keyboards",
+        "desk workstations"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/axie-3-in-1-global-wall-charger-10k-mah-power-bank",
+      "category": "travel-kits",
+      "id": "od-web-journey-axie-portable-fast-charger",
+      "slug": "journey-axie-portable-fast-charger",
+      "name": "Journey AXIE Portable Fast Charger",
+      "description": "A travel power kit that combines a wall charger, portable battery, and multi-device USB-C charging for carry-on work.",
+      "price": 139.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Power",
+          "value": "Portable battery and wall-charging design"
+        },
+        {
+          "name": "Ports",
+          "value": "USB-C multi-device charging"
+        },
+        {
+          "name": "Travel role",
+          "value": "One-piece charging hub for trips"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "iPhone",
+        "iPad",
+        "USB-C devices",
+        "travel power"
+      ]
+    },
+    {
+      "sourceName": "Nomad official product page",
+      "sourceUrl": "https://nomadgoods.com/products/ac-adapter-65w-usb-c-slim",
+      "category": "travel-kits",
+      "id": "od-web-nomad-65w-slim-usb-c-adapter",
+      "slug": "nomad-65w-slim-usb-c-adapter",
+      "name": "Nomad 65W Slim USB-C Adapter",
+      "description": "A slim 65W USB-C wall adapter for compact laptop, tablet, and phone charging in travel bags.",
+      "price": 55,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Power",
+          "value": "65W USB-C charging"
+        },
+        {
+          "name": "Form",
+          "value": "Slim wall adapter"
+        },
+        {
+          "name": "Travel role",
+          "value": "Flat-pack charger for daily bags"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "iPad",
+        "iPhone",
+        "USB-C devices"
+      ]
+    },
+    {
+      "sourceName": "Nomad official product page",
+      "sourceUrl": "https://nomadgoods.com/products/laptop-sleeve-ecco-leather-english-tan-macbookpro-16-inch",
+      "category": "travel-kits",
+      "id": "od-web-nomad-leather-laptop-sleeve",
+      "slug": "nomad-leather-laptop-sleeve",
+      "name": "Nomad Leather Laptop Sleeve",
+      "description": "A leather laptop sleeve for protecting a notebook while keeping a refined carry profile for office and travel days.",
+      "price": 179,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Leather laptop sleeve"
+        },
+        {
+          "name": "Protection",
+          "value": "Slim carry layer for notebooks"
+        },
+        {
+          "name": "Travel role",
+          "value": "Premium device protection for commuting"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "travel bags",
+        "commuter kits"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/loc8-laptop-sleeve-universal",
+      "category": "travel-kits",
+      "id": "od-web-journey-loc8-laptop-sleeve",
+      "slug": "journey-loc8-laptop-sleeve",
+      "name": "Journey LOC8 Laptop Sleeve",
+      "description": "A protective laptop sleeve with built-in tracking support for people who move between offices, hotels, and transit.",
+      "price": 99.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Protective laptop sleeve"
+        },
+        {
+          "name": "Feature",
+          "value": "Built-in tracking support described on source listing"
+        },
+        {
+          "name": "Travel role",
+          "value": "Device protection and location awareness"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "laptops",
+        "travel bags",
+        "commuter kits"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/ezmo-magsafe-wallet-phone-stand",
+      "category": "travel-kits",
+      "id": "od-web-journey-ezmo-magnetic-wallet-stand",
+      "slug": "journey-ezmo-magnetic-wallet-stand",
+      "name": "Journey EZMO Magnetic Wallet Stand",
+      "description": "A slim magnetic wallet that doubles as a phone stand for compact everyday carry and travel viewing.",
+      "price": 44.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Magnetic wallet and phone stand"
+        },
+        {
+          "name": "Capacity",
+          "value": "Card carry with fold-out stand mode"
+        },
+        {
+          "name": "Travel role",
+          "value": "Pocketable stand for flights and cafes"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "magnetic phone cases",
+        "cards",
+        "travel kits"
+      ]
+    },
+    {
+      "sourceName": "Journey official product page",
+      "sourceUrl": "https://journeyofficial.com/products/loc8-versa-universal-magsafe-money-clip-wallet-stand",
+      "category": "travel-kits",
+      "id": "od-web-journey-loc8-versa-wallet-stand",
+      "slug": "journey-loc8-versa-wallet-stand",
+      "name": "Journey LOC8 VERSA Wallet Stand",
+      "description": "A magnetic wallet and money clip that folds into a phone stand for travel, commuting, and desk-adjacent carry.",
+      "price": 69.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Form",
+          "value": "Magnetic wallet, clip, and phone stand"
+        },
+        {
+          "name": "Capacity",
+          "value": "Cards and cash carry"
+        },
+        {
+          "name": "Travel role",
+          "value": "Compact stand and wallet in one"
+        }
+      ],
+      "compatibility": [
+        "iPhone",
+        "magnetic phone cases",
+        "cards",
+        "travel kits"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/145w-usb-c-4-port-gan-travel-charger",
+      "category": "travel-kits",
+      "id": "od-web-satechi-145w-usb-c-gan-travel-charger",
+      "slug": "satechi-145w-usb-c-gan-travel-charger",
+      "name": "Satechi 145W USB-C GaN Travel Charger",
+      "description": "A high-output four-port USB-C GaN charger for powering a laptop, tablet, phone, and accessories from one travel adapter.",
+      "price": 119.99,
+      "images": [
+        "/images/orbit-owned/apple-liquid-travel-kit.png",
+        "/images/orbit-owned/scene-travel-desk.png"
+      ],
+      "specifications": [
+        {
+          "name": "Power",
+          "value": "145W shared USB-C output"
+        },
+        {
+          "name": "Ports",
+          "value": "Four USB-C charging ports"
+        },
+        {
+          "name": "Travel role",
+          "value": "Multi-device charger for carry-on kits"
+        }
+      ],
+      "compatibility": [
+        "MacBook",
+        "iPad",
+        "iPhone",
+        "USB-C devices",
+        "travel power"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/bluetooth-extended-keypad",
+      "category": "keyboard-input",
+      "id": "od-web-satechi-bluetooth-extended-keypad",
+      "slug": "satechi-bluetooth-extended-keypad",
+      "name": "Satechi Bluetooth Extended Keypad",
+      "description": "A wireless numeric keypad with navigation and shortcut keys for compact laptop desks that need full desktop input.",
+      "price": 44.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Input",
+          "value": "Numeric keypad with navigation keys"
+        },
+        {
+          "name": "Connection",
+          "value": "Bluetooth wireless"
+        },
+        {
+          "name": "Desk role",
+          "value": "Adds desktop-style number entry to laptop setups"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Bluetooth",
+        "MacBook",
+        "desktop keyboards"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/m1-wireless-mouse",
+      "category": "keyboard-input",
+      "id": "od-web-satechi-m1-bluetooth-mouse",
+      "slug": "satechi-m1-bluetooth-mouse",
+      "name": "Satechi M1 Bluetooth Mouse",
+      "description": "A rechargeable Bluetooth mouse with a slim aluminum-inspired profile for clean desktop and travel input setups.",
+      "price": 29.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Connection",
+          "value": "Bluetooth wireless"
+        },
+        {
+          "name": "Power",
+          "value": "USB-C rechargeable"
+        },
+        {
+          "name": "Use case",
+          "value": "Everyday cursor control for desk and travel"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Bluetooth",
+        "MacBook",
+        "iPad"
+      ]
+    },
+    {
+      "sourceName": "Satechi official product page",
+      "sourceUrl": "https://satechi.com/products/slim-ex-wireless-mouse",
+      "category": "keyboard-input",
+      "id": "od-web-satechi-slim-ex-wireless-mouse",
+      "slug": "satechi-slim-ex-wireless-mouse",
+      "name": "Satechi Slim EX Wireless Mouse",
+      "description": "A slim wireless mouse with Bluetooth and USB-C receiver modes for switching between desks and devices.",
+      "price": 29.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Connection",
+          "value": "Bluetooth and USB-C receiver support"
+        },
+        {
+          "name": "Power",
+          "value": "USB-C rechargeable"
+        },
+        {
+          "name": "Use case",
+          "value": "Quiet, portable pointer control"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Bluetooth",
+        "USB-C receiver"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-m3-wireless-mouse",
+      "category": "keyboard-input",
+      "id": "od-web-keychron-m3-wireless-mouse",
+      "slug": "keychron-m3-wireless-mouse",
+      "name": "Keychron M3 Wireless Mouse",
+      "description": "A lightweight wireless mouse with Bluetooth, 2.4GHz, and wired modes for flexible desk and travel input.",
+      "price": 49.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Connection",
+          "value": "Bluetooth, 2.4GHz, and USB wired modes"
+        },
+        {
+          "name": "Sensor",
+          "value": "High-precision optical sensor options"
+        },
+        {
+          "name": "Use case",
+          "value": "Work, creative, and gaming-adjacent desks"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Bluetooth",
+        "USB-C"
+      ]
+    },
+    {
+      "sourceName": "Keychron official product page",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k3-wireless-mechanical-keyboard",
+      "category": "keyboard-input",
+      "id": "od-web-keychron-k3-ultra-slim-keyboard",
+      "slug": "keychron-k3-ultra-slim-keyboard",
+      "name": "Keychron K3 Ultra-Slim Keyboard",
+      "description": "A compact low-profile wireless mechanical keyboard with Mac and Windows layouts for slim desktop setups.",
+      "price": 84.99,
+      "images": [
+        "/images/keyboard-kit.png",
+        "/images/orbit-owned/apple-liquid-creator-setup.png"
+      ],
+      "specifications": [
+        {
+          "name": "Layout",
+          "value": "75 percent low-profile keyboard"
+        },
+        {
+          "name": "Connection",
+          "value": "Bluetooth and USB-C wired modes"
+        },
+        {
+          "name": "Desk role",
+          "value": "Compact mechanical input for laptop workstations"
+        }
+      ],
+      "compatibility": [
+        "macOS",
+        "Windows",
+        "Bluetooth",
+        "USB-C keyboards"
+      ]
+    }
+  ]
+}

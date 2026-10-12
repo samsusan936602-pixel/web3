@@ -1,0 +1,24 @@
+
+> orbit-desk-storefront@0.1.0 dev
+> next dev -p 3001
+
+   ▲ Next.js 15.5.20
+   - Local:        http://localhost:3001
+   - Network:      http://198.18.0.1:3001
+
+ ✓ Starting...
+ ✓ Ready in 9s
+ ○ Compiling / ...
+ ✓ Compiled / in 61.2s (9728 modules)
+ GET / 200 in 5362ms
+ GET / 200 in 4083ms
+ GET / 200 in 5213ms
+ ○ Compiling /categories/[slug] ...
+ ✓ Compiled /categories/[slug] in 7s (9732 modules)
+ GET /categories/charging/ 200 in 12137ms
+ ○ Compiling /products/[slug] ...
+ ✓ Compiled /products/[slug] in 4.1s (9740 modules)
+ GET /products/arc-magnetic-charge-dock/ 200 in 9326ms
+ GET / 200 in 4588ms
+ GET /products/arc-magnetic-charge-dock/ 200 in 755ms
+[?25h

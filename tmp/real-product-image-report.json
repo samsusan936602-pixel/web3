@@ -1,0 +1,2036 @@
+{
+  "generatedAt": "2026-07-07T06:20:24.493Z",
+  "outputDir": "/images/products/real",
+  "products": [
+    {
+      "slug": "esr-qi2-3-in-1-cryoboost-station",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/esr-qi2-3-in-1-cryoboost-station-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/esr-qi2-3-in-1-cryoboost-station-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-nexa-lift-laptop-sleeve",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-nexa-lift-laptop-sleeve-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-nexa-lift-laptop-sleeve-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-165w-usb-c-gan-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-165w-usb-c-gan-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-165w-usb-c-gan-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-thunderbolt-4-multimedia-pro-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-thunderbolt-4-multimedia-pro-dock-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-thunderbolt-4-multimedia-pro-dock-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "keychron-k2-wireless-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/keychron-k2-wireless-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/keychron-k2-wireless-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-summit-ultra-3-in-1-station",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-summit-ultra-3-in-1-station-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-summit-ultra-3-in-1-station-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "harber-professional-leather-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/harber-professional-leather-desk-mat-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/harber-professional-leather-desk-mat-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-dual-dock-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-dual-dock-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-dual-dock-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-100w-usb-c-wall-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-100w-usb-c-wall-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-100w-usb-c-wall-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "plugable-ud-4vpd-usb4-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/plugable-ud-4vpd-usb4-dock-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/plugable-ud-4vpd-usb4-dock-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "matias-tactile-pro-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/matias-tactile-pro-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/matias-tactile-pro-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "plugable-tbt4-hub3c-thunderbolt-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/plugable-tbt4-hub3c-thunderbolt-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/plugable-tbt4-hub3c-thunderbolt-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-aria-3-in-1-charging-station",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-aria-3-in-1-charging-station-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-aria-3-in-1-charging-station-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-ultracharge-qi2-foldable-2-in-1",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-ultracharge-qi2-foldable-2-in-1-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-ultracharge-qi2-foldable-2-in-1-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-qi2-2-in-1-magnetic-charging-pad",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-qi2-2-in-1-magnetic-charging-pad-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/belkin-qi2-2-in-1-magnetic-charging-pad-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-qi2-2-in-1-charging-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-qi2-2-in-1-charging-dock-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-qi2-2-in-1-charging-dock-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-aluminum-2-in-1-magnetic-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-aluminum-2-in-1-magnetic-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-aluminum-2-in-1-magnetic-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-3-in-1-foldable-qi2-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-3-in-1-foldable-qi2-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-3-in-1-foldable-qi2-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-2-in-1-foldable-qi2-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-2-in-1-foldable-qi2-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-2-in-1-foldable-qi2-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-qi2-25w-foldable-3-in-1-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-qi2-25w-foldable-3-in-1-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-qi2-25w-foldable-3-in-1-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-nova-3-in-1-charging-station",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-nova-3-in-1-charging-station-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-nova-3-in-1-charging-station-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "nomad-stand-one-qi2",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/nomad-stand-one-qi2-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/nomad-stand-one-qi2-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "nomad-stand-one-max-qi2",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/nomad-stand-one-max-qi2-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/nomad-stand-one-max-qi2-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-hirise-2-deluxe",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-hirise-2-deluxe-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-hirise-2-deluxe-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-hirise-3-deluxe",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-hirise-3-deluxe-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-hirise-3-deluxe-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-rise-magnetic-wireless-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-rise-magnetic-wireless-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-rise-magnetic-wireless-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-rise-2-in-1-magnetic-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-rise-2-in-1-magnetic-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-rise-2-in-1-magnetic-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-trio-wireless-charging-pad",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-trio-wireless-charging-pad-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-trio-wireless-charging-pad-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-duo-wireless-power-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-duo-wireless-power-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-duo-wireless-power-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-rise-3-in-1-magnetic-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-rise-3-in-1-magnetic-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-rise-3-in-1-magnetic-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "anker-maggo-foldable-3-in-1-charging-station",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/anker-maggo-foldable-3-in-1-charging-station-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/anker-maggo-foldable-3-in-1-charging-station-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-foldable-qi2-3-in-1-charging-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-foldable-qi2-3-in-1-charging-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-foldable-qi2-3-in-1-charging-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-convertible-3-in-1-charging-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-convertible-3-in-1-charging-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-convertible-3-in-1-charging-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-ultracharge-pro-3-in-1-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-ultracharge-pro-3-in-1-dock-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-ultracharge-pro-3-in-1-dock-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-qi2-3-in-1-charging-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-qi2-3-in-1-charging-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-qi2-3-in-1-charging-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "harber-london-leather-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/harber-london-leather-desk-mat-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/harber-london-leather-desk-mat-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "nomad-leather-mousepad",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/nomad-leather-mousepad-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/nomad-leather-mousepad-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "razer-firefly-v2-pro-mouse-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/razer-firefly-v2-pro-mouse-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/razer-firefly-v2-pro-mouse-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "razer-sphex-v3-hard-mouse-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/razer-sphex-v3-hard-mouse-mat-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/razer-sphex-v3-hard-mouse-mat-2.png"
+        }
+      ]
+    },
+    {
+      "slug": "razer-strider-chroma-hybrid-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/razer-strider-chroma-hybrid-mat-1.png"
+        },
+        {
+          "localPath": "/images/products/real/razer-strider-chroma-hybrid-mat-2.png"
+        }
+      ]
+    },
+    {
+      "slug": "razer-atlas-pro-glass-mouse-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/razer-atlas-pro-glass-mouse-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/razer-atlas-pro-glass-mouse-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "razer-gigantus-v2-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/razer-gigantus-v2-desk-mat-1.png"
+        },
+        {
+          "localPath": "/images/products/real/razer-gigantus-v2-desk-mat-2.png"
+        }
+      ]
+    },
+    {
+      "slug": "razer-atlas-glass-mouse-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/razer-atlas-glass-mouse-mat-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/razer-atlas-glass-mouse-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-vegan-leather-mouse-pad",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-vegan-leather-mouse-pad-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-vegan-leather-mouse-pad-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-workspace-duo",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-workspace-duo-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-workspace-duo-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-magnetic-cable-holder",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-magnetic-cable-holder-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-magnetic-cable-holder-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-nexa-gen-2-wireless-charging-laptop-sleeve",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-nexa-gen-2-wireless-charging-laptop-sleeve-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-nexa-gen-2-wireless-charging-laptop-sleeve-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-nexa-wireless-charging-laptop-sleeve",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-nexa-wireless-charging-laptop-sleeve-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-nexa-wireless-charging-laptop-sleeve-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-alti-play-performance-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-alti-play-performance-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-alti-play-performance-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-alti-slim-wireless-charging-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-alti-slim-wireless-charging-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-alti-slim-wireless-charging-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-alti-lift-wireless-charging-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-alti-lift-wireless-charging-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-alti-lift-wireless-charging-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-alti-ultra-wireless-charging-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-alti-ultra-wireless-charging-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-alti-ultra-wireless-charging-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-alti-wireless-charging-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-alti-wireless-charging-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-alti-wireless-charging-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-hybrid-laptop-sleeve",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-hybrid-laptop-sleeve-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-hybrid-laptop-sleeve-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-desk-mat-slim",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-desk-mat-slim-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-desk-mat-slim-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-vegan-leather-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-vegan-leather-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-vegan-leather-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-desk-mat",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-desk-mat-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-desk-mat-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rain-design-mstand360",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/rain-design-mstand360-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/rain-design-mstand360-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rain-design-mstand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/rain-design-mstand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/rain-design-mstand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-mac-mini-m4-stand-and-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-mac-mini-m4-stand-and-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-mac-mini-m4-stand-and-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-type-c-aluminum-monitor-stand-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-type-c-aluminum-monitor-stand-hub-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/satechi-type-c-aluminum-monitor-stand-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-usb-c-monitor-stand-hub-xl",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-usb-c-monitor-stand-hub-xl-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-usb-c-monitor-stand-hub-xl-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "moft-airflow-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/moft-airflow-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/moft-airflow-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "moft-z-sit-stand-laptop-desk",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/moft-z-sit-stand-laptop-desk-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/moft-z-sit-stand-laptop-desk-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "moft-laptop-carry-sleeve",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/moft-laptop-carry-sleeve-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/moft-laptop-carry-sleeve-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "moft-invisible-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/moft-invisible-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/moft-invisible-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "moft-non-adhesive-laptop-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/moft-non-adhesive-laptop-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/moft-non-adhesive-laptop-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-r1-aluminum-foldable-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-r1-aluminum-foldable-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-r1-aluminum-foldable-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-dual-vertical-laptop-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-dual-vertical-laptop-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-dual-vertical-laptop-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-rise-laptop-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-rise-laptop-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-rise-laptop-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-curve-mini-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-curve-mini-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-curve-mini-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-hoverbar-duo",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-hoverbar-duo-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-hoverbar-duo-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-desk-laptop-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-desk-laptop-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-desk-laptop-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-fold-laptop-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-fold-laptop-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-fold-laptop-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-curve-se-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-curve-se-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-curve-se-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-bookarc-flex-vertical-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-bookarc-flex-vertical-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-bookarc-flex-vertical-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-bookarc-vertical-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-bookarc-vertical-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-bookarc-vertical-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-curve-flex-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-curve-flex-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-curve-flex-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-onthego-67w-slim-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-onthego-67w-slim-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-onthego-67w-slim-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "harber-tech-dopp-kit",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/harber-tech-dopp-kit-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/harber-tech-dopp-kit-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-145w-usb-c-gan-travel-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-145w-usb-c-gan-travel-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-145w-usb-c-gan-travel-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-loc8-versa-wallet-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-loc8-versa-wallet-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-loc8-versa-wallet-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-ezmo-magnetic-wallet-stand",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-ezmo-magnetic-wallet-stand-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-ezmo-magnetic-wallet-stand-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "nomad-leather-laptop-sleeve",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/nomad-leather-laptop-sleeve-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/nomad-leather-laptop-sleeve-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "nomad-65w-slim-usb-c-adapter",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/nomad-65w-slim-usb-c-adapter-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/nomad-65w-slim-usb-c-adapter-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-konmari-desk-pouch",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-konmari-desk-pouch-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-konmari-desk-pouch-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-desk-pouch",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-desk-pouch-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-desk-pouch-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-plugbug-usb-c-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-plugbug-usb-c-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-plugbug-usb-c-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-butterfly-se-2-in-1-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-butterfly-se-2-in-1-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-butterfly-se-2-in-1-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-butterfly-2-in-1-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-butterfly-2-in-1-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-butterfly-2-in-1-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-voyage-2-in-1-magnetic-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-voyage-2-in-1-magnetic-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-voyage-2-in-1-magnetic-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-onthego-3-in-1-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-onthego-3-in-1-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-onthego-3-in-1-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-onthego-2-in-1-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-onthego-2-in-1-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-onthego-2-in-1-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-qi2-trio-wireless-charging-pad",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-qi2-trio-wireless-charging-pad-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-qi2-trio-wireless-charging-pad-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "ugreen-magflow-3-in-1-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/ugreen-magflow-3-in-1-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/ugreen-magflow-3-in-1-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "belkin-ultracharge-foldable-3-in-1-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/belkin-ultracharge-foldable-3-in-1-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/belkin-ultracharge-foldable-3-in-1-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "anker-maggo-foldable-3-in-1-pad",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/anker-maggo-foldable-3-in-1-pad-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/anker-maggo-foldable-3-in-1-pad-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "orbitkey-nest-v2-organizer",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/orbitkey-nest-v2-organizer-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/orbitkey-nest-v2-organizer-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "native-union-reclassic-magnetic-power-bank",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/native-union-reclassic-magnetic-power-bank-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/native-union-reclassic-magnetic-power-bank-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "journey-axie-portable-fast-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/journey-axie-portable-fast-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/journey-axie-portable-fast-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mophie-3-in-1-travel-charger",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/mophie-3-in-1-travel-charger-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/mophie-3-in-1-travel-charger-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "plugable-tbt3-udz-dual-monitor-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/plugable-tbt3-udz-dual-monitor-dock-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/plugable-tbt3-udz-dual-monitor-dock-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "caldigit-usb-c-pro-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/caldigit-usb-c-pro-dock-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/caldigit-usb-c-pro-dock-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "caldigit-usb-c-soho-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/caldigit-usb-c-soho-dock-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/caldigit-usb-c-soho-dock-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "caldigit-usb-c-hdmi-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/caldigit-usb-c-hdmi-dock-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/caldigit-usb-c-hdmi-dock-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "caldigit-ts4-thunderbolt-dock",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/caldigit-ts4-thunderbolt-dock-1.png"
+        },
+        {
+          "localPath": "/images/products/real/caldigit-ts4-thunderbolt-dock-2.png"
+        }
+      ]
+    },
+    {
+      "slug": "caldigit-element-5-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/caldigit-element-5-hub-1.png"
+        },
+        {
+          "localPath": "/images/products/real/caldigit-element-5-hub-2.png"
+        }
+      ]
+    },
+    {
+      "slug": "caldigit-thunderbolt-4-element-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/caldigit-thunderbolt-4-element-hub-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/caldigit-thunderbolt-4-element-hub-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-onthego-foldable-stand-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-onthego-foldable-stand-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-onthego-foldable-stand-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-thunderbolt-4-slim-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-thunderbolt-4-slim-hub-1.jpg"
+        },
+        {
+          "localPath": "/images/products/real/satechi-thunderbolt-4-slim-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-4-in-1-usb-c-ethernet-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-4-in-1-usb-c-ethernet-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-4-in-1-usb-c-ethernet-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-pro-hub-mini",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-pro-hub-mini-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-pro-hub-mini-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "plugable-9-in-1-usb-c-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/plugable-9-in-1-usb-c-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/plugable-9-in-1-usb-c-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "plugable-ams-5-in-1-usb-c-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/plugable-ams-5-in-1-usb-c-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/plugable-ams-5-in-1-usb-c-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "anker-565-usb-c-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/anker-565-usb-c-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/anker-565-usb-c-hub-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "anker-547-usb-c-hub",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/anker-547-usb-c-hub-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/anker-547-usb-c-hub-2.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-type-c-pro-hub-adapter",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-type-c-pro-hub-adapter-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/satechi-type-c-pro-hub-adapter-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "matias-usb-c-aluminum-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/matias-usb-c-aluminum-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/matias-usb-c-aluminum-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "matias-wireless-usb-c-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/matias-wireless-usb-c-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/matias-wireless-usb-c-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "matias-usb-c-keyboard-space-gray",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/matias-usb-c-keyboard-space-gray-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/matias-usb-c-keyboard-space-gray-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "matias-sculpted-ergonomic-wired-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/matias-sculpted-ergonomic-wired-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/matias-sculpted-ergonomic-wired-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "keychron-b1-pro-ultra-slim-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/keychron-b1-pro-ultra-slim-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/keychron-b1-pro-ultra-slim-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "keychron-k11-max-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/keychron-k11-max-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/keychron-k11-max-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "keychron-k5-ultra-slim-keyboard",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/keychron-k5-ultra-slim-keyboard-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/keychron-k5-ultra-slim-keyboard-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "keychron-m3-wireless-mouse",
+      "imageCount": 2,
+      "reusedExistingFiles": true,
+      "images": [
+        {
+          "localPath": "/images/products/real/keychron-m3-wireless-mouse-1.webp"
+        },
+        {
+          "localPath": "/images/products/real/keychron-m3-wireless-mouse-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "logitech-signature-wired-m520-for-business",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/m520-business.html",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/logitech-signature-wired-m520-for-business-1.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-wired-m520-business/gallery-images/large/signature-wired-top-view-large-01.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/logitech-signature-wired-m520-for-business-2.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-wired-m520-business/gallery-images/large/signature-wired-top-view-large-01.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "logitech-signature-m650-for-business",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/m650-signature-for-business.html",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/logitech-signature-m650-for-business-1.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_16:9,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m650-for-business/gallery/m650-signature-for-business-gallery-medium-graphite-1.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/logitech-signature-m650-for-business-2.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m650-for-business/gallery/m650-signature-for-business-gallery-medium-graphite-1.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "logitech-mx-anywhere-3s-for-business",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/mx-anywhere-3s-business-wireless-mouse.html",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/logitech-mx-anywhere-3s-for-business-1.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-anywhere-3s-for-business/gallery/mx-anywhere-3s-portable-business-mouse-gallery-graphite-1.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/logitech-mx-anywhere-3s-for-business-2.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-anywhere-3s-for-business/gallery/mx-anywhere-3s-portable-business-mouse-gallery-graphite-1.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "logitech-mx-master-4-for-business",
+      "sourceUrl": "https://www.logitech.com/en-us/products/mice/mx-master-4-business.html",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/logitech-mx-master-4-for-business-1.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-business/gallery-images/b2b-mx-master-4-for-business-mouse-top-angle-image-1.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/logitech-mx-master-4-for-business-2.webp",
+          "sourceImageUrl": "https://resource.logitech.com/w_800,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-business/gallery-images/b2b-mx-master-4-for-business-mouse-top-angle-image-1.png?v=1",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-slim-ex-wireless-mouse",
+      "sourceUrl": "https://satechi.com/products/slim-ex-wireless-mouse",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-slim-ex-wireless-mouse-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/files/slim-ex-wireless-mouse-satechi-648711.webp?v=1767647810&width=3000",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-slim-ex-wireless-mouse-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/files/slim-ex-wireless-mouse-satechi-648711.webp?v=1767647810&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-onthego-bluetooth-keyboard-stand",
+      "sourceUrl": "https://satechi.com/products/onthego-bluetooth-keyboard-w-stand",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-onthego-bluetooth-keyboard-stand-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-black-409316.png?v=1757016966&width=3000",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-onthego-bluetooth-keyboard-stand-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-black-409316.png?v=1757016966&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-slim-x1-bluetooth-keyboard",
+      "sourceUrl": "https://satechi.com/products/slim-x1-bluetooth-backlit-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-slim-x1-bluetooth-keyboard-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689&width=2500",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-slim-x1-bluetooth-keyboard-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-sm3-slim-mechanical-keyboard",
+      "sourceUrl": "https://satechi.com/products/sm3-slim-mechanical-backlit-bluetooth-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-sm3-slim-mechanical-keyboard-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-869622.jpg?v=1742588228&width=3000",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-sm3-slim-mechanical-keyboard-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-869622.jpg?v=1742588228&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-sm1-slim-mechanical-keyboard",
+      "sourceUrl": "https://satechi.com/products/sm1-slim-mechanical-backlit-bluetooth-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-sm1-slim-mechanical-keyboard-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-167568.png?v=1762441519&width=3000",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-sm1-slim-mechanical-keyboard-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-167568.png?v=1762441519&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-slim-ex3-wireless-keyboard",
+      "sourceUrl": "https://satechi.com/products/slim-ex3-wireless-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-slim-ex3-wireless-keyboard-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020&width=3000",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-slim-ex3-wireless-keyboard-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-slim-x2-bluetooth-keyboard",
+      "sourceUrl": "https://satechi.com/products/slim-x2-bluetooth-backlit-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-slim-x2-bluetooth-keyboard-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-501663_450x450.jpg?v=1762440827",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-slim-x2-bluetooth-keyboard-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-501663.jpg?v=1762440827&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-slim-x3-bluetooth-keyboard",
+      "sourceUrl": "https://satechi.com/products/slim-x3-bluetooth-backlit-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-slim-x3-bluetooth-keyboard-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690&width=2500",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-slim-x3-bluetooth-keyboard-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-m1-bluetooth-mouse",
+      "sourceUrl": "https://satechi.com/products/m1-wireless-mouse",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-m1-bluetooth-mouse-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/products/m1-wireless-mouse-mice-satechi-space-gray-623815.png?v=1762440175&width=2500",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-m1-bluetooth-mouse-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/products/m1-wireless-mouse-mice-satechi-space-gray-623815.png?v=1762440175&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "keychron-k3-ultra-slim-keyboard",
+      "sourceUrl": "https://www.keychron.com/products/keychron-k3-wireless-mechanical-keyboard",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/keychron-k3-ultra-slim-keyboard-1.webp",
+          "sourceImageUrl": "http://www.keychron.com/cdn/shop/products/Keychron-K3-ultra_slim-Hot_swappable-wireless-mechanical-keyboard-Mac-Windows-iOS-Android-75percent-layout-White-backlight-aluminum-frame-low-profile-Gateron-mechanical-switch-red.jpg?crop=center&height=1200&v=1699321418&width=1200",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/keychron-k3-ultra-slim-keyboard-2.webp",
+          "sourceImageUrl": "https://www.keychron.com/cdn/shop/products/Keychron-K3-ultra_slim-Hot_swappable-wireless-mechanical-keyboard-Mac-Windows-iOS-Android-75percent-layout-White-backlight-aluminum-frame-low-profile-Gateron-mechanical-switch-red.jpg?crop=center&height=1200&v=1699321418&width=1200",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "satechi-bluetooth-extended-keypad",
+      "sourceUrl": "https://satechi.com/products/bluetooth-extended-keypad",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-bluetooth-extended-keypad-1.webp",
+          "sourceImageUrl": "https://satechi.com/cdn/shop/products/bluetooth-extended-keypad-keypads-satechi-silver-595520.jpg?v=1762440263&width=2500",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/satechi-bluetooth-extended-keypad-2.webp",
+          "sourceImageUrl": "http://satechi.com/cdn/shop/products/bluetooth-extended-keypad-keypads-satechi-silver-595520.jpg?v=1762440263&width=800",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "owc-thunderbolt-hub",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/owc-thunderbolt-hub-1.webp",
+          "sourceImageUrl": "https://media.owcnow.com/image/upload/w_664,c_scale,f_auto,q_60/owc-thunderbolt-hub-lifestyle-v3.png",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/owc-thunderbolt-hub-2.webp",
+          "sourceImageUrl": "https://media.owcnow.com/image/upload/w_360,c_scale,f_auto,q_auto/owc-thunderbolt-hub-hero-v5-awards.png",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "owc-thunderbolt-5-hub",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/owc-thunderbolt-5-hub-1.webp",
+          "sourceImageUrl": "https://akibakan.com/cdn/shop/files/12825-1.jpg?height=940&v=1744257700",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/owc-thunderbolt-5-hub-2.webp",
+          "sourceImageUrl": "https://akibakan.com/cdn/shop/files/12825-2.jpg?height=940&v=1744257704",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "owc-usb-c-travel-dock",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/owc-usb-c-travel-dock-1.jpg",
+          "sourceImageUrl": "https://eshop.macsales.com/images/_gallery_/bin/OWCTCDK5P2SG-pimid80470-lg.jpeg",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/owc-usb-c-travel-dock-2.jpg",
+          "sourceImageUrl": "https://eshop.macsales.com/images/_gallery_/bin/OWCTCDK5P2SG-pimid69403-xl.jpg",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "owc-11-port-thunderbolt-dock",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/owc-11-port-thunderbolt-dock-1.png",
+          "sourceImageUrl": "https://eshop.macsales.com/images/_gallery_/bin/OWCTB4DOCK-pimid63388-lg.png",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/owc-11-port-thunderbolt-dock-2.jpg",
+          "sourceImageUrl": "https://eshop.macsales.com/images/_gallery_/bin/OWCTB4DOCK-pimid68467-xl.jpg",
+          "duplicatedRemoteForSecondSlot": false
+        }
+      ]
+    },
+    {
+      "slug": "owc-thunderbolt-5-dock",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/owc-thunderbolt-5-dock-1.webp",
+          "sourceImageUrl": "https://media.owcnow.com/image/upload/w_360,c_scale,f_auto,q_auto/thunderbolt-5-dock-hero-left_qpj8ot.png",
+          "duplicatedRemoteForSecondSlot": false
+        },
+        {
+          "localPath": "/images/products/real/owc-thunderbolt-5-dock-2.webp",
+          "sourceImageUrl": "https://media.owcnow.com/image/upload/w_360,c_scale,f_auto,q_auto/thunderbolt-5-dock-hero-left_qpj8ot.png",
+          "duplicatedRemoteForSecondSlot": true
+        }
+      ]
+    },
+    {
+      "slug": "corsair-mm700-extended-desk-mat",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/corsair-mm700-extended-desk-mat-1.jpg",
+          "sourceImageUrl": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_jpg/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_01.webp"
+        },
+        {
+          "localPath": "/images/products/real/corsair-mm700-extended-desk-mat-2.jpg",
+          "sourceImageUrl": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_jpg/products/Gaming-Mousepads/base-mm700-rgb-config/Gallery/MM700_RGB_02.webp"
+        }
+      ]
+    },
+    {
+      "slug": "satechi-aluminum-stand-and-hub",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/satechi-aluminum-stand-and-hub-1.jpg",
+          "sourceImageUrl": "https://www.store.utah.edu/product_images/41000420858_media_01.jpg"
+        },
+        {
+          "localPath": "/images/products/real/satechi-aluminum-stand-and-hub-2.jpg",
+          "sourceImageUrl": "https://www.store.utah.edu/product_images/41000420858_media_02.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-hirise-pro-stand",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-hirise-pro-stand-1.webp",
+          "sourceImageUrl": "https://www.istore.co.za/media/catalog/product/cache/7cbfd4bf9761b066f119e95af17e67c5/1/2/12s_hirisepro_macbook_hero_image_quarter_angle_facing_left_high_hires.jpg"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-hirise-pro-stand-2.webp",
+          "sourceImageUrl": "https://www.istore.co.za/media/catalog/product/cache/0ea5aabb6885203950c3de28b5d06c29/1/2/12s_hirisepro_macbook_hero_image_quarter_angle_facing_left_high_hires.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-south-curve-riser",
+      "imageCount": 2,
+      "images": [
+        {
+          "localPath": "/images/products/real/twelve-south-curve-riser-1.webp",
+          "sourceImageUrl": "https://twelvesouth.eu/cdn/shop/files/twes_12-2142_01_b50f38ee-abb7-4863-b021-2df4d4fed746_750x.webp?v=1774018946"
+        },
+        {
+          "localPath": "/images/products/real/twelve-south-curve-riser-2.webp",
+          "sourceImageUrl": "https://twelvesouth.eu/cdn/shop/files/twes_12-2142_02_750x.webp?v=1774018945"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "externalId": "dual-dock-stand-docking-station-with-nvme-ssd-enclosure",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-satechi-205400_450x450.jpg?v=1762441341",
+        "http://satechi.com/cdn/shop/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-satechi-205400.jpg?v=1762441341&width=800",
+        "http://satechi.com/cdn/shop/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-satechi-376477.jpg?v=1692126494&width=800",
+        "http://satechi.com/cdn/shop/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-satechi-811651.jpg?v=1692126494&width=800",
+        "http://satechi.com/cdn/shop/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-satechi-401634.jpg?v=1692126494&width=800",
+        "http://satechi.com/cdn/shop/products/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-satechi-480923.jpg?v=1692126494&width=800",
+        "http://satechi.com/cdn/shop/files/dual-dock-stand-docking-station-with-nvme-ssd-enclosure-docking-satechi-508826.webp?v=1744246665&width=800"
+      ],
+      "product": {
+        "id": "od-import-dual-dock-stand-docking-station-with-nvme-ssd-enclosure",
+        "slug": "dual-dock-stand-docking-station-with-nvme-ssd-enclosure",
+        "category": "mac-stands",
+        "name": "Dual Dock Stand - Docking Station with NVMe SSD Enclosure",
+        "description": "Elevate your setup and boost your computer’s performance with the new Dual Docking Station with NVMe SSD Enclosure. Designed for both business and creative professionals, this dual dock will transform your Apple MacBook or Windows laptop into a powerful hub. Simply connect the dock via the included detachable dual USB-C connectors and power away. Both connectors must be connected simultaneously for the dock to function properly; they can be separated to expand compatibility to host devices other than MacBooks. \n Constructed from high-quality aluminum with a space-gray and black finish, the dual docking station fits and looks perfectly seamless underneath your MacBook. The dual dock offers an array of connectivity options including an Ethernet Port with 1 Gigabit speed, 1x DisplayPort, 2x HDMI Ports, 1x SSD Enclosure, 2x USB-A Ports at 10Gpbs and 5Gpbs, 2x USB-C Data Ports at 10Gpbs and 5Gpbs, and a USB-C Power Port with 75W power delivery to keep your device charged while you work.",
+        "price": 169.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "dual-dock-stand-docking-station-with-nvme-ssd-enclosure",
+            "optionValues": {},
+            "price": 169.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "stand-and-hub-for-mac-mini-studio-with-nvme-ssd-enclosure",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-998512_450x450.webp?v=1762441521",
+        "http://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-998512.webp?v=1762441521&width=800",
+        "http://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-503780.webp?v=1751567466&width=800",
+        "http://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-682440.webp?v=1751586897&width=800",
+        "http://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-436954.webp?v=1751586901&width=800",
+        "http://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-337981.webp?v=1751586893&width=800",
+        "http://satechi.com/cdn/shop/files/stand-hub-for-mac-mini-studio-with-nvme-ssd-enclosure-stands-hubs-satechi-647307.webp?v=1751586899&width=800"
+      ],
+      "product": {
+        "id": "od-import-stand-and-hub-for-mac-mini-studio-with-nvme-ssd-enclosure",
+        "slug": "stand-and-hub-for-mac-mini-studio-with-nvme-ssd-enclosure",
+        "category": "mac-stands",
+        "name": "Stand & Hub For Mac Mini / Studio With NVMe SSD Enclosure",
+        "description": "Expand your connectivity options over a single cable with the Satechi Stand &amp; Hub for Mac Mini/Studio with NVMe SSD Enclosure. Designed to complement Mac Mini and Mac Studio, (Mac Mini M2 / M2 Pro 2023 &amp; M1 2020; Mac Studio 2023- 2022) this compact yet powerful hub adds a plethora of connections to your setup and an upgraded internal SSD enclosure that supports NVMe drives for faster speeds and added storage.",
+        "price": 99.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "stand-and-hub-for-mac-mini-studio-with-nvme-ssd-enclosure",
+            "optionValues": {},
+            "price": 99.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

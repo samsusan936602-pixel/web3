@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "externalId": "FK316CB",
+      "sourceName": "matias.store",
+      "sourceUrl": "https://matias.store/products/fk316cb",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://matias.store/cdn/shop/products/FK316CBNumberPadFocus1920x1920.jpg?v=1672767999&width=1912",
+        "http://matias.store/cdn/shop/products/FK316CBNumberPadFocus1920x1920.jpg?v=1672767999"
+      ],
+      "product": {
+        "id": "od-import-usb-c-keyboard-for-mac-space-gray",
+        "slug": "usb-c-keyboard-for-mac-space-gray",
+        "category": "keyboard-input",
+        "name": "USB-C Keyboard for Mac - Space Gray",
+        "description": "The Matias USB-C Keyboard for Mac is for people who miss Apple's wired USB keyboard. Many people still like the reliability of a traditional USB connection and numeric keypad. This keyboard by Matias has all the special Mac functionality you expect on the function keys, with the traditional full size keyboard layout. This keyboard has a USB-C connection.\nThis model has a plastic keyframe, and does not have a USB hub, so is a budget version of our higher end wired aluminum model.\nNote: Ordering product from this site gives you the U.S. version of the keyboard, and we will ship it to USA or Canada. If you are in another country, please buy the keyboard from one of our international resellers. \n \n \nSPECIFICATIONS:\n \nDimensions: 17.35” x 4.58” x 0.75” (44.1 x 11.6 x 1.9 cm)\nWeight: 1.0 lbs (455 g)\nMatias Scissor Switches\nKey Travel: 2.0 mm\nCable Length: 5 feet (1.5 m)\nIn the Box: Keyboard, User manual\nSystem Requirements: Mac with USB-C port, Mac OS X v.10.6.8 or later (for function keys)\nWarranty: 1 year limited warranty\n \nPrivacy Policy: matias.store/pages/privacy RoHS for European Residents: www.matias.ca/eu Prop 65 for California Residents: www.p65warnings.ca.gov Warranty Terms and Conditions: matias.store/pages/warranty",
+        "price": 49,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "fk316cb",
+            "optionValues": {},
+            "price": 49,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

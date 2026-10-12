@@ -1,0 +1,61 @@
+
+> advaninch-storefront@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.20
+   - Environments: .env.production
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 27.3s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/183) ...
+   Generating static pages (45/183) 
+   Generating static pages (91/183) 
+   Generating static pages (137/183) 
+ ✓ Generating static pages (183/183)
+   Finalizing page optimization ...
+   Collecting build traces ...
+   Exporting (0/2) ...
+ ✓ Exporting (2/2)
+
+Route (app)                                          Size  First Load JS
+┌ ○ /                                             10.6 kB         155 kB
+├ ○ /_not-found                                     131 B         103 kB
+├ ○ /account                                        134 B         155 kB
+├ ○ /cart                                         5.18 kB         154 kB
+├ ● /categories/[slug]                            1.99 kB         151 kB
+├   ├ /categories/mac-stands
+├   ├ /categories/charging-docks
+├   ├ /categories/usb-c-hubs
+├   └ [+3 more paths]
+├ ○ /checkout                                       187 B         159 kB
+├ ○ /checkout/success                               186 B         159 kB
+├ ○ /login                                          134 B         155 kB
+├ ● /policies/[slug]                              4.55 kB         149 kB
+├   ├ /policies/shipping
+├   ├ /policies/returns
+├   ├ /policies/privacy
+├   └ [+9 more paths]
+├ ● /products/[slug]                              5.53 kB         155 kB
+├   ├ /products/esr-qi2-3-in-1-cryoboost-station
+├   ├ /products/orbitkey-desk-mat
+├   ├ /products/journey-nexa-lift-laptop-sleeve
+├   └ [+147 more paths]
+├ ○ /register                                       133 B         155 kB
+├ ○ /returns                                        134 B         153 kB
+├ ○ /robots.txt                                     131 B         103 kB
+├ ○ /sitemap.xml                                    131 B         103 kB
+├ ○ /support                                        134 B         153 kB
+└ ○ /warranty                                       134 B         153 kB
++ First Load JS shared by all                      103 kB
+  ├ chunks/255-64e783496c90356a.js                46.3 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js           54.2 kB
+  └ other shared chunks (total)                   1.99 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+

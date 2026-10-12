@@ -1,0 +1,136 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - link "ADVANINCH home" [ref=f4e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f4e4]: AN
+      - generic [ref=f4e5]: ADVANINCH
+    - navigation "Primary navigation" [ref=f4e6]:
+      - link "Mac Stands" [ref=f4e7] [cursor=pointer]:
+        - /url: /categories/mac-stands/
+      - link "Charging Docks" [ref=f4e8] [cursor=pointer]:
+        - /url: /categories/charging-docks/
+      - link "USB-C Hubs" [ref=f4e9] [cursor=pointer]:
+        - /url: /categories/usb-c-hubs/
+      - link "Desk Mats" [ref=f4e10] [cursor=pointer]:
+        - /url: /categories/desk-mats/
+      - link "Keyboard & Input" [ref=f4e11] [cursor=pointer]:
+        - /url: /categories/keyboard-input/
+      - link "Travel Kits" [ref=f4e12] [cursor=pointer]:
+        - /url: /categories/travel-kits/
+      - link "Policies" [ref=f4e13] [cursor=pointer]:
+        - /url: /#policies
+    - generic [ref=f4e14]:
+      - button "Search products" [ref=f4e15] [cursor=pointer]
+      - link "Account" [ref=f4e18] [cursor=pointer]:
+        - /url: /account/
+      - button "Open cart with 0 items" [ref=f4e21] [cursor=pointer]:
+        - generic [ref=f4e24]: "0"
+  - main [ref=f4e25]:
+    - generic [ref=f4e26]:
+      - generic [ref=f4e28]:
+        - paragraph [ref=f4e29]: Checkout
+        - heading "Your cart is empty" [level=1] [ref=f4e30]
+        - paragraph [ref=f4e31]: Add an item before starting secure checkout.
+        - link "Continue shopping" [ref=f4e32] [cursor=pointer]:
+          - /url: /#shop
+      - complementary [ref=f4e33]:
+        - heading "Secure checkout" [level=2] [ref=f4e34]
+        - paragraph [ref=f4e35]: Payments are encrypted and processed by Stripe.
+        - generic [ref=f4e36]:
+          - generic [ref=f4e37]: Encrypted
+          - generic [ref=f4e40]: Stripe protected
+  - contentinfo [ref=f4e43]:
+    - generic [ref=f4e44]:
+      - generic [ref=f4e45]:
+        - link "AN ADVANINCH" [ref=f4e46] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f4e47]: AN
+          - generic [ref=f4e48]: ADVANINCH
+        - paragraph [ref=f4e49]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+        - paragraph [ref=f4e50]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+        - link "support@advenorace.com" [ref=f4e51] [cursor=pointer]:
+          - /url: mailto:support@advenorace.com
+        - paragraph [ref=f4e52]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - generic [ref=f4e53]:
+        - group [ref=f4e54]:
+          - generic "Shop" [ref=f4e55] [cursor=pointer]
+          - link "Mac Stands" [ref=f4e56] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+          - link "Charging Docks" [ref=f4e57] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+          - link "USB-C Hubs" [ref=f4e58] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+          - link "Desk Mats" [ref=f4e59] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+          - link "Keyboard & Input" [ref=f4e60] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+          - link "Travel Kits" [ref=f4e61] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+        - group [ref=f4e62]:
+          - generic "Help" [ref=f4e63] [cursor=pointer]
+          - link "Support Center" [ref=f4e64] [cursor=pointer]:
+            - /url: /support/
+          - link "Returns Portal" [ref=f4e65] [cursor=pointer]:
+            - /url: /returns/
+          - link "Warranty Claim" [ref=f4e66] [cursor=pointer]:
+            - /url: /warranty/
+          - link "Account" [ref=f4e67] [cursor=pointer]:
+            - /url: /account/
+          - link "Privacy Settings" [ref=f4e68] [cursor=pointer]:
+            - /url: /policies/do-not-sell-share/
+        - group [ref=f4e69]:
+          - generic "Policies & Compliance" [ref=f4e70] [cursor=pointer]
+          - generic [ref=f4e71]:
+            - generic [ref=f4e72]:
+              - link "Shipping Policy" [ref=f4e73] [cursor=pointer]:
+                - /url: /policies/shipping/
+              - link "Returns and Refunds" [ref=f4e74] [cursor=pointer]:
+                - /url: /policies/returns/
+              - link "Privacy Policy" [ref=f4e75] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - link "Cookie Notice" [ref=f4e76] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - link "Payment and Billing" [ref=f4e77] [cursor=pointer]:
+                - /url: /policies/payment-billing/
+              - link "Terms of Service" [ref=f4e78] [cursor=pointer]:
+                - /url: /policies/terms/
+            - generic [ref=f4e79]:
+              - link "Accessibility Statement" [ref=f4e80] [cursor=pointer]:
+                - /url: /policies/accessibility/
+              - link "Warranty" [ref=f4e81] [cursor=pointer]:
+                - /url: /policies/warranty/
+              - link "Do Not Sell or Share" [ref=f4e82] [cursor=pointer]:
+                - /url: /policies/do-not-sell-share/
+              - link "California Proposition 65" [ref=f4e83] [cursor=pointer]:
+                - /url: /policies/prop-65/
+              - link "Product Safety" [ref=f4e84] [cursor=pointer]:
+                - /url: /policies/product-safety/
+              - link "Legal Notice" [ref=f4e85] [cursor=pointer]:
+                - /url: /policies/legal-notice/
+    - generic "Payment methods and copyright" [ref=f4e86]:
+      - generic [ref=f4e87]:
+        - generic [ref=f4e88]: Payment methods
+        - generic "Payment methods" [ref=f4e89]:
+          - img "Visa" [ref=f4e90]: VISA
+          - img "Mastercard" [ref=f4e91]
+          - img "American Express" [ref=f4e94]: AMERICANEXPRESS
+          - img "PayPal" [ref=f4e95]
+          - img "Apple Pay" [ref=f4e96]: Pay
+      - paragraph [ref=f4e99]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - strong: Your cart is empty
+        - paragraph: Add a few anchor pieces to build the setup.
+      - generic:
+        - generic: Subtotal
+        - strong: $0
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - alert [ref=f4e100]

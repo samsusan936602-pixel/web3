@@ -1,0 +1,330 @@
+{
+  "products": [
+    {
+      "externalId": "ST-BTSX3M",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-x3-bluetooth-backlit-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690&width=2500",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-180957.jpg?v=1689997231&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-224588.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-741070.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-821909.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-197895.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-silver-820179.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/files/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-652581.png?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-730039.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-943372.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-238938.jpg?v=1742590550&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-805419.jpg?v=1742590550&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-x3-bluetooth-backlit-keyboard",
+        "slug": "slim-x3-bluetooth-backlit-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim X3 Bluetooth Backlit Keyboard",
+        "description": "All the features you love in one slim and compact keyboard. Satechi’s Slim X3 Bluetooth Backlit Keyboard is the perfect accessory to your modern desk space, allowing you to work with ease wherever creativity takes you. It features an extended keyboard layout with MacOS function keys, easy-to-use multi-device Bluetooth, adjustable backlit keys, and a rechargeable USB-C port.",
+        "price": 89.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-btsx3m",
+            "optionValues": {},
+            "price": 89.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "slim-x2-bluetooth-backlit-keyboard",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-x2-bluetooth-backlit-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-501663_450x450.jpg?v=1762440827",
+        "http://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-501663.jpg?v=1762440827&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-499759.jpg?v=1621015338&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-147137.jpg?v=1621015358&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-796845.jpg?v=1621015324&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-x2-bluetooth-backlit-keyboard",
+        "slug": "slim-x2-bluetooth-backlit-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim X2 Bluetooth Backlit Keyboard",
+        "description": "Complete your modern home or office workspace with the Satechi Slim X2 Bluetooth Backlit Keyboard. Designed for Mac &amp; iOS devices, the X2 Keyboard features a QWERTY layout with numeric keypad, multi-device Bluetooth, and shortcut keys optimized for Apple devices – with a modern, ultra-slim design. Equipped with adjustable backlit keys and a rechargeable USB-C port, the keyboard allows you to work with ease wherever you are.",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "slim-x2-bluetooth-backlit-keyboard",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-KEX3S-EN",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-ex3-wireless-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020&width=3000",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-878079.webp?v=1766771023&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-976257.webp?v=1770746368&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-978387.webp?v=1770746368&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-447551.webp?v=1770746368&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-319904.webp?v=1770746368&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-space-black-452920.webp?v=1770746368&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-495467.webp?v=1770746368&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-499102.webp?v=1770746377&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-603316.webp?v=1770746377&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-330523.webp?v=1770746377&width=800",
+        "http://satechi.com/cdn/shop/files/slim-ex3-wireless-keyboard-satechi-845583.webp?v=1770746377&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-ex3-wireless-keyboard",
+        "slug": "slim-ex3-wireless-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim EX3 Wireless Keyboard",
+        "description": "The Satechi Slim EX3 Wireless Keyboard represents the next generation of professional keyboards built for fluid, cross-platform productivity. A full-size keyboard for those who demand precision and command. From spreadsheets to creative suites, the EX3 offers clarity, comfort, and complete control through a dedicated numpad, navigation cluster, and quiet scissor keys that feel as good as they look. It features 4-in-1 multi-device connectivity (3x Bluetooth + 2.4GHz dongle), instant OS key remapping, and a long-lasting rechargeable battery providing up to five weeks of power on a single charge. Sustainably designed with a removable battery that meets EU 2027 replaceability standard, the Slim EX3 Wireless Keyboard combines performance with responsibility.",
+        "price": 69.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-kex3s-en",
+            "optionValues": {},
+            "price": 69.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-KSM1LT-EN",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/sm1-slim-mechanical-backlit-bluetooth-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-167568.png?v=1762441519&width=3000",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-167568.png?v=1762441519&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-771866.webp?v=1743720099&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-305662.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-663774.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-147470.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-214730.webp?v=1743720061&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-768198.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-890268.webp?v=1743720081&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-dark-829003.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-568703.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-226489.png?v=1743714698&width=800",
+        "http://satechi.com/cdn/shop/files/sm1-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-593530.webp?v=1743720068&width=800"
+      ],
+      "product": {
+        "id": "od-import-sm1-slim-mechanical-backlit-bluetooth-keyboard",
+        "slug": "sm1-slim-mechanical-backlit-bluetooth-keyboard",
+        "category": "keyboard-input",
+        "name": "SM1 Slim Mechanical Backlit Bluetooth Keyboard",
+        "description": "Introducing the first Satechi wireless mechanical keyboard designed for both Mac and Windows. This compact keyboard is equally perfect as a gaming keyboard or a keyboard for typing. It features a beautiful white backlight, 14 different backlight patterns, and high-quality tactile switches. In other words, it looks, feels, and sounds like the mechanical keyboard you've been waiting for.",
+        "price": 99.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-ksm1lt-en",
+            "optionValues": {},
+            "price": 99.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-KSM3LT-EN",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/sm3-slim-mechanical-backlit-bluetooth-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-869622.jpg?v=1742588228&width=3000",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-869622.jpg?v=1742588228&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-214205.webp?v=1762441689&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-576604.jpg?v=1742588523&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-378460.jpg?v=1742588523&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-616670.jpg?v=1742588523&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-989253.webp?v=1745625103&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-894113.jpg?v=1745623761&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-997134.webp?v=1745623761&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-716814.jpg?v=1745623761&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-164341.jpg?v=1745623761&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-211808.jpg?v=1745623761&width=800",
+        "http://satechi.com/cdn/shop/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-867192.webp?v=1745625106&width=800"
+      ],
+      "product": {
+        "id": "od-import-sm3-slim-mechanical-backlit-bluetooth-keyboard",
+        "slug": "sm3-slim-mechanical-backlit-bluetooth-keyboard",
+        "category": "keyboard-input",
+        "name": "SM3 Slim Mechanical Backlit Bluetooth Keyboard",
+        "description": "Introducing our first full-size mechanical keyboard designed to seamlessly function with both Mac and Windows systems. Available in Light and Dark color variants, this rechargeable keyboard features a 108-key layout with a numeric keypad, low-profile brown switches, four-device connectivity, 14 different backlight patterns, and dedicated Windows and macOS input keys. Its slim, ergonomic design boasts a sleek aluminum enclosure, removable keycaps, and adjustable feet for optimum efficiency and comfort.",
+        "price": 119.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-ksm3lt-en",
+            "optionValues": {},
+            "price": 119.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-BTSX1M",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/slim-x1-bluetooth-backlit-keyboard",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689&width=2500",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-134880.jpg?v=1612408690&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-678368.jpg?v=1612408700&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-916984.jpg?v=1607558281&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-249152.jpg?v=1612408732&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-silver-710174.jpg?v=1672276459&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-888591.jpg?v=1672276393&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-319637.jpg?v=1672276419&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-340965.jpg?v=1672276338&width=800",
+        "http://satechi.com/cdn/shop/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-187556.jpg?v=1672276365&width=800"
+      ],
+      "product": {
+        "id": "od-import-slim-x1-bluetooth-backlit-keyboard",
+        "slug": "slim-x1-bluetooth-backlit-keyboard",
+        "category": "keyboard-input",
+        "name": "Slim X1 Bluetooth Backlit Keyboard",
+        "description": "All the features you love in our most compact keyboard yet. Upgrade your on-the-go setup with the Satechi Slim X1 Bluetooth Backlit Keyboard. Designed with Apple users in mind, the keyboard features a full QWERTY layout, multi-device Bluetooth connection, and macOS function keys – all with a smaller, more compact size. The perfect accessory to pack for work on the go wherever creativity takes you. It is equipped with backlit keys and a convenient rechargeable USB-C port.",
+        "price": 69.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-btsx1m",
+            "optionValues": {},
+            "price": 69.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    },
+    {
+      "externalId": "ST-KOTGK-EN",
+      "sourceName": "satechi.com",
+      "sourceUrl": "https://satechi.com/products/onthego-bluetooth-keyboard-w-stand",
+      "licenseStatus": "unknown",
+      "usageStatus": "needs-license",
+      "reviewNotes": "Sampled from a public product page; review source terms before publication.",
+      "sourceImages": [
+        "https://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-black-409316.png?v=1757016966&width=3000",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-black-409316.png?v=1757016966&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-126570.png?v=1757017008&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-572458.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-826542.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-172550.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-412267.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-sand-468303.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-988334.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-248558.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-968842.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-922144.png?v=1757113808&width=800",
+        "http://satechi.com/cdn/shop/files/onthego-bluetooth-keyboard-with-stand-keyboards-satechi-732447.png?v=1757113808&width=800"
+      ],
+      "product": {
+        "id": "od-import-onthego-bluetooth-keyboard-with-stand",
+        "slug": "onthego-bluetooth-keyboard-with-stand",
+        "category": "keyboard-input",
+        "name": "OntheGo™ Bluetooth Keyboard with Stand",
+        "description": "The OntheGo™ Bluetooth Keyboard with Stand is a compact, travel-ready typing solution designed for professionals who work from anywhere. With a protective cover that transforms into a sturdy, adjustable stand for tablets or smartphones, it delivers portability and productivity in one sleek package, perfect for staying efficient without the extra bulk.",
+        "price": 79.99,
+        "currency": "USD",
+        "images": [],
+        "options": [],
+        "variants": [
+          {
+            "id": "st-kotgk-en",
+            "optionValues": {},
+            "price": 79.99,
+            "available": true
+          }
+        ],
+        "specifications": [],
+        "compatibility": [],
+        "availability": "Needs review",
+        "legalDisclosures": [
+          "Imported product details require Orbit Desk review before publication."
+        ]
+      }
+    }
+  ]
+}

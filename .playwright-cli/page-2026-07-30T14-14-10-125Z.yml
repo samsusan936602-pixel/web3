@@ -1,0 +1,169 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e426]:
+    - link "ADVANINCH home" [ref=e427] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e428]: AN
+      - generic [ref=e429]: ADVANINCH
+    - navigation "Primary navigation" [ref=e430]:
+      - link "Mac Stands" [ref=e431] [cursor=pointer]:
+        - /url: /categories/mac-stands/
+      - link "Charging Docks" [ref=e432] [cursor=pointer]:
+        - /url: /categories/charging-docks/
+      - link "USB-C Hubs" [ref=e433] [cursor=pointer]:
+        - /url: /categories/usb-c-hubs/
+      - link "Desk Mats" [ref=e434] [cursor=pointer]:
+        - /url: /categories/desk-mats/
+      - link "Keyboard & Input" [ref=e435] [cursor=pointer]:
+        - /url: /categories/keyboard-input/
+      - link "Travel Kits" [ref=e436] [cursor=pointer]:
+        - /url: /categories/travel-kits/
+      - link "Policies" [ref=e437] [cursor=pointer]:
+        - /url: /#policies
+    - generic [ref=e438]:
+      - button "Search products" [ref=e439] [cursor=pointer]
+      - link "Account" [ref=e442] [cursor=pointer]:
+        - /url: /account/
+      - button "Open cart with 1 items" [ref=e445] [cursor=pointer]:
+        - generic [ref=e448]: "1"
+  - main [ref=e449]:
+    - generic [ref=e450]:
+      - generic [ref=e451]:
+        - generic [ref=e452]:
+          - generic [ref=e453]:
+            - paragraph [ref=e454]: Secure checkout
+            - heading "Complete your order" [level=1] [ref=e455]
+          - generic [ref=e456]: Powered by Stripe
+        - paragraph [ref=e459]: Enter your email, U.S. delivery address and payment details in the secure form below.
+        - iframe [ref=e462]:
+          
+      - complementary [ref=e463]:
+        - generic [ref=e464]:
+          - generic [ref=e465]:
+            - paragraph [ref=e466]: Your cart
+            - heading "Order summary" [level=2] [ref=e467]
+          - generic [ref=e468]: 1 item
+        - generic [ref=e470]:
+          - generic [ref=e471]:
+            - strong [ref=e472]: ESR Qi2 3-in-1 CryoBoost Station
+            - generic [ref=e473]: Qty 1
+          - generic [ref=e474]: $90
+        - generic [ref=e475]:
+          - generic [ref=e476]:
+            - term [ref=e477]: Subtotal
+            - definition [ref=e478]: $90
+          - generic [ref=e479]:
+            - term [ref=e480]: Shipping
+            - definition [ref=e481]: From $8.00
+          - generic [ref=e482]:
+            - term [ref=e483]: Tax
+            - definition [ref=e484]: Calculated by Stripe
+          - generic [ref=e485]:
+            - term [ref=e486]: Due before tax
+            - definition [ref=e487]: $90
+        - paragraph [ref=e488]: Standard shipping is free from $150. Express shipping is $18. Stripe calculates tax from your delivery address.
+        - generic [ref=e489]:
+          - generic [ref=e490]: Secure payment
+          - generic [ref=e493]: U.S. delivery
+  - contentinfo [ref=e496]:
+    - generic [ref=e497]:
+      - generic [ref=e498]:
+        - link "AN ADVANINCH" [ref=e499] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e500]: AN
+          - generic [ref=e501]: ADVANINCH
+        - paragraph [ref=e502]: Apple-compatible Mac workspace and charging accessories for quiet, useful, visually clean setups.
+        - paragraph [ref=e503]: ADVANINCH INC · Fort Collins, Colorado · 818-850-1523
+        - link "support@advenorace.com" [ref=e504] [cursor=pointer]:
+          - /url: mailto:support@advenorace.com
+        - paragraph [ref=e505]: Apple device names are used for compatibility reference only. ADVANINCH is not affiliated with Apple Inc.
+      - generic [ref=e506]:
+        - group [ref=e507]:
+          - generic "Shop" [ref=e508] [cursor=pointer]
+          - link "Mac Stands" [ref=e509] [cursor=pointer]:
+            - /url: /categories/mac-stands/
+          - link "Charging Docks" [ref=e510] [cursor=pointer]:
+            - /url: /categories/charging-docks/
+          - link "USB-C Hubs" [ref=e511] [cursor=pointer]:
+            - /url: /categories/usb-c-hubs/
+          - link "Desk Mats" [ref=e512] [cursor=pointer]:
+            - /url: /categories/desk-mats/
+          - link "Keyboard & Input" [ref=e513] [cursor=pointer]:
+            - /url: /categories/keyboard-input/
+          - link "Travel Kits" [ref=e514] [cursor=pointer]:
+            - /url: /categories/travel-kits/
+        - group [ref=e515]:
+          - generic "Help" [ref=e516] [cursor=pointer]
+          - link "Support Center" [ref=e517] [cursor=pointer]:
+            - /url: /support/
+          - link "Returns Portal" [ref=e518] [cursor=pointer]:
+            - /url: /returns/
+          - link "Warranty Claim" [ref=e519] [cursor=pointer]:
+            - /url: /warranty/
+          - link "Account" [ref=e520] [cursor=pointer]:
+            - /url: /account/
+          - link "Privacy Settings" [ref=e521] [cursor=pointer]:
+            - /url: /policies/do-not-sell-share/
+        - group [ref=e522]:
+          - generic "Policies & Compliance" [ref=e523] [cursor=pointer]
+          - generic [ref=e524]:
+            - generic [ref=e525]:
+              - link "Shipping Policy" [ref=e526] [cursor=pointer]:
+                - /url: /policies/shipping/
+              - link "Returns and Refunds" [ref=e527] [cursor=pointer]:
+                - /url: /policies/returns/
+              - link "Privacy Policy" [ref=e528] [cursor=pointer]:
+                - /url: /policies/privacy/
+              - link "Cookie Notice" [ref=e529] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - link "Payment and Billing" [ref=e530] [cursor=pointer]:
+                - /url: /policies/payment-billing/
+              - link "Terms of Service" [ref=e531] [cursor=pointer]:
+                - /url: /policies/terms/
+            - generic [ref=e532]:
+              - link "Accessibility Statement" [ref=e533] [cursor=pointer]:
+                - /url: /policies/accessibility/
+              - link "Warranty" [ref=e534] [cursor=pointer]:
+                - /url: /policies/warranty/
+              - link "Do Not Sell or Share" [ref=e535] [cursor=pointer]:
+                - /url: /policies/do-not-sell-share/
+              - link "California Proposition 65" [ref=e536] [cursor=pointer]:
+                - /url: /policies/prop-65/
+              - link "Product Safety" [ref=e537] [cursor=pointer]:
+                - /url: /policies/product-safety/
+              - link "Legal Notice" [ref=e538] [cursor=pointer]:
+                - /url: /policies/legal-notice/
+    - generic "Payment methods and copyright" [ref=e539]:
+      - generic [ref=e540]:
+        - generic [ref=e541]: Payment methods
+        - generic "Payment methods" [ref=e542]:
+          - img "Visa" [ref=e543]: VISA
+          - img "Mastercard" [ref=e544]
+          - img "American Express" [ref=e547]: AMERICANEXPRESS
+          - img "PayPal" [ref=e548]
+          - img "Apple Pay" [ref=e549]: Pay
+      - paragraph [ref=e552]: © 2026 ADVANINCH. All rights reserved.
+  - complementary:
+    - dialog:
+      - generic:
+        - generic:
+          - paragraph: Cart
+          - heading [level=2]: Your setup
+        - button
+      - generic:
+        - generic:
+          - generic:
+            - strong: ESR Qi2 3-in-1 CryoBoost Station
+            - generic:
+              - button
+              - generic: "1"
+              - button
+              - button
+          - strong: $90
+      - button: Clear cart
+      - generic:
+        - generic: Subtotal
+        - strong: $90
+      - link:
+        - /url: /cart/
+        - text: Continue to cart
+  - alert [ref=e241]: Checkout | ADVANINCH
